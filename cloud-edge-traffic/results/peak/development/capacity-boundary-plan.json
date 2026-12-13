@@ -1,0 +1,21 @@
+{
+  "registered_at_utc": "2026-12-07T10:06:46.989253+00:00",
+  "registered_before_case": "18-capacity",
+  "condition": "240 requested trips incomplete at the same3600-second horizon",
+  "first_supplement_loads": [
+    60,
+    120
+  ],
+  "if_neither_completes_add": [
+    15,
+    30
+  ],
+  "unchanged": [
+    "seed74",
+    "600-second spillback demand",
+    "global reservation",
+    "source and geometry",
+    "max3600 seconds"
+  ],
+  "main_31_cases_unchanged": true
+}

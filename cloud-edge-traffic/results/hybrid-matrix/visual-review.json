@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "review": "Images opened and visually inspected after the final normal-browser verification.",
+  "checks": [
+    "Figure text, numbers and legends readable; no obscured labels.",
+    "24-node native replay shown after normal reset control; J11 shown separately.",
+    "Near-entry HOLD at 100s is a real stopped car, not a newly spawned car.",
+    "GUIDE shows moving native car booked at 249.4m; platoon and rescue screenshots match recorded events.",
+    "Full-demand figures retain all 47 unfinished signal-baseline trips and exterior waiting."
+  ],
+  "files": {
+    "all-demand.png": "c7764f22c35ee10270b509ca1430e7400a29821406c8517d52d3f8b3615193fb",
+    "matrix-36.png": "552a08e40849e2f3823493c625d36b8f4995dfd357554854bf0a6441c9c4912e",
+    "browser/normal-form.png": "3580aebbac9c10948edad8c0c832a1185d90d7e07cd69c54ccd58acb454f262e",
+    "browser/matrix-surge.png": "c43054b24d07fff3f2df3775b7acd17e56f1478e57c3dffee7b2821477396bd3",
+    "browser/adaptive-platoon.png": "59eb9ffe6a58b214a7a2f9919c718094f17b6a3ef181bfc532cb991ab3ece1be",
+    "browser/adaptive-status.png": "cbb665e8711e3f04ded685ababd5f4bf5222c6ce784af94027c2cb56d49986aa",
+    "browser/native-commute-city.png": "bcc213ee7e0481a97f160f851fa09f9fc5976bde91ed752bd3816cdfe09c725d",
+    "browser/native-commute-junction.png": "28c46648f0937c7c8e1d3719048c7884494579a9e7718d843f35d11eb3f23acf",
+    "browser/native-stopped-hold.png": "d273fdb929fa3e402f958e766aa5392caccbf05a7f01de0a7a8c935a5e95f99c",
+    "browser/advance-command.png": "51f87894406b5deadc0b79bbb7fc90b338e89f0911b88a91b47178a709939e01",
+    "browser/native-rescue.png": "a5234d25d90b8cb794be6f8f0118878c4ebdb9bdb3cce8e2a048638eb007b9a5"
+  }
+}

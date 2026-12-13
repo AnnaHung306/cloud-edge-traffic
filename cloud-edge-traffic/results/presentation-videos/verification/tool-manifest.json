@@ -1,0 +1,17 @@
+{
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "scripts": {
+    "experiments\\incident_review.py": "3a0b9eff579a51ba5f767edf2958ab19e8d0abde56cca41593e78c1246efdbb2",
+    "experiments\\incident_review_report.py": "8818776d158278ec8d2efa26c2332327225d7cf673ca8a00c5d7de8d83662da3",
+    "experiments\\presentation_video.py": "143b6398228585ff2b8a4bdf79a516cdb9e03ff86c10ea291b9c2bc95cb20b82",
+    "experiments\\verify_presentation_videos.py": "70dc3ca9ec74c5f469b74c759226bbb4f7e7cb6f5286354237381333fc758e45",
+    "requirements-dev.txt": "f9ef07ddd645f053cf15de62b7caee7b033e34edadfad1029af6d5b682aee54b"
+  },
+  "decoded_visual_samples": [
+    "verification/01-commute-summary-decoded.jpg",
+    "verification/02-offpeak-summary-decoded.jpg",
+    "verification/03-surge-summary-decoded.jpg",
+    "verification/04-random-failure-scene-decoded.jpg",
+    "verification/04-random-failure-summary-decoded.jpg"
+  ]
+}

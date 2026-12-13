@@ -1,0 +1,99 @@
+{
+  "status": "passed",
+  "source_hash": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "reviewed_at_utc": "2026-12-08T03:33:55.531296+00:00",
+  "reviewer": "assistant; actual view_image inspection of all10 delivered artifacts",
+  "user_acceptance": "pending",
+  "artifacts": [
+    {
+      "file": "paired-commute.png",
+      "sha256": "bb4d944476f96efc422fdcc61561dbcdeebc558eea200ff2516cca2b2b58f384",
+      "pixels": [
+        1932,
+        742
+      ],
+      "review": "Read both axes, completed denominators and all three seed dots; labels remain clear."
+    },
+    {
+      "file": "bottleneck-ablation.png",
+      "sha256": "cee20b18a4279361d7c537360ffab27f3f9605d01f97db2015d267dd0ab75de7",
+      "pixels": [
+        1932,
+        745
+      ],
+      "review": "Read combined-treatment labels and each 480-trip denominator; no overlap."
+    },
+    {
+      "file": "heavy-backlog.png",
+      "sha256": "cfd941cbf57dca217d92598f640a675e155a9f074fd61cf947329a223979b79a",
+      "pixels": [
+        2077,
+        1480
+      ],
+      "review": "Read stacked residuals, city-exterior integral and both time-series panels; all five methods visible."
+    },
+    {
+      "file": "browser/normal-form.png",
+      "sha256": "776b0e2342f3e33824f7597d9c1b9b4de4539b65c9c39ea52f5c3809ae9ff6b8",
+      "pixels": [
+        350,
+        1858
+      ],
+      "review": "Full normal product form, multi-lane safety/receiving options and native SUMO start control are legible."
+    },
+    {
+      "file": "browser/measured-comparison.png",
+      "sha256": "aa72b1329ca75ef58c5355575b3e40008aa9918628931afc720882516be85730",
+      "pixels": [
+        1500,
+        2512
+      ],
+      "review": "Real normal-page comparison viewport contains all three measured figures; history-table framing corrected."
+    },
+    {
+      "file": "browser/improved-city.png",
+      "sha256": "0307e156f8686cefaac81fc63f4d5e4b810747e3262039e420e6e3c78d5c9475",
+      "pixels": [
+        1006,
+        733
+      ],
+      "review": "Actual J07/J08 native replay at35s; focused car and lane-count labels visible."
+    },
+    {
+      "file": "browser/vehicle-command.png",
+      "sha256": "9196f862ed7d0720d68082ef26b52e03235016611ead08aee75097f9dfb70ea3",
+      "pixels": [
+        809,
+        49
+      ],
+      "review": "Read real committed ticket, resource window and target entry time."
+    },
+    {
+      "file": "browser/actual-flow.png",
+      "sha256": "aef1c8dab65075b2b621a1dfeb813745c19828fc185c2ac941972b2630491a15",
+      "pixels": [
+        1380,
+        122
+      ],
+      "review": "Read actual pending/future demand and measured control/traffic counters."
+    },
+    {
+      "file": "browser/safe-merge.png",
+      "sha256": "dc8c213a557ff8bb46c0ab0bb3c95690ceb6e60636da741ac42894660774a526",
+      "pixels": [
+        1006,
+        733
+      ],
+      "review": "Actual J08 replay at100s; selected vehicle visible before three-to-two taper."
+    },
+    {
+      "file": "browser/merge-command.png",
+      "sha256": "5b01df45c0192aaf0cd8be2af8adff2552cfb722bd7a4f8f05d88c6c0e84da61",
+      "pixels": [
+        809,
+        49
+      ],
+      "review": "Read local low-speed continuous merge, target lane2 and3m/s cap."
+    }
+  ]
+}

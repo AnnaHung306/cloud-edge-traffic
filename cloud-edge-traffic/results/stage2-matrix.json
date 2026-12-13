@@ -1,0 +1,1262 @@
+[
+  {
+    "mode": "fixed",
+    "vehicles": 1000,
+    "seed": 42,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-160322-fixed-582200",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 314,
+    "simulation_seconds": 963.0,
+    "wall_seconds": 38.325,
+    "mean_wait_seconds": 67.631,
+    "p95_wait_seconds": 118.0,
+    "mean_depart_delay_seconds": 26.941,
+    "api_requests": 0,
+    "api_p50_ms": null,
+    "api_p95_ms": null,
+    "api_p99_ms": null,
+    "decision_sources": {},
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3852,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 0.1875,
+        "rss_mb": 33.11
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 0.1562,
+        "rss_mb": 36.55
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 0.1719,
+        "rss_mb": 36.44
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 0.2031,
+        "rss_mb": 36.56
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 0.1562,
+        "rss_mb": 35.98
+      },
+      "runner": {
+        "cpu_seconds": 0.4688,
+        "rss_mb": 36.29
+      },
+      "sumo": {
+        "cpu_seconds": 0.0469,
+        "rss_mb": 22.94
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 0.5,
+        "rss_mb": 33.14
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 0.1875,
+        "rss_mb": 36.59
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 0.2031,
+        "rss_mb": 36.48
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 0.25,
+        "rss_mb": 36.59
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 0.1875,
+        "rss_mb": 36.02
+      },
+      "runner": {
+        "cpu_seconds": 27.9062,
+        "rss_mb": 36.67
+      },
+      "sumo": {
+        "cpu_seconds": 9.6406,
+        "rss_mb": 23.7
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.17,
+      "J1": 36.59,
+      "J2": 36.48,
+      "J3": 36.59,
+      "J4": 36.02,
+      "runner": 36.69,
+      "sumo": 26.57
+    },
+    "api_requests_per_wall_second": 0.0,
+    "simulation_speed_ratio": 25.127
+  },
+  {
+    "mode": "local",
+    "vehicles": 1000,
+    "seed": 42,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-160402-local-891600",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 262,
+    "simulation_seconds": 906.0,
+    "wall_seconds": 84.995,
+    "mean_wait_seconds": 34.727,
+    "p95_wait_seconds": 91.0,
+    "mean_depart_delay_seconds": 18.084,
+    "api_requests": 3624,
+    "api_p50_ms": 12.812,
+    "api_p95_ms": 26.252,
+    "api_p99_ms": 29.293,
+    "decision_sources": {
+      "edge-local": 3624
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3624,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 0.5156,
+        "rss_mb": 33.14
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 0.1875,
+        "rss_mb": 36.59
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 0.2031,
+        "rss_mb": 36.48
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 0.25,
+        "rss_mb": 36.59
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 0.1875,
+        "rss_mb": 36.02
+      },
+      "runner": {
+        "cpu_seconds": 28.1094,
+        "rss_mb": 38.01
+      },
+      "sumo": {
+        "cpu_seconds": 0.0938,
+        "rss_mb": 22.97
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 1.125,
+        "rss_mb": 33.08
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 1.2188,
+        "rss_mb": 36.57
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 1.4219,
+        "rss_mb": 36.45
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 1.2812,
+        "rss_mb": 36.6
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 1.2344,
+        "rss_mb": 36.01
+      },
+      "runner": {
+        "cpu_seconds": 59.4844,
+        "rss_mb": 38.28
+      },
+      "sumo": {
+        "cpu_seconds": 9.0625,
+        "rss_mb": 23.82
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.17,
+      "J1": 36.6,
+      "J2": 36.5,
+      "J3": 36.63,
+      "J4": 36.05,
+      "runner": 38.3,
+      "sumo": 26.07
+    },
+    "api_requests_per_wall_second": 42.638,
+    "simulation_speed_ratio": 10.659
+  },
+  {
+    "mode": "cloud",
+    "vehicles": 1000,
+    "seed": 42,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-160528-cloud-151400",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 260,
+    "simulation_seconds": 943.0,
+    "wall_seconds": 118.855,
+    "mean_wait_seconds": 36.72,
+    "p95_wait_seconds": 96.0,
+    "mean_depart_delay_seconds": 16.81,
+    "api_requests": 3772,
+    "api_p50_ms": 22.466,
+    "api_p95_ms": 42.229,
+    "api_p99_ms": 49.773,
+    "decision_sources": {
+      "city-cloud-pressure": 3772
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3772,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 1.1562,
+        "rss_mb": 33.09
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 1.2188,
+        "rss_mb": 36.57
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 1.4375,
+        "rss_mb": 36.45
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 1.2812,
+        "rss_mb": 36.6
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 1.2344,
+        "rss_mb": 36.01
+      },
+      "runner": {
+        "cpu_seconds": 59.6719,
+        "rss_mb": 38.56
+      },
+      "sumo": {
+        "cpu_seconds": 0.0312,
+        "rss_mb": 22.98
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 5.6094,
+        "rss_mb": 33.43
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 3.25,
+        "rss_mb": 36.64
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 3.5938,
+        "rss_mb": 36.52
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 3.1406,
+        "rss_mb": 36.65
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 3.6094,
+        "rss_mb": 36.07
+      },
+      "runner": {
+        "cpu_seconds": 91.5,
+        "rss_mb": 38.85
+      },
+      "sumo": {
+        "cpu_seconds": 9.3438,
+        "rss_mb": 24.21
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.45,
+      "J1": 36.64,
+      "J2": 36.52,
+      "J3": 36.65,
+      "J4": 36.07,
+      "runner": 38.86,
+      "sumo": 26.14
+    },
+    "api_requests_per_wall_second": 31.736,
+    "simulation_speed_ratio": 7.934
+  },
+  {
+    "mode": "fixed",
+    "vehicles": 1000,
+    "seed": 43,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-160728-fixed-980200",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 320,
+    "simulation_seconds": 1020.0,
+    "wall_seconds": 37.293,
+    "mean_wait_seconds": 69.193,
+    "p95_wait_seconds": 118.0,
+    "mean_depart_delay_seconds": 32.821,
+    "api_requests": 0,
+    "api_p50_ms": null,
+    "api_p95_ms": null,
+    "api_p99_ms": null,
+    "decision_sources": {},
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 4080,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 5.625,
+        "rss_mb": 33.43
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 3.25,
+        "rss_mb": 36.64
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 3.5938,
+        "rss_mb": 36.52
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 3.1406,
+        "rss_mb": 36.65
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 3.6094,
+        "rss_mb": 36.07
+      },
+      "runner": {
+        "cpu_seconds": 91.7031,
+        "rss_mb": 39.0
+      },
+      "sumo": {
+        "cpu_seconds": 0.0938,
+        "rss_mb": 22.96
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 5.9219,
+        "rss_mb": 33.43
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 3.2812,
+        "rss_mb": 36.64
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 3.5938,
+        "rss_mb": 36.52
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 3.1719,
+        "rss_mb": 36.65
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 3.6094,
+        "rss_mb": 36.07
+      },
+      "runner": {
+        "cpu_seconds": 118.2969,
+        "rss_mb": 39.07
+      },
+      "sumo": {
+        "cpu_seconds": 8.625,
+        "rss_mb": 24.16
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.46,
+      "J1": 36.64,
+      "J2": 36.54,
+      "J3": 36.65,
+      "J4": 36.07,
+      "runner": 39.71,
+      "sumo": 26.72
+    },
+    "api_requests_per_wall_second": 0.0,
+    "simulation_speed_ratio": 27.351
+  },
+  {
+    "mode": "local",
+    "vehicles": 1000,
+    "seed": 43,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-160807-local-178500",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 256,
+    "simulation_seconds": 901.0,
+    "wall_seconds": 80.494,
+    "mean_wait_seconds": 33.324,
+    "p95_wait_seconds": 88.0,
+    "mean_depart_delay_seconds": 21.249,
+    "api_requests": 3604,
+    "api_p50_ms": 11.464,
+    "api_p95_ms": 26.478,
+    "api_p99_ms": 29.192,
+    "decision_sources": {
+      "edge-local": 3604
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3604,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 5.9219,
+        "rss_mb": 33.43
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 3.2812,
+        "rss_mb": 36.64
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 3.6094,
+        "rss_mb": 36.52
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 3.1719,
+        "rss_mb": 36.65
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 3.625,
+        "rss_mb": 36.07
+      },
+      "runner": {
+        "cpu_seconds": 118.4062,
+        "rss_mb": 39.32
+      },
+      "sumo": {
+        "cpu_seconds": 0.0156,
+        "rss_mb": 22.91
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 6.5,
+        "rss_mb": 33.73
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 4.4531,
+        "rss_mb": 36.91
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 4.6094,
+        "rss_mb": 36.8
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 4.1719,
+        "rss_mb": 36.94
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 4.5312,
+        "rss_mb": 36.33
+      },
+      "runner": {
+        "cpu_seconds": 149.0781,
+        "rss_mb": 39.36
+      },
+      "sumo": {
+        "cpu_seconds": 9.9375,
+        "rss_mb": 24.03
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.76,
+      "J1": 36.91,
+      "J2": 36.8,
+      "J3": 36.94,
+      "J4": 36.33,
+      "runner": 39.48,
+      "sumo": 26.09
+    },
+    "api_requests_per_wall_second": 44.774,
+    "simulation_speed_ratio": 11.193
+  },
+  {
+    "mode": "cloud",
+    "vehicles": 1000,
+    "seed": 43,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-160928-cloud-895800",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 271,
+    "simulation_seconds": 916.0,
+    "wall_seconds": 124.108,
+    "mean_wait_seconds": 38.774,
+    "p95_wait_seconds": 108.0,
+    "mean_depart_delay_seconds": 22.383,
+    "api_requests": 3664,
+    "api_p50_ms": 24.046,
+    "api_p95_ms": 42.301,
+    "api_p99_ms": 47.289,
+    "decision_sources": {
+      "city-cloud-pressure": 3664
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3664,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 6.5156,
+        "rss_mb": 33.76
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 4.4531,
+        "rss_mb": 36.91
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 4.6094,
+        "rss_mb": 36.8
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 4.1719,
+        "rss_mb": 36.94
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 4.5312,
+        "rss_mb": 36.35
+      },
+      "runner": {
+        "cpu_seconds": 149.2344,
+        "rss_mb": 40.54
+      },
+      "sumo": {
+        "cpu_seconds": 0.0781,
+        "rss_mb": 23.03
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 11.7969,
+        "rss_mb": 33.82
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 6.6719,
+        "rss_mb": 36.88
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 6.9062,
+        "rss_mb": 36.76
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 6.4062,
+        "rss_mb": 36.89
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 6.875,
+        "rss_mb": 36.32
+      },
+      "runner": {
+        "cpu_seconds": 182.8281,
+        "rss_mb": 40.7
+      },
+      "sumo": {
+        "cpu_seconds": 11.4062,
+        "rss_mb": 24.07
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.86,
+      "J1": 36.92,
+      "J2": 36.81,
+      "J3": 36.95,
+      "J4": 36.36,
+      "runner": 40.71,
+      "sumo": 26.05
+    },
+    "api_requests_per_wall_second": 29.523,
+    "simulation_speed_ratio": 7.381
+  },
+  {
+    "mode": "fixed",
+    "vehicles": 1000,
+    "seed": 44,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-161133-fixed-49300",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 292,
+    "simulation_seconds": 954.0,
+    "wall_seconds": 36.821,
+    "mean_wait_seconds": 66.906,
+    "p95_wait_seconds": 118.0,
+    "mean_depart_delay_seconds": 30.123,
+    "api_requests": 0,
+    "api_p50_ms": null,
+    "api_p95_ms": null,
+    "api_p99_ms": null,
+    "decision_sources": {},
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3816,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 11.7969,
+        "rss_mb": 33.82
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 6.6719,
+        "rss_mb": 36.88
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 6.9062,
+        "rss_mb": 36.76
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 6.4062,
+        "rss_mb": 36.89
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 6.875,
+        "rss_mb": 36.32
+      },
+      "runner": {
+        "cpu_seconds": 182.9688,
+        "rss_mb": 40.81
+      },
+      "sumo": {
+        "cpu_seconds": 0.0469,
+        "rss_mb": 22.95
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 12.0,
+        "rss_mb": 33.82
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 6.7031,
+        "rss_mb": 36.88
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 6.9375,
+        "rss_mb": 36.76
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 6.4062,
+        "rss_mb": 36.89
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 6.9062,
+        "rss_mb": 36.35
+      },
+      "runner": {
+        "cpu_seconds": 208.7031,
+        "rss_mb": 40.75
+      },
+      "sumo": {
+        "cpu_seconds": 8.9062,
+        "rss_mb": 24.41
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.87,
+      "J1": 36.88,
+      "J2": 36.76,
+      "J3": 36.89,
+      "J4": 36.35,
+      "runner": 41.64,
+      "sumo": 26.73
+    },
+    "api_requests_per_wall_second": 0.0,
+    "simulation_speed_ratio": 25.909
+  },
+  {
+    "mode": "local",
+    "vehicles": 1000,
+    "seed": 44,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-161211-local-60100",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 277,
+    "simulation_seconds": 999.0,
+    "wall_seconds": 84.189,
+    "mean_wait_seconds": 44.651,
+    "p95_wait_seconds": 113.0,
+    "mean_depart_delay_seconds": 22.477,
+    "api_requests": 3996,
+    "api_p50_ms": 4.215,
+    "api_p95_ms": 26.221,
+    "api_p99_ms": 28.904,
+    "decision_sources": {
+      "edge-local": 3996
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3996,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 12.0,
+        "rss_mb": 33.82
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 6.7031,
+        "rss_mb": 36.88
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 6.9375,
+        "rss_mb": 36.76
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 6.4062,
+        "rss_mb": 36.89
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 6.9062,
+        "rss_mb": 36.35
+      },
+      "runner": {
+        "cpu_seconds": 208.8906,
+        "rss_mb": 41.0
+      },
+      "sumo": {
+        "cpu_seconds": 0.0156,
+        "rss_mb": 22.84
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 12.5469,
+        "rss_mb": 33.88
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 7.7656,
+        "rss_mb": 36.96
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 7.9844,
+        "rss_mb": 36.84
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 7.3594,
+        "rss_mb": 36.97
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 7.9375,
+        "rss_mb": 36.43
+      },
+      "runner": {
+        "cpu_seconds": 242.1562,
+        "rss_mb": 40.43
+      },
+      "sumo": {
+        "cpu_seconds": 10.0312,
+        "rss_mb": 24.14
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.91,
+      "J1": 36.96,
+      "J2": 36.84,
+      "J3": 36.97,
+      "J4": 36.43,
+      "runner": 41.0,
+      "sumo": 26.23
+    },
+    "api_requests_per_wall_second": 47.465,
+    "simulation_speed_ratio": 11.866
+  },
+  {
+    "mode": "cloud",
+    "vehicles": 1000,
+    "seed": 44,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-161336-cloud-392300",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 287,
+    "simulation_seconds": 1026.0,
+    "wall_seconds": 136.229,
+    "mean_wait_seconds": 48.326,
+    "p95_wait_seconds": 129.0,
+    "mean_depart_delay_seconds": 23.258,
+    "api_requests": 4104,
+    "api_p50_ms": 23.145,
+    "api_p95_ms": 41.833,
+    "api_p99_ms": 47.62,
+    "decision_sources": {
+      "city-cloud-pressure": 4104
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 4104,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 12.5469,
+        "rss_mb": 33.88
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 7.7656,
+        "rss_mb": 36.96
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 7.9844,
+        "rss_mb": 36.84
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 7.375,
+        "rss_mb": 36.97
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 7.9531,
+        "rss_mb": 36.43
+      },
+      "runner": {
+        "cpu_seconds": 242.3281,
+        "rss_mb": 40.69
+      },
+      "sumo": {
+        "cpu_seconds": 0.0312,
+        "rss_mb": 22.94
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 17.75,
+        "rss_mb": 34.05
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 10.1719,
+        "rss_mb": 36.94
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 10.1719,
+        "rss_mb": 36.83
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 9.8438,
+        "rss_mb": 36.95
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 10.2344,
+        "rss_mb": 36.41
+      },
+      "runner": {
+        "cpu_seconds": 279.7344,
+        "rss_mb": 40.79
+      },
+      "sumo": {
+        "cpu_seconds": 11.9844,
+        "rss_mb": 23.93
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 34.07,
+      "J1": 36.98,
+      "J2": 36.86,
+      "J3": 36.99,
+      "J4": 36.45,
+      "runner": 40.78,
+      "sumo": 26.29
+    },
+    "api_requests_per_wall_second": 30.126,
+    "simulation_speed_ratio": 7.531
+  },
+  {
+    "mode": "cloud",
+    "vehicles": 3000,
+    "seed": 42,
+    "demand_seconds": 600,
+    "max_seconds": 2400,
+    "pace": 0.0,
+    "outage": false,
+    "run_id": "20261206-161554-cloud-648600",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 3000,
+    "departed": 3000,
+    "completed": 2875,
+    "unfinished": 125,
+    "not_inserted": 0,
+    "peak_active": 364,
+    "simulation_seconds": 2400.0,
+    "wall_seconds": 353.675,
+    "mean_wait_seconds": 76.734,
+    "p95_wait_seconds": 101.0,
+    "mean_depart_delay_seconds": 631.857,
+    "api_requests": 9600,
+    "api_p50_ms": 22.172,
+    "api_p95_ms": 41.232,
+    "api_p99_ms": 48.481,
+    "decision_sources": {
+      "city-cloud-pressure": 9600
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 9600,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 17.75,
+        "rss_mb": 34.11
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 10.1719,
+        "rss_mb": 36.94
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 10.1719,
+        "rss_mb": 36.83
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 9.8438,
+        "rss_mb": 36.97
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 10.2344,
+        "rss_mb": 36.45
+      },
+      "runner": {
+        "cpu_seconds": 279.8438,
+        "rss_mb": 41.16
+      },
+      "sumo": {
+        "cpu_seconds": 0.0469,
+        "rss_mb": 23.08
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 30.6094,
+        "rss_mb": 34.35
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 15.5,
+        "rss_mb": 37.02
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 15.6562,
+        "rss_mb": 36.9
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 15.8281,
+        "rss_mb": 37.05
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 15.8125,
+        "rss_mb": 36.54
+      },
+      "runner": {
+        "cpu_seconds": 390.2344,
+        "rss_mb": 41.04
+      },
+      "sumo": {
+        "cpu_seconds": 44.9688,
+        "rss_mb": 29.93
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 34.38,
+      "J1": 37.02,
+      "J2": 36.9,
+      "J3": 37.05,
+      "J4": 36.54,
+      "runner": 41.25,
+      "sumo": 35.52
+    },
+    "api_requests_per_wall_second": 27.144,
+    "simulation_speed_ratio": 6.786
+  },
+  {
+    "mode": "cloud",
+    "vehicles": 1000,
+    "seed": 42,
+    "demand_seconds": 600,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": true,
+    "run_id": "20261206-162148-cloud-19600",
+    "engine": "Eclipse SUMO 1.29.0",
+    "junctions": 4,
+    "demand_total": 1000,
+    "departed": 1000,
+    "completed": 1000,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 265,
+    "simulation_seconds": 934.0,
+    "wall_seconds": 313.518,
+    "mean_wait_seconds": 35.667,
+    "p95_wait_seconds": 94.0,
+    "mean_depart_delay_seconds": 16.167,
+    "api_requests": 3736,
+    "api_p50_ms": 24.344,
+    "api_p95_ms": 809.162,
+    "api_p99_ms": 833.774,
+    "decision_sources": {
+      "city-cloud-pressure": 3496,
+      "edge-safe-degraded": 240
+    },
+    "colliding_vehicle_events": 0,
+    "teleports": 0,
+    "events": 3736,
+    "scope": "straight-only four-junction signal coordination; reservation core tested separately",
+    "resources_start": {
+      "cloud": {
+        "pid": 27416,
+        "cpu_seconds": 30.625,
+        "rss_mb": 34.35
+      },
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 15.5,
+        "rss_mb": 37.02
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 15.6562,
+        "rss_mb": 36.9
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 15.8281,
+        "rss_mb": 37.05
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 15.8125,
+        "rss_mb": 36.54
+      },
+      "runner": {
+        "cpu_seconds": 390.3906,
+        "rss_mb": 42.59
+      },
+      "sumo": {
+        "cpu_seconds": 0.0312,
+        "rss_mb": 22.94
+      }
+    },
+    "resources_end": {
+      "J1": {
+        "pid": 21012,
+        "cpu_seconds": 18.1719,
+        "rss_mb": 37.05
+      },
+      "J2": {
+        "pid": 12244,
+        "cpu_seconds": 17.7812,
+        "rss_mb": 36.95
+      },
+      "J3": {
+        "pid": 44456,
+        "cpu_seconds": 18.2656,
+        "rss_mb": 37.14
+      },
+      "J4": {
+        "pid": 26696,
+        "cpu_seconds": 18.3125,
+        "rss_mb": 36.62
+      },
+      "cloud": {
+        "pid": 28360,
+        "cpu_seconds": 4.1406,
+        "rss_mb": 33.48
+      },
+      "runner": {
+        "cpu_seconds": 423.5469,
+        "rss_mb": 42.6
+      },
+      "sumo": {
+        "cpu_seconds": 9.6719,
+        "rss_mb": 24.24
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 34.38,
+      "J1": 37.05,
+      "J2": 36.95,
+      "J3": 37.14,
+      "J4": 36.62,
+      "runner": 42.74,
+      "sumo": 26.07
+    },
+    "api_requests_per_wall_second": 11.916,
+    "simulation_speed_ratio": 2.979
+  }
+]

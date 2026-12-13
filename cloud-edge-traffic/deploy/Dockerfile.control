@@ -1,0 +1,8 @@
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 BIND_HOST=0.0.0.0
+COPY services ./services
+COPY shared ./shared
+COPY deploy/prepare_research_db.py ./deploy/prepare_research_db.py
+COPY deploy/migrations ./deploy/migrations
+CMD ["python", "-B", "-m", "deploy.prepare_research_db", "--serve"]

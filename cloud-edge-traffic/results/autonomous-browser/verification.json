@@ -1,0 +1,16 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "errors": [],
+  "run_id": "20261206-182019-reservation-331400",
+  "actual_ticket_selected": true,
+  "refresh_readback": true,
+  "replay_at_200": true,
+  "desktop_no_overflow": true,
+  "mobile_no_overflow": true,
+  "reduced_motion": true,
+  "incident_stages": [
+    "cleared",
+    "dispatched",
+    "on_scene"
+  ]
+}

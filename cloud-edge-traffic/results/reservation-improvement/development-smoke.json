@@ -1,0 +1,31 @@
+{
+  "run_id": "20261207-202517-reservation-870400",
+  "config": {
+    "network": "city24",
+    "coordination": "local",
+    "origin": "W1",
+    "destination": "E2",
+    "traffic_pattern": "mixed",
+    "demand_profile": "commute_day",
+    "scheduling": "demand_aware",
+    "reservation_policy": "convoy",
+    "control_location": "edge",
+    "cloud_url": "http://127.0.0.1:8000",
+    "planner_location": "host",
+    "cloud_delay_seconds": 0.0,
+    "cloud_delay_model": "configured",
+    "mode": "reservation",
+    "vehicles": 96,
+    "seed": 71,
+    "demand_seconds": 300,
+    "max_seconds": 1800,
+    "pace": 0.0,
+    "outage": false,
+    "incident_mode": "off",
+    "breakdown_rate": 1e-06,
+    "incident_seed": 777,
+    "max_incidents": 3,
+    "flow_case": "mixed",
+    "incident_seed_source": "specified"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "20261208-221746-reservation-91300",
+  "vehicle_id": "v000134",
+  "first_change_started": 589,
+  "first_change_completed": 592.5,
+  "guard_triggered": 593,
+  "cause": "Intermediate lane of a previously prepared two-stage left turn was mistaken for a newly late approach",
+  "fix": "Retain preparation ownership across adjacent changes; keep speed and final 50m constraints",
+  "native_regression": "tests/test_native_alignment.py"
+}

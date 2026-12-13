@@ -1,0 +1,66 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "page_errors": [],
+  "runs": [
+    {
+      "run_id": "20261207-192745-fixed-256700",
+      "mode": "fixed",
+      "control_location": "edge",
+      "planner_location": "host",
+      "completed": 48,
+      "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+      "control_requests": 7146
+    },
+    {
+      "run_id": "20261207-192840-local-151900",
+      "mode": "local",
+      "control_location": "edge",
+      "planner_location": "host",
+      "completed": 48,
+      "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+      "control_requests": 3447
+    },
+    {
+      "run_id": "20261207-192909-reservation-715200",
+      "mode": "reservation",
+      "control_location": "edge",
+      "planner_location": "host",
+      "completed": 48,
+      "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+      "control_requests": 4697
+    },
+    {
+      "run_id": "20261207-192948-reservation-179800",
+      "mode": "reservation",
+      "control_location": "cloud",
+      "planner_location": "container",
+      "completed": 48,
+      "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+      "control_requests": 4697
+    }
+  ],
+  "spillback_replay": {
+    "run_id": "20261207-160424-reservation-415300",
+    "time": 960.0,
+    "corridors": [
+      "J07>J08"
+    ],
+    "mode": "reservation",
+    "coordination": "local"
+  },
+  "cloud_history_reread": true,
+  "actual_container_monitoring": true,
+  "mobile_no_overflow": true,
+  "reduced_motion": true,
+  "web_sha256": {
+    "web\\app.js": "50e3645c3bb40501eccae544c2b99dff58fd7c613dad343beea3e4584adfa43d",
+    "web\\city-view.js": "d282b56e657c6dbd90b3b3ec68cd21f4b257cf154b3d1064819b2d25dd1773ab",
+    "web\\experiment-options.js": "8ba2698844e9ba24119165c5144f5b25ef4431cc48101fb11a75b541cbe05f91",
+    "web\\incident-view.js": "123f8fe1b469683233bfa90d5771303a773c55c65c18f0b65c219a96cedd0c4a",
+    "web\\map.js": "71178973238a6ff445f4c54a6f1b5ede0e9c4062e2dbe8d19fc2a32e1f09d8d1",
+    "web\\native-signal-view.js": "1f1f3de1b5fc0d32c3dff3366d06aaeafd36ea8b2890014954982397e0c3caba",
+    "web\\peak-view.js": "4bfc9829c8b73a8f959cd2ef960f4b5ea9618102dd9a354f6ea7323001c40fab",
+    "web\\research-view.js": "9a9714d30c1b3baf5a10f65ffdd809881f6abf249580430fced8aa5ae22ee1fb",
+    "web\\reservation-view.js": "752b2f987a81e56800a49351a7cfc2b63795edbd7a1b4d59a17ca135e4b60108"
+  }
+}

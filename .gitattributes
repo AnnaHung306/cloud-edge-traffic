@@ -1,0 +1,9 @@
+# Experiment manifests hash exact source bytes; preserve existing line endings.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.pdf binary
+*.docx binary
+*.zip binary

@@ -1,0 +1,22 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "display_source_hash": "bfc1bf96dd0c4529e1d396d1215a4f10d557875246727108d24574564f6b348d",
+  "page_errors": [],
+  "new_run": {
+    "run_id": "20261213-083716-reservation-465700",
+    "completed": 24,
+    "validation": "passed"
+  },
+  "saved_replay": {
+    "run_id": "20261209-143118-reservation-62300",
+    "time_s": 15.0,
+    "vehicle_id": "v000016",
+    "speed_ceiling_native_mps": 11.084,
+    "speed_ceiling_km_hr": 39.9024,
+    "text": "GUIDE · 車道 1 · 速度指令 39.90 km/hr｜遠處預約 249.4 m · 當時 38.88 km/hr｜預定進入 35.0 s · 接近時另驗安全放行｜資源時窗 35.0–42.0 s｜進入目標 35.0 s｜planned｜通行紀錄 advance:20261209-143118-reservation-62300:J13:1:v000016｜安全檢查：approach_at_road_limit"
+  },
+  "measurement_source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "stopped_speed": "v000478 · 0.00 km/hr · M17x18_J17_0",
+  "rescue_walk_speed_km_hr": 5.04,
+  "status": "passed"
+}

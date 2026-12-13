@@ -1,0 +1,1 @@
+{"synthetic": true, "profile": "offpeak", "periods": [{"name": "offpeak", "start": 0, "end": 120, "relative_rate": 1, "represented_clock": "離峰"}], "note": "Demand windows represent time-of-day patterns; motion keeps real simulation seconds."}

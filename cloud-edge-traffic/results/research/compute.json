@@ -1,0 +1,5188 @@
+{
+  "status": "complete",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.5",
+    "logical_cpus": 22,
+    "location": "one laptop + Docker Desktop Linux VM; not remote cloud",
+    "worker_python": "3.13.18 (main, Nov 24 2026, 05:01:16) [GCC 14.2.0]"
+  },
+  "payload_bytes": {
+    "200": 202428,
+    "500": 473781,
+    "1000": 930990,
+    "2000": 1830945
+  },
+  "component": [
+    {
+      "trips": 200,
+      "repeat": 0,
+      "method": "direct",
+      "seconds": 0.0056505000102333724,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 200,
+      "repeat": 0,
+      "method": "host-http",
+      "seconds": 0.030817999999271706,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 200,
+      "repeat": 0,
+      "method": "container-worker",
+      "seconds": 0.14628580000135116,
+      "client_cpu_seconds": 0.0,
+      "job_id": "component-76339477130c49a592afb0cc6e37508f",
+      "created": 1796575789.453641,
+      "started": 1796575789.5016167,
+      "finished": 1796575789.5508072,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.006010845005221199,
+        "cpu_seconds": 0.005849224000000319,
+        "peak_rss_mb": 26.45703125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "764bb8563b9d0b702c923289754b88e209356f4ea41656b150c056dcdbc810d1",
+      "queue_seconds": 0.047975778579711914,
+      "server_end_to_end_seconds": 0.09716629981994629
+    },
+    {
+      "trips": 200,
+      "repeat": 1,
+      "method": "host-http",
+      "seconds": 0.032292200019583106,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 200,
+      "repeat": 1,
+      "method": "container-worker",
+      "seconds": 0.14413250001962297,
+      "client_cpu_seconds": 0.0,
+      "job_id": "component-3a507b20f3f6471eb3bf889ab7ffdd87",
+      "created": 1796575789.6468263,
+      "started": 1796575789.6910133,
+      "finished": 1796575789.7389886,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.006512233994726557,
+        "cpu_seconds": 0.006333951000000226,
+        "peak_rss_mb": 26.45703125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "764bb8563b9d0b702c923289754b88e209356f4ea41656b150c056dcdbc810d1",
+      "queue_seconds": 0.044187068939208984,
+      "server_end_to_end_seconds": 0.0921623706817627
+    },
+    {
+      "trips": 200,
+      "repeat": 1,
+      "method": "direct",
+      "seconds": 0.004629500006558374,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 200,
+      "repeat": 2,
+      "method": "container-worker",
+      "seconds": 0.1986685000010766,
+      "client_cpu_seconds": 0.03125,
+      "job_id": "component-f41b7f1902bb4b15bb40387df683c8e1",
+      "created": 1796575789.8109632,
+      "started": 1796575789.8859255,
+      "finished": 1796575789.9343872,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.009897838994220365,
+        "cpu_seconds": 0.009631647000000854,
+        "peak_rss_mb": 26.45703125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "764bb8563b9d0b702c923289754b88e209356f4ea41656b150c056dcdbc810d1",
+      "queue_seconds": 0.07496237754821777,
+      "server_end_to_end_seconds": 0.12342405319213867
+    },
+    {
+      "trips": 200,
+      "repeat": 2,
+      "method": "direct",
+      "seconds": 0.0045034999784547836,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 200,
+      "repeat": 2,
+      "method": "host-http",
+      "seconds": 0.030812199984211475,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 200,
+      "repeat": 3,
+      "method": "direct",
+      "seconds": 0.004134300019359216,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 200,
+      "repeat": 3,
+      "method": "host-http",
+      "seconds": 0.022342199983540922,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 200,
+      "repeat": 3,
+      "method": "container-worker",
+      "seconds": 0.11893540000892244,
+      "client_cpu_seconds": 0.015625,
+      "job_id": "component-5b80c9db2f7e4a09b90294e1e7c64f57",
+      "created": 1796575790.0743933,
+      "started": 1796575790.0912504,
+      "finished": 1796575790.1298366,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.005418950997409411,
+        "cpu_seconds": 0.005271035999999896,
+        "peak_rss_mb": 26.45703125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "764bb8563b9d0b702c923289754b88e209356f4ea41656b150c056dcdbc810d1",
+      "queue_seconds": 0.016857147216796875,
+      "server_end_to_end_seconds": 0.05544328689575195
+    },
+    {
+      "trips": 200,
+      "repeat": 4,
+      "method": "host-http",
+      "seconds": 0.02447910001501441,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 200,
+      "repeat": 4,
+      "method": "container-worker",
+      "seconds": 0.11849449999863282,
+      "client_cpu_seconds": 0.015625,
+      "job_id": "component-f281f5d317b14e6dac6687983ce99852",
+      "created": 1796575790.2256799,
+      "started": 1796575790.2768512,
+      "finished": 1796575790.3097813,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.003885197002091445,
+        "cpu_seconds": 0.0037799970000005345,
+        "peak_rss_mb": 26.45703125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "764bb8563b9d0b702c923289754b88e209356f4ea41656b150c056dcdbc810d1",
+      "queue_seconds": 0.051171302795410156,
+      "server_end_to_end_seconds": 0.08410143852233887
+    },
+    {
+      "trips": 200,
+      "repeat": 4,
+      "method": "direct",
+      "seconds": 0.006049099989468232,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 500,
+      "repeat": 0,
+      "method": "direct",
+      "seconds": 0.00995210002292879,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 500,
+      "repeat": 0,
+      "method": "host-http",
+      "seconds": 0.03736469999421388,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 500,
+      "repeat": 0,
+      "method": "container-worker",
+      "seconds": 0.1547759999812115,
+      "client_cpu_seconds": 0.015625,
+      "job_id": "component-8f97ab427b194cc4a489fa20b1a7f58f",
+      "created": 1796575790.64243,
+      "started": 1796575790.6825435,
+      "finished": 1796575790.7355568,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.012728825997328386,
+        "cpu_seconds": 0.012389907999999394,
+        "peak_rss_mb": 29.05859375,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "16c7ea43c1dc57d2f561ca43efa4a27fb83f07b50af66111b24035466e500398",
+      "queue_seconds": 0.04011344909667969,
+      "server_end_to_end_seconds": 0.09312677383422852
+    },
+    {
+      "trips": 500,
+      "repeat": 1,
+      "method": "host-http",
+      "seconds": 0.04068370000459254,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 500,
+      "repeat": 1,
+      "method": "container-worker",
+      "seconds": 0.16440189999411814,
+      "client_cpu_seconds": 0.0,
+      "job_id": "component-53a201df7af0421fa0dc9c3432795dbf",
+      "created": 1796575790.8505723,
+      "started": 1796575790.8921926,
+      "finished": 1796575790.941619,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.009242859996447805,
+        "cpu_seconds": 0.008994246999998623,
+        "peak_rss_mb": 29.23828125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "16c7ea43c1dc57d2f561ca43efa4a27fb83f07b50af66111b24035466e500398",
+      "queue_seconds": 0.04162025451660156,
+      "server_end_to_end_seconds": 0.09104657173156738
+    },
+    {
+      "trips": 500,
+      "repeat": 1,
+      "method": "direct",
+      "seconds": 0.009346599981654435,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 500,
+      "repeat": 2,
+      "method": "container-worker",
+      "seconds": 0.17683409998426214,
+      "client_cpu_seconds": 0.03125,
+      "job_id": "component-7daa8a5b08704d90af5428ff38efc036",
+      "created": 1796575791.054176,
+      "started": 1796575791.0868318,
+      "finished": 1796575791.1431465,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.009496567006863188,
+        "cpu_seconds": 0.009241746999999023,
+        "peak_rss_mb": 29.29296875,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "16c7ea43c1dc57d2f561ca43efa4a27fb83f07b50af66111b24035466e500398",
+      "queue_seconds": 0.03265571594238281,
+      "server_end_to_end_seconds": 0.08897042274475098
+    },
+    {
+      "trips": 500,
+      "repeat": 2,
+      "method": "direct",
+      "seconds": 0.01135060001979582,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 500,
+      "repeat": 2,
+      "method": "host-http",
+      "seconds": 0.04620069998782128,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 500,
+      "repeat": 3,
+      "method": "direct",
+      "seconds": 0.011129999998956919,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 500,
+      "repeat": 3,
+      "method": "host-http",
+      "seconds": 0.054267700004857033,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 500,
+      "repeat": 3,
+      "method": "container-worker",
+      "seconds": 0.19954309999593534,
+      "client_cpu_seconds": 0.0,
+      "job_id": "component-609024c00fc648738460cb07316ce7b5",
+      "created": 1796575791.353276,
+      "started": 1796575791.405107,
+      "finished": 1796575791.486466,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.016576437999901827,
+        "cpu_seconds": 0.016133053999999092,
+        "peak_rss_mb": 29.30078125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "16c7ea43c1dc57d2f561ca43efa4a27fb83f07b50af66111b24035466e500398",
+      "queue_seconds": 0.05183100700378418,
+      "server_end_to_end_seconds": 0.13318991661071777
+    },
+    {
+      "trips": 500,
+      "repeat": 4,
+      "method": "host-http",
+      "seconds": 0.04058379997150041,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 500,
+      "repeat": 4,
+      "method": "container-worker",
+      "seconds": 0.18066779998480342,
+      "client_cpu_seconds": 0.015625,
+      "job_id": "component-7b99a0e282b94a13b6d7bc1071eb003e",
+      "created": 1796575791.615952,
+      "started": 1796575791.6649492,
+      "finished": 1796575791.7326958,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.014116771002591122,
+        "cpu_seconds": 0.013740372999999195,
+        "peak_rss_mb": 29.30078125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "16c7ea43c1dc57d2f561ca43efa4a27fb83f07b50af66111b24035466e500398",
+      "queue_seconds": 0.04899716377258301,
+      "server_end_to_end_seconds": 0.11674380302429199
+    },
+    {
+      "trips": 500,
+      "repeat": 4,
+      "method": "direct",
+      "seconds": 0.010426299995742738,
+      "client_cpu_seconds": 0.0
+    },
+    {
+      "trips": 1000,
+      "repeat": 0,
+      "method": "direct",
+      "seconds": 0.023967400018591434,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 1000,
+      "repeat": 0,
+      "method": "host-http",
+      "seconds": 0.0744946000049822,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 1000,
+      "repeat": 0,
+      "method": "container-worker",
+      "seconds": 0.2910942000162322,
+      "client_cpu_seconds": 0.0,
+      "job_id": "component-5f12d37d43974923bbf98a4c7ac64ced",
+      "created": 1796575792.3283515,
+      "started": 1796575792.4149399,
+      "finished": 1796575792.526441,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.020558653995976783,
+        "cpu_seconds": 0.020008133999999345,
+        "peak_rss_mb": 33.49609375,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "fd8c5aeadb132680b17db133008c2fb6ad31d3a53238b7d19285136a89c5ba1f",
+      "queue_seconds": 0.08658838272094727,
+      "server_end_to_end_seconds": 0.198089599609375
+    },
+    {
+      "trips": 1000,
+      "repeat": 1,
+      "method": "host-http",
+      "seconds": 0.06022569999913685,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 1000,
+      "repeat": 1,
+      "method": "container-worker",
+      "seconds": 0.32145290001062676,
+      "client_cpu_seconds": 0.046875,
+      "job_id": "component-3d09b598eb2640ebaad862fcac3caf47",
+      "created": 1796575792.722925,
+      "started": 1796575792.8257992,
+      "finished": 1796575792.9286292,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.030126693003694527,
+        "cpu_seconds": 0.029321463999998798,
+        "peak_rss_mb": 33.94921875,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "fd8c5aeadb132680b17db133008c2fb6ad31d3a53238b7d19285136a89c5ba1f",
+      "queue_seconds": 0.1028742790222168,
+      "server_end_to_end_seconds": 0.2057042121887207
+    },
+    {
+      "trips": 1000,
+      "repeat": 1,
+      "method": "direct",
+      "seconds": 0.021067399997264147,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 1000,
+      "repeat": 2,
+      "method": "container-worker",
+      "seconds": 0.22278400001232512,
+      "client_cpu_seconds": 0.03125,
+      "job_id": "component-1a1faaa9c69f481a89a80a01928434ee",
+      "created": 1796575793.0773416,
+      "started": 1796575793.092472,
+      "finished": 1796575793.1857631,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.023331618001975585,
+        "cpu_seconds": 0.022707670999999152,
+        "peak_rss_mb": 34.23828125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "fd8c5aeadb132680b17db133008c2fb6ad31d3a53238b7d19285136a89c5ba1f",
+      "queue_seconds": 0.01513051986694336,
+      "server_end_to_end_seconds": 0.10842156410217285
+    },
+    {
+      "trips": 1000,
+      "repeat": 2,
+      "method": "direct",
+      "seconds": 0.02067860000533983,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 1000,
+      "repeat": 2,
+      "method": "host-http",
+      "seconds": 0.08510769999702461,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 1000,
+      "repeat": 3,
+      "method": "direct",
+      "seconds": 0.021193299995502457,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 1000,
+      "repeat": 3,
+      "method": "host-http",
+      "seconds": 0.08974160000798292,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 1000,
+      "repeat": 3,
+      "method": "container-worker",
+      "seconds": 0.2523419999924954,
+      "client_cpu_seconds": 0.0,
+      "job_id": "component-58bd67a5586e490db4cda6be0e8f78dc",
+      "created": 1796575793.5388024,
+      "started": 1796575793.5916817,
+      "finished": 1796575793.6783764,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.026722807000624016,
+        "cpu_seconds": 0.026018710999998973,
+        "peak_rss_mb": 34.23828125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "fd8c5aeadb132680b17db133008c2fb6ad31d3a53238b7d19285136a89c5ba1f",
+      "queue_seconds": 0.05287933349609375,
+      "server_end_to_end_seconds": 0.1395740509033203
+    },
+    {
+      "trips": 1000,
+      "repeat": 4,
+      "method": "host-http",
+      "seconds": 0.06793449999531731,
+      "client_cpu_seconds": 0.015625
+    },
+    {
+      "trips": 1000,
+      "repeat": 4,
+      "method": "container-worker",
+      "seconds": 0.33438610000303015,
+      "client_cpu_seconds": 0.03125,
+      "job_id": "component-338d49a735c64f7ba967d19da8f67392",
+      "created": 1796575793.8758395,
+      "started": 1796575793.9551053,
+      "finished": 1796575794.0468867,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.02111544100625906,
+        "cpu_seconds": 0.020559624000000554,
+        "peak_rss_mb": 34.23828125,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "fd8c5aeadb132680b17db133008c2fb6ad31d3a53238b7d19285136a89c5ba1f",
+      "queue_seconds": 0.07926583290100098,
+      "server_end_to_end_seconds": 0.17104721069335938
+    },
+    {
+      "trips": 1000,
+      "repeat": 4,
+      "method": "direct",
+      "seconds": 0.027484599995659664,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 2000,
+      "repeat": 0,
+      "method": "direct",
+      "seconds": 0.041541699989466,
+      "client_cpu_seconds": 0.046875
+    },
+    {
+      "trips": 2000,
+      "repeat": 0,
+      "method": "host-http",
+      "seconds": 0.13345010002376512,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 2000,
+      "repeat": 0,
+      "method": "container-worker",
+      "seconds": 0.43797249998897314,
+      "client_cpu_seconds": 0.046875,
+      "job_id": "component-45b410785b1e42aaa7f331d05a8e3271",
+      "created": 1796575795.248361,
+      "started": 1796575795.3488998,
+      "finished": 1796575795.5100331,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.047334221002529375,
+        "cpu_seconds": 0.04608712299999951,
+        "peak_rss_mb": 42.03515625,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+      "queue_seconds": 0.10053873062133789,
+      "server_end_to_end_seconds": 0.2616720199584961
+    },
+    {
+      "trips": 2000,
+      "repeat": 1,
+      "method": "host-http",
+      "seconds": 0.13373699999647215,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 2000,
+      "repeat": 1,
+      "method": "container-worker",
+      "seconds": 0.4616978999983985,
+      "client_cpu_seconds": 0.046875,
+      "job_id": "component-80124bc618ea408f999f052e68fed73a",
+      "created": 1796575795.8400576,
+      "started": 1796575795.9358015,
+      "finished": 1796575796.1307592,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.061930062001920305,
+        "cpu_seconds": 0.06029831999999935,
+        "peak_rss_mb": 43.03515625,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+      "queue_seconds": 0.09574389457702637,
+      "server_end_to_end_seconds": 0.29070162773132324
+    },
+    {
+      "trips": 2000,
+      "repeat": 1,
+      "method": "direct",
+      "seconds": 0.040497199981473386,
+      "client_cpu_seconds": 0.046875
+    },
+    {
+      "trips": 2000,
+      "repeat": 2,
+      "method": "container-worker",
+      "seconds": 0.39473619998898357,
+      "client_cpu_seconds": 0.03125,
+      "job_id": "component-5d7195ec90804ee2a8a19b7951a2972c",
+      "created": 1796575796.360753,
+      "started": 1796575796.4262712,
+      "finished": 1796575796.5937483,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.051531367003917694,
+        "cpu_seconds": 0.050173236999999204,
+        "peak_rss_mb": 43.03515625,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+      "queue_seconds": 0.06551814079284668,
+      "server_end_to_end_seconds": 0.23299527168273926
+    },
+    {
+      "trips": 2000,
+      "repeat": 2,
+      "method": "direct",
+      "seconds": 0.03729149998980574,
+      "client_cpu_seconds": 0.046875
+    },
+    {
+      "trips": 2000,
+      "repeat": 2,
+      "method": "host-http",
+      "seconds": 0.13652640001964755,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 2000,
+      "repeat": 3,
+      "method": "direct",
+      "seconds": 0.04716200000257231,
+      "client_cpu_seconds": 0.0625
+    },
+    {
+      "trips": 2000,
+      "repeat": 3,
+      "method": "host-http",
+      "seconds": 0.14262349999626167,
+      "client_cpu_seconds": 0.03125
+    },
+    {
+      "trips": 2000,
+      "repeat": 3,
+      "method": "container-worker",
+      "seconds": 0.45626450001145713,
+      "client_cpu_seconds": 0.015625,
+      "job_id": "component-39caf6fab751490a81bc855653421bc1",
+      "created": 1796575797.192142,
+      "started": 1796575797.2950711,
+      "finished": 1796575797.4804344,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.04870749799738405,
+        "cpu_seconds": 0.047423175000000484,
+        "peak_rss_mb": 43.03515625,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+      "queue_seconds": 0.10292911529541016,
+      "server_end_to_end_seconds": 0.28829240798950195
+    },
+    {
+      "trips": 2000,
+      "repeat": 4,
+      "method": "host-http",
+      "seconds": 0.17228780000004917,
+      "client_cpu_seconds": 0.046875
+    },
+    {
+      "trips": 2000,
+      "repeat": 4,
+      "method": "container-worker",
+      "seconds": 0.4917245999968145,
+      "client_cpu_seconds": 0.046875,
+      "job_id": "component-6aa31c71d6514962a4eb48a3d1eda036",
+      "created": 1796575797.4785893,
+      "started": 1796575797.1578953,
+      "finished": 1796575797.3580732,
+      "worker": "bfc5a86cf1ae:1",
+      "attempts": 1,
+      "metrics": {
+        "compute_seconds": 0.0514606719953008,
+        "cpu_seconds": 0.05010624700000044,
+        "peak_rss_mb": 43.03515625,
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "bfc5a86cf1ae:1"
+      },
+      "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+      "queue_seconds": -0.3206939697265625,
+      "server_end_to_end_seconds": -0.12051606178283691
+    },
+    {
+      "trips": 2000,
+      "repeat": 4,
+      "method": "direct",
+      "seconds": 0.05319370000506751,
+      "client_cpu_seconds": 0.0625
+    }
+  ],
+  "scaling": [
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 1,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 1,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 0,
+      "seconds": 3.1909459000162315,
+      "submission_seconds": 1.6437437999993563,
+      "jobs_per_second": 3.760640379374329,
+      "worker_compute_cpu_seconds": 0.6445850760000003,
+      "worker_compute_wall_seconds": 0.6621791449870216,
+      "queue_max_seconds": 1.41471266746521,
+      "records": [
+        {
+          "job_id": "batch-5dc96fd03ca64cc7a57b775b66bf3561",
+          "created": 1796575802.2389286,
+          "started": 1796575802.3103487,
+          "finished": 1796575802.5196626,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0514572859974578,
+            "cpu_seconds": 0.05009139899999937,
+            "peak_rss_mb": 43.515625,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07142019271850586,
+          "server_end_to_end_seconds": 0.2807340621948242
+        },
+        {
+          "job_id": "batch-05d48935aac4484ea1e18629346b62f7",
+          "created": 1796575802.4282522,
+          "started": 1796575802.5931075,
+          "finished": 1796575802.794364,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04556901199975982,
+            "cpu_seconds": 0.044357660000001076,
+            "peak_rss_mb": 50.015625,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1648552417755127,
+          "server_end_to_end_seconds": 0.36611175537109375
+        },
+        {
+          "job_id": "batch-8fe030777b084283b1d4216f5be95aa0",
+          "created": 1796575802.5824988,
+          "started": 1796575802.8603783,
+          "finished": 1796575803.0251617,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05708053700072924,
+            "cpu_seconds": 0.05556419099999843,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.2778794765472412,
+          "server_end_to_end_seconds": 0.44266295433044434
+        },
+        {
+          "job_id": "batch-6a22e03d7c42437b8b1456f4ae56367e",
+          "created": 1796575802.7063158,
+          "started": 1796575803.0892665,
+          "finished": 1796575803.3510144,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.056791148002957925,
+            "cpu_seconds": 0.05528238399999985,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.3829507827758789,
+          "server_end_to_end_seconds": 0.6446986198425293
+        },
+        {
+          "job_id": "batch-c0cbc10f1c014d55b547095819f4e81a",
+          "created": 1796575802.8428352,
+          "started": 1796575803.4551065,
+          "finished": 1796575803.7809553,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07471400599752087,
+            "cpu_seconds": 0.07272927299999843,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.6122713088989258,
+          "server_end_to_end_seconds": 0.9381201267242432
+        },
+        {
+          "job_id": "batch-8b8b22de21b5447a8ccd9086369be18e",
+          "created": 1796575802.956973,
+          "started": 1796575803.8903372,
+          "finished": 1796575804.0516906,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04835340599674964,
+            "cpu_seconds": 0.04706940600000031,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.9333641529083252,
+          "server_end_to_end_seconds": 1.0947175025939941
+        },
+        {
+          "job_id": "batch-bafb7599af71413b9052392a0e722e95",
+          "created": 1796575803.0780838,
+          "started": 1796575804.09844,
+          "finished": 1796575804.2551994,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06218937499943422,
+            "cpu_seconds": 0.06053720900000137,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.0203561782836914,
+          "server_end_to_end_seconds": 1.1771156787872314
+        },
+        {
+          "job_id": "batch-13a93f90ac134b87bea3488471931bf0",
+          "created": 1796575803.2331407,
+          "started": 1796575804.303445,
+          "finished": 1796575804.4666967,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05956121700000949,
+            "cpu_seconds": 0.05797879500000036,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.0703043937683105,
+          "server_end_to_end_seconds": 1.2335560321807861
+        },
+        {
+          "job_id": "batch-d0320d76e1fc4703a2e562bf7758a6eb",
+          "created": 1796575803.3514452,
+          "started": 1796575804.5271301,
+          "finished": 1796575804.6859605,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.054558878000534605,
+            "cpu_seconds": 0.05310785400000029,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.175684928894043,
+          "server_end_to_end_seconds": 1.3345153331756592
+        },
+        {
+          "job_id": "batch-024b4ec30879460695864a8915da648a",
+          "created": 1796575803.4334383,
+          "started": 1796575804.7264924,
+          "finished": 1796575804.891591,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.055834882994531654,
+            "cpu_seconds": 0.05435189299999976,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.2930541038513184,
+          "server_end_to_end_seconds": 1.4581527709960938
+        },
+        {
+          "job_id": "batch-4faffa28de7a4d3d9bb7953731e18f51",
+          "created": 1796575803.641167,
+          "started": 1796575804.927579,
+          "finished": 1796575805.145443,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.051426965997961815,
+            "cpu_seconds": 0.0500609290000007,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.286412000656128,
+          "server_end_to_end_seconds": 1.5042760372161865
+        },
+        {
+          "job_id": "batch-64d671ed267f4b499428ebeee5db8c44",
+          "created": 1796575803.7742474,
+          "started": 1796575805.18896,
+          "finished": 1796575805.3481107,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04464243099937448,
+            "cpu_seconds": 0.04345408300000031,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.41471266746521,
+          "server_end_to_end_seconds": 1.5738632678985596
+        }
+      ],
+      "used_workers": [
+        "bfc5a86cf1ae:1"
+      ],
+      "worker_limit_vcpu_seconds": 3.1909459000162315
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 1,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 1,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 1,
+      "seconds": 3.7158645000017714,
+      "submission_seconds": 1.7245540000149049,
+      "jobs_per_second": 3.229396550922209,
+      "worker_compute_cpu_seconds": 0.7483762469999959,
+      "worker_compute_wall_seconds": 0.7688534530097968,
+      "queue_max_seconds": 1.7933762073516846,
+      "records": [
+        {
+          "job_id": "batch-99e0ee08970c4337898336cd65f136c5",
+          "created": 1796575805.6038342,
+          "started": 1796575805.666532,
+          "finished": 1796575805.9220543,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07170225799927721,
+            "cpu_seconds": 0.06979796699999952,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0626978874206543,
+          "server_end_to_end_seconds": 0.3182201385498047
+        },
+        {
+          "job_id": "batch-6336823e199b4796ab082112753e2f31",
+          "created": 1796575805.7461786,
+          "started": 1796575805.999702,
+          "finished": 1796575806.2522018,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.043647752005199436,
+            "cpu_seconds": 0.04248933299999891,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.2535233497619629,
+          "server_end_to_end_seconds": 0.5060231685638428
+        },
+        {
+          "job_id": "batch-85d5ff9a004d458abf06c41f94f081f4",
+          "created": 1796575805.9226089,
+          "started": 1796575806.4190454,
+          "finished": 1796575806.6784935,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05503691599733429,
+            "cpu_seconds": 0.05357392800000049,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.49643659591674805,
+          "server_end_to_end_seconds": 0.7558846473693848
+        },
+        {
+          "job_id": "batch-cab9ba2ebe7f4260b5950fce9896f7ba",
+          "created": 1796575806.1346896,
+          "started": 1796575806.7263658,
+          "finished": 1796575806.911661,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05078055000194581,
+            "cpu_seconds": 0.049432337000000715,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.5916762351989746,
+          "server_end_to_end_seconds": 0.7769713401794434
+        },
+        {
+          "job_id": "batch-3d0083c06c754ba9a987ad519781652e",
+          "created": 1796575806.3633056,
+          "started": 1796575806.969353,
+          "finished": 1796575807.216406,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.08988205400237348,
+            "cpu_seconds": 0.0874963710000003,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.6060473918914795,
+          "server_end_to_end_seconds": 0.8531005382537842
+        },
+        {
+          "job_id": "batch-9b1e354b31304435b9a1ee1866119547",
+          "created": 1796575806.5789895,
+          "started": 1796575807.28578,
+          "finished": 1796575807.4840279,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.050625875002879184,
+            "cpu_seconds": 0.049280187999999114,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.7067904472351074,
+          "server_end_to_end_seconds": 0.9050383567810059
+        },
+        {
+          "job_id": "batch-b4fac8f4a88e41a2a51c316197cd6906",
+          "created": 1796575806.713493,
+          "started": 1796575807.5354085,
+          "finished": 1796575807.7144213,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05556628300109878,
+            "cpu_seconds": 0.05409051899999895,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.8219153881072998,
+          "server_end_to_end_seconds": 1.0009281635284424
+        },
+        {
+          "job_id": "batch-3b6d3dcb0cd14c8e9edd0fc02c82b540",
+          "created": 1796575806.8415549,
+          "started": 1796575807.768435,
+          "finished": 1796575807.919958,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.050808175998099614,
+            "cpu_seconds": 0.04945851299999937,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.9268801212310791,
+          "server_end_to_end_seconds": 1.0784032344818115
+        },
+        {
+          "job_id": "batch-015605bbec124d27818d14678efa1cb6",
+          "created": 1796575806.9650514,
+          "started": 1796575807.9741328,
+          "finished": 1796575808.2900274,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.11153724700125167,
+            "cpu_seconds": 0.10857797899999966,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.0090813636779785,
+          "server_end_to_end_seconds": 1.3249759674072266
+        },
+        {
+          "job_id": "batch-3566738bae844c09930ee0faf43db612",
+          "created": 1796575807.0772152,
+          "started": 1796575808.379983,
+          "finished": 1796575808.7404773,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06678618700243533,
+            "cpu_seconds": 0.06495473899999915,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.3027677536010742,
+          "server_end_to_end_seconds": 1.663262128829956
+        },
+        {
+          "job_id": "batch-9e52f4819e2e457fbb386c960278b064",
+          "created": 1796575807.198728,
+          "started": 1796575808.8410335,
+          "finished": 1796575809.028873,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06348122799681732,
+            "cpu_seconds": 0.06179385999999987,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.6423053741455078,
+          "server_end_to_end_seconds": 1.8301448822021484
+        },
+        {
+          "job_id": "batch-6500a37b317e444d8e695a0ae0abf2a6",
+          "created": 1796575807.2861338,
+          "started": 1796575809.07951,
+          "finished": 1796575809.2648778,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05899892700108467,
+            "cpu_seconds": 0.057430512999999905,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.7933762073516846,
+          "server_end_to_end_seconds": 1.9787440299987793
+        }
+      ],
+      "used_workers": [
+        "bfc5a86cf1ae:1"
+      ],
+      "worker_limit_vcpu_seconds": 3.7158645000017714
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 1,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 1,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 2,
+      "seconds": 3.4201183000113815,
+      "submission_seconds": 1.4527084000001196,
+      "jobs_per_second": 3.5086505633328726,
+      "worker_compute_cpu_seconds": 0.6782707510000012,
+      "worker_compute_wall_seconds": 0.6969014689966571,
+      "queue_max_seconds": 1.7333180904388428,
+      "records": [
+        {
+          "job_id": "batch-1483a6f999f34158928fe563ca957f26",
+          "created": 1796575809.5487676,
+          "started": 1796575809.5696058,
+          "finished": 1796575809.7667165,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05898984899977222,
+            "cpu_seconds": 0.05741692200000159,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.020838260650634766,
+          "server_end_to_end_seconds": 0.21794891357421875
+        },
+        {
+          "job_id": "batch-f4f8ca712a104b338e414433cb25b546",
+          "created": 1796575809.674646,
+          "started": 1796575809.846949,
+          "finished": 1796575810.069071,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05158822400699137,
+            "cpu_seconds": 0.05020948100000133,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1723031997680664,
+          "server_end_to_end_seconds": 0.3944251537322998
+        },
+        {
+          "job_id": "batch-334d5a401b83475983a88200cbdb03cc",
+          "created": 1796575809.8418317,
+          "started": 1796575810.170515,
+          "finished": 1796575810.3888516,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.058573870999680366,
+            "cpu_seconds": 0.05700837300000039,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.32868337631225586,
+          "server_end_to_end_seconds": 0.5470199584960938
+        },
+        {
+          "job_id": "batch-72fda6bee28840988a972be60f4e6678",
+          "created": 1796575809.9746113,
+          "started": 1796575810.4706821,
+          "finished": 1796575810.667232,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05440408599679358,
+            "cpu_seconds": 0.052949491999999765,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.49607086181640625,
+          "server_end_to_end_seconds": 0.6926207542419434
+        },
+        {
+          "job_id": "batch-980d3fabdec0406d9b874bde52466f5c",
+          "created": 1796575810.0621934,
+          "started": 1796575810.7298703,
+          "finished": 1796575810.9530518,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06095234600070398,
+            "cpu_seconds": 0.05932381299999889,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.6676769256591797,
+          "server_end_to_end_seconds": 0.8908584117889404
+        },
+        {
+          "job_id": "batch-5030104aae584dc29e017f765a0e5892",
+          "created": 1796575810.169468,
+          "started": 1796575811.1534438,
+          "finished": 1796575811.4521759,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05572912099887617,
+            "cpu_seconds": 0.054241426000000814,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.983975887298584,
+          "server_end_to_end_seconds": 1.282707929611206
+        },
+        {
+          "job_id": "batch-1ce8bb0cb5b944c4a47ebbdf2fbed9b4",
+          "created": 1796575810.313528,
+          "started": 1796575811.5050857,
+          "finished": 1796575811.677062,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05897157599974889,
+            "cpu_seconds": 0.05739189999999894,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.1915576457977295,
+          "server_end_to_end_seconds": 1.3635339736938477
+        },
+        {
+          "job_id": "batch-8265d211bc3b428b872dbf808a70ece4",
+          "created": 1796575810.4624207,
+          "started": 1796575811.7237856,
+          "finished": 1796575811.911806,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06951019300322514,
+            "cpu_seconds": 0.06764955599999922,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.2613649368286133,
+          "server_end_to_end_seconds": 1.449385404586792
+        },
+        {
+          "job_id": "batch-ed50c5096b9b4fc487952af2df51f100",
+          "created": 1796575810.6009912,
+          "started": 1796575811.9792068,
+          "finished": 1796575812.165712,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05944796899711946,
+            "cpu_seconds": 0.05785788400000058,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.3782155513763428,
+          "server_end_to_end_seconds": 1.564720869064331
+        },
+        {
+          "job_id": "batch-b834962d9b6a46fba46c0fe9d90eaf74",
+          "created": 1796575810.7300017,
+          "started": 1796575812.2307408,
+          "finished": 1796575812.3911533,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04999962700094329,
+            "cpu_seconds": 0.04866372699999921,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.5007390975952148,
+          "server_end_to_end_seconds": 1.661151647567749
+        },
+        {
+          "job_id": "batch-b490c24aea9a412c8801c97c9747b774",
+          "created": 1796575810.8476577,
+          "started": 1796575812.4425018,
+          "finished": 1796575812.6408453,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0634786449954845,
+            "cpu_seconds": 0.06178124000000018,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.594844102859497,
+          "server_end_to_end_seconds": 1.7931876182556152
+        },
+        {
+          "job_id": "batch-85623728c2134265979001e799c0a659",
+          "created": 1796575810.9535532,
+          "started": 1796575812.6868713,
+          "finished": 1796575812.8971317,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05525596199731808,
+            "cpu_seconds": 0.0537769370000003,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 1.7333180904388428,
+          "server_end_to_end_seconds": 1.9435784816741943
+        }
+      ],
+      "used_workers": [
+        "bfc5a86cf1ae:1"
+      ],
+      "worker_limit_vcpu_seconds": 3.4201183000113815
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 4,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 4,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 0,
+      "seconds": 2.886991700012004,
+      "submission_seconds": 2.307413300004555,
+      "jobs_per_second": 4.156575857128409,
+      "worker_compute_cpu_seconds": 0.6609462910000008,
+      "worker_compute_wall_seconds": 0.6791102179995505,
+      "queue_max_seconds": 0.09008574485778809,
+      "records": [
+        {
+          "job_id": "batch-20e93e4f90b44fe4bf0f73b033935cde",
+          "created": 1796575815.3118753,
+          "started": 1796575815.362468,
+          "finished": 1796575815.549539,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05906043599679833,
+            "cpu_seconds": 0.05748216900000003,
+            "peak_rss_mb": 37.36328125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.050592660903930664,
+          "server_end_to_end_seconds": 0.23766374588012695
+        },
+        {
+          "job_id": "batch-ea904a89b5cc4fe392e9d2c61c029379",
+          "created": 1796575815.527775,
+          "started": 1796575815.561316,
+          "finished": 1796575815.9382415,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07889645999966888,
+            "cpu_seconds": 0.07678940499999998,
+            "peak_rss_mb": 37.3515625,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.033540964126586914,
+          "server_end_to_end_seconds": 0.41046643257141113
+        },
+        {
+          "job_id": "batch-80efa199d6414373b504f5404922fc16",
+          "created": 1796575815.6819708,
+          "started": 1796575815.673001,
+          "finished": 1796575816.118381,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04756433900183765,
+            "cpu_seconds": 0.04629340899999995,
+            "peak_rss_mb": 50.51953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.008969783782958984,
+          "server_end_to_end_seconds": 0.43641018867492676
+        },
+        {
+          "job_id": "batch-325c993cf8234dbdb429943660be93fc",
+          "created": 1796575815.9485717,
+          "started": 1796575815.8479993,
+          "finished": 1796575816.3177254,
+          "worker": "fb61632d9aea:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06562129499798175,
+            "cpu_seconds": 0.06386770300000005,
+            "peak_rss_mb": 37.36328125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.10057234764099121,
+          "server_end_to_end_seconds": 0.3691537380218506
+        },
+        {
+          "job_id": "batch-d79b22e87cb04bfdb924935406f5f9f3",
+          "created": 1796575816.1802616,
+          "started": 1796575816.1187077,
+          "finished": 1796575816.3617694,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05445764800242614,
+            "cpu_seconds": 0.05300287500000067,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.061553955078125,
+          "server_end_to_end_seconds": 0.18150782585144043
+        },
+        {
+          "job_id": "batch-450eb440b694434d8e8e583f663fd821",
+          "created": 1796575816.390577,
+          "started": 1796575816.402097,
+          "finished": 1796575816.5816436,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0517836270009866,
+            "cpu_seconds": 0.050399985000000314,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.011519908905029297,
+          "server_end_to_end_seconds": 0.19106650352478027
+        },
+        {
+          "job_id": "batch-20185f489dcb4ae388abb93a2074ee7a",
+          "created": 1796575816.6094866,
+          "started": 1796575816.6309462,
+          "finished": 1796575816.8118515,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.047079701005714014,
+            "cpu_seconds": 0.04582345000000004,
+            "peak_rss_mb": 42.43359375,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.021459579467773438,
+          "server_end_to_end_seconds": 0.20236492156982422
+        },
+        {
+          "job_id": "batch-ec027fe4d30342c88457119312bc16e3",
+          "created": 1796575816.7780824,
+          "started": 1796575816.844032,
+          "finished": 1796575817.1027696,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07563488699815935,
+            "cpu_seconds": 0.07361601599999901,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.06594967842102051,
+          "server_end_to_end_seconds": 0.32468724250793457
+        },
+        {
+          "job_id": "batch-9f55e2adfe4d4ffb8ed83ae7b84bc42b",
+          "created": 1796575816.9624536,
+          "started": 1796575816.882601,
+          "finished": 1796575817.190862,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04737796200060984,
+            "cpu_seconds": 0.04607641699999998,
+            "peak_rss_mb": 50.43359375,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.07985258102416992,
+          "server_end_to_end_seconds": 0.2284083366394043
+        },
+        {
+          "job_id": "batch-949ae51fcbcf4d12bf0c5f2a72815dbe",
+          "created": 1796575817.1917434,
+          "started": 1796575817.2357728,
+          "finished": 1796575817.4423919,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04409966499952134,
+            "cpu_seconds": 0.042922165999999984,
+            "peak_rss_mb": 51.01953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.04402947425842285,
+          "server_end_to_end_seconds": 0.25064849853515625
+        },
+        {
+          "job_id": "batch-20babe40d47b431fb0961446be00bf35",
+          "created": 1796575817.401856,
+          "started": 1796575817.4919417,
+          "finished": 1796575817.6814616,
+          "worker": "fb61632d9aea:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.049517578998347744,
+            "cpu_seconds": 0.04819900500000002,
+            "peak_rss_mb": 42.44140625,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09008574485778809,
+          "server_end_to_end_seconds": 0.2796056270599365
+        },
+        {
+          "job_id": "batch-7522478363dc4f648e2cee25e9ff1b1a",
+          "created": 1796575817.5527332,
+          "started": 1796575817.4934418,
+          "finished": 1796575817.7889817,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05801661899749888,
+            "cpu_seconds": 0.05647369100000077,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.05929136276245117,
+          "server_end_to_end_seconds": 0.23624849319458008
+        }
+      ],
+      "used_workers": [
+        "99699bc6b67f:1",
+        "bfc5a86cf1ae:1",
+        "fb61632d9aea:1",
+        "fd5ccfcffaf7:1"
+      ],
+      "worker_limit_vcpu_seconds": 11.547966800048016
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 4,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 4,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 1,
+      "seconds": 3.234358899993822,
+      "submission_seconds": 2.2880350000050385,
+      "jobs_per_second": 3.7101633959122227,
+      "worker_compute_cpu_seconds": 0.7392520700000016,
+      "worker_compute_wall_seconds": 0.7594819969817763,
+      "queue_max_seconds": 0.025743961334228516,
+      "records": [
+        {
+          "job_id": "batch-729e57e8ea264d5d8c59d06b0e55d64f",
+          "created": 1796575818.4330132,
+          "started": 1796575818.3858542,
+          "finished": 1796575818.853452,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07062795700039715,
+            "cpu_seconds": 0.06875009900000073,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.04715895652770996,
+          "server_end_to_end_seconds": 0.4204387664794922
+        },
+        {
+          "job_id": "batch-aeea941849e84c408f4508ca52aab747",
+          "created": 1796575818.6682606,
+          "started": 1796575818.6694024,
+          "finished": 1796575819.1095345,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0682566869945731,
+            "cpu_seconds": 0.06642886000000003,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0011417865753173828,
+          "server_end_to_end_seconds": 0.44127392768859863
+        },
+        {
+          "job_id": "batch-38cc5295bb604ebc8ea5fb4814f08a0f",
+          "created": 1796575818.9724581,
+          "started": 1796575818.9734898,
+          "finished": 1796575819.2521443,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05492512499768054,
+            "cpu_seconds": 0.05346168900000059,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.001031637191772461,
+          "server_end_to_end_seconds": 0.27968621253967285
+        },
+        {
+          "job_id": "batch-0eaea908ac0946e6bee61f15b3219571",
+          "created": 1796575819.1288397,
+          "started": 1796575819.1098132,
+          "finished": 1796575819.3263535,
+          "worker": "fb61632d9aea:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05801511000026949,
+            "cpu_seconds": 0.05647148000000002,
+            "peak_rss_mb": 43.5703125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.019026517868041992,
+          "server_end_to_end_seconds": 0.19751381874084473
+        },
+        {
+          "job_id": "batch-b62ef84b62fb45f8adf63eb160e1304a",
+          "created": 1796575819.4210134,
+          "started": 1796575819.4467573,
+          "finished": 1796575819.691382,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07780844299850287,
+            "cpu_seconds": 0.07573794700000003,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.025743961334228516,
+          "server_end_to_end_seconds": 0.2703685760498047
+        },
+        {
+          "job_id": "batch-27a3724d14794c9c8c684b9d0f83975a",
+          "created": 1796575819.5822535,
+          "started": 1796575819.5367346,
+          "finished": 1796575819.9088871,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07002574599755462,
+            "cpu_seconds": 0.06816175599999996,
+            "peak_rss_mb": 50.7578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.04551887512207031,
+          "server_end_to_end_seconds": 0.3266336917877197
+        },
+        {
+          "job_id": "batch-364a56afd4d148e398a5aa24c6e7113d",
+          "created": 1796575819.7669494,
+          "started": 1796575819.7885273,
+          "finished": 1796575820.0600812,
+          "worker": "fb61632d9aea:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.055709411994030233,
+            "cpu_seconds": 0.054227585999999994,
+            "peak_rss_mb": 44.0546875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.021577835083007812,
+          "server_end_to_end_seconds": 0.29313182830810547
+        },
+        {
+          "job_id": "batch-55fd2568af7446e6acb603320950d17d",
+          "created": 1796575819.9301243,
+          "started": 1796575819.9093404,
+          "finished": 1796575820.134691,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.052317527995910496,
+            "cpu_seconds": 0.05092507600000007,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.02078390121459961,
+          "server_end_to_end_seconds": 0.20456671714782715
+        },
+        {
+          "job_id": "batch-2630bf83c5e94ca4bcc085bb1d2f4df1",
+          "created": 1796575820.0909572,
+          "started": 1796575820.101214,
+          "finished": 1796575820.3846967,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05815634300233796,
+            "cpu_seconds": 0.05660550600000003,
+            "peak_rss_mb": 51.08203125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.010256767272949219,
+          "server_end_to_end_seconds": 0.29373955726623535
+        },
+        {
+          "job_id": "batch-095257e808814031a0ebd2ff770600fb",
+          "created": 1796575820.2318208,
+          "started": 1796575820.2507665,
+          "finished": 1796575820.4459739,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06062493000354152,
+            "cpu_seconds": 0.059011379000000086,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.018945693969726562,
+          "server_end_to_end_seconds": 0.21415305137634277
+        },
+        {
+          "job_id": "batch-eb4a3f40d46648ef8a3702eaa916d7d5",
+          "created": 1796575820.4461892,
+          "started": 1796575820.4392767,
+          "finished": 1796575820.668628,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06532527999661397,
+            "cpu_seconds": 0.06358417300000008,
+            "peak_rss_mb": 51.08203125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.0069124698638916016,
+          "server_end_to_end_seconds": 0.22243881225585938
+        },
+        {
+          "job_id": "batch-72811c0713cb404e92fabb5c5f73cfd0",
+          "created": 1796575820.6028705,
+          "started": 1796575820.611203,
+          "finished": 1796575821.0251327,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06768943600036437,
+            "cpu_seconds": 0.06588651899999998,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.008332490921020508,
+          "server_end_to_end_seconds": 0.42226219177246094
+        }
+      ],
+      "used_workers": [
+        "99699bc6b67f:1",
+        "bfc5a86cf1ae:1",
+        "fb61632d9aea:1",
+        "fd5ccfcffaf7:1"
+      ],
+      "worker_limit_vcpu_seconds": 12.937435599975288
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 4,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 4,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 2,
+      "seconds": 2.9465342999901623,
+      "submission_seconds": 2.4222944999928586,
+      "jobs_per_second": 4.072581133720407,
+      "worker_compute_cpu_seconds": 0.6708466080000003,
+      "worker_compute_wall_seconds": 0.6891994920224533,
+      "queue_max_seconds": 0.10452151298522949,
+      "records": [
+        {
+          "job_id": "batch-c8f2da880ac049ff93a42ab6d14966a0",
+          "created": 1796575821.8600395,
+          "started": 1796575821.866413,
+          "finished": 1796575822.1041026,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05627905199798988,
+            "cpu_seconds": 0.054781129000000095,
+            "peak_rss_mb": 51.08203125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.00637364387512207,
+          "server_end_to_end_seconds": 0.244063138961792
+        },
+        {
+          "job_id": "batch-a7a7a58187004c248904ff0d8c722d12",
+          "created": 1796575822.0123036,
+          "started": 1796575822.0970464,
+          "finished": 1796575822.2669787,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05459479400451528,
+            "cpu_seconds": 0.053142507000000005,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.08474278450012207,
+          "server_end_to_end_seconds": 0.25467514991760254
+        },
+        {
+          "job_id": "batch-98cfd8fe20234394b8b6ba50a242fec7",
+          "created": 1796575822.2108247,
+          "started": 1796575822.3153462,
+          "finished": 1796575822.5110312,
+          "worker": "fb61632d9aea:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06111742600478465,
+            "cpu_seconds": 0.05949048500000009,
+            "peak_rss_mb": 44.05859375,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.10452151298522949,
+          "server_end_to_end_seconds": 0.30020642280578613
+        },
+        {
+          "job_id": "batch-24ebe2f024e340dab40e7b145d403147",
+          "created": 1796575822.401834,
+          "started": 1796575822.2847836,
+          "finished": 1796575822.6366837,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06062135499814758,
+            "cpu_seconds": 0.05900941199999998,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.1170504093170166,
+          "server_end_to_end_seconds": 0.2348496913909912
+        },
+        {
+          "job_id": "batch-231266c88d8b461fac8e9503ec566348",
+          "created": 1796575822.5298548,
+          "started": 1796575822.6032317,
+          "finished": 1796575822.8058596,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06699097800446907,
+            "cpu_seconds": 0.06520895100000001,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07337689399719238,
+          "server_end_to_end_seconds": 0.2760047912597656
+        },
+        {
+          "job_id": "batch-5e5dc3e554ba432f876aa38cb23c5ac2",
+          "created": 1796575822.7114453,
+          "started": 1796575822.7989156,
+          "finished": 1796575823.031878,
+          "worker": "fb61632d9aea:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.061723806997179054,
+            "cpu_seconds": 0.06008176399999998,
+            "peak_rss_mb": 44.05859375,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.08747029304504395,
+          "server_end_to_end_seconds": 0.3204326629638672
+        },
+        {
+          "job_id": "batch-5a53832e4e834ad080877c0bee963169",
+          "created": 1796575822.9127269,
+          "started": 1796575822.9180405,
+          "finished": 1796575823.080448,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04684237600304186,
+            "cpu_seconds": 0.04559559600000007,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0053136348724365234,
+          "server_end_to_end_seconds": 0.16772103309631348
+        },
+        {
+          "job_id": "batch-ec0f443b0cd74e4c954571514e2e0d97",
+          "created": 1796575823.1414275,
+          "started": 1796575823.1504474,
+          "finished": 1796575823.364459,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05519611500494648,
+            "cpu_seconds": 0.053726874000000535,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.009019851684570312,
+          "server_end_to_end_seconds": 0.22303152084350586
+        },
+        {
+          "job_id": "batch-8380250db5d340428641616d0e237a55",
+          "created": 1796575823.3179266,
+          "started": 1796575823.2824647,
+          "finished": 1796575823.7389007,
+          "worker": "fb61632d9aea:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05505606500082649,
+            "cpu_seconds": 0.05359222600000002,
+            "peak_rss_mb": 44.05859375,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.0354619026184082,
+          "server_end_to_end_seconds": 0.4209740161895752
+        },
+        {
+          "job_id": "batch-b5ec06c16df74499971a9c0f37dd66d3",
+          "created": 1796575823.6865053,
+          "started": 1796575823.762092,
+          "finished": 1796575823.988347,
+          "worker": "99699bc6b67f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05026701399765443,
+            "cpu_seconds": 0.04893069700000008,
+            "peak_rss_mb": 51.08203125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07558679580688477,
+          "server_end_to_end_seconds": 0.30184173583984375
+        },
+        {
+          "job_id": "batch-23f53d2c65f94bcd8fa41cee5f6a5f3e",
+          "created": 1796575824.0802288,
+          "started": 1796575824.1123526,
+          "finished": 1796575824.3273635,
+          "worker": "bfc5a86cf1ae:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06590683400281705,
+            "cpu_seconds": 0.06415568599999943,
+            "peak_rss_mb": 50.42578125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.03212380409240723,
+          "server_end_to_end_seconds": 0.24713468551635742
+        },
+        {
+          "job_id": "batch-8dc51e1810f04f1b91178ea6c74e21eb",
+          "created": 1796575824.2664993,
+          "started": 1796575824.1943345,
+          "finished": 1796575824.497013,
+          "worker": "fd5ccfcffaf7:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.054603676006081514,
+            "cpu_seconds": 0.053131280999999975,
+            "peak_rss_mb": 51.05078125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.07216477394104004,
+          "server_end_to_end_seconds": 0.2305138111114502
+        }
+      ],
+      "used_workers": [
+        "99699bc6b67f:1",
+        "bfc5a86cf1ae:1",
+        "fb61632d9aea:1",
+        "fd5ccfcffaf7:1"
+      ],
+      "worker_limit_vcpu_seconds": 11.786137199960649
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 2,
+      "per_worker_cpu_limit": 0.5,
+      "total_worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 0,
+      "seconds": 3.123064000013983,
+      "submission_seconds": 1.93154570000479,
+      "jobs_per_second": 3.842380431507735,
+      "worker_compute_cpu_seconds": 0.7146027039999998,
+      "worker_compute_wall_seconds": 1.1879449159896467,
+      "queue_max_seconds": 0.8052313327789307,
+      "records": [
+        {
+          "job_id": "batch-64d6ed3fa37148eb81fc293ba71bee3f",
+          "created": 1796575836.5328517,
+          "started": 1796575836.675114,
+          "finished": 1796575837.100516,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.11073412599944277,
+            "cpu_seconds": 0.06660317500000001,
+            "peak_rss_mb": 37.18359375,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.14226222038269043,
+          "server_end_to_end_seconds": 0.567664384841919
+        },
+        {
+          "job_id": "batch-1db3d47582944df5a677c9d0c788f9c7",
+          "created": 1796575836.671073,
+          "started": 1796575836.6633394,
+          "finished": 1796575837.195095,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.11573990900069475,
+            "cpu_seconds": 0.06942268599999996,
+            "peak_rss_mb": 37.18359375,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.007733583450317383,
+          "server_end_to_end_seconds": 0.524022102355957
+        },
+        {
+          "job_id": "batch-d976890ea9d24a21bd93af38662b9b92",
+          "created": 1796575836.964119,
+          "started": 1796575837.1954412,
+          "finished": 1796575837.4927225,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10035975199571112,
+            "cpu_seconds": 0.05176652500000001,
+            "peak_rss_mb": 50.33984375,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.2313222885131836,
+          "server_end_to_end_seconds": 0.5286035537719727
+        },
+        {
+          "job_id": "batch-36580bffc830486d8726908688471e66",
+          "created": 1796575837.083339,
+          "started": 1796575837.2779868,
+          "finished": 1796575837.581651,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.08982052500505233,
+            "cpu_seconds": 0.044203749999999986,
+            "peak_rss_mb": 50.33984375,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.19464778900146484,
+          "server_end_to_end_seconds": 0.49831199645996094
+        },
+        {
+          "job_id": "batch-dff6b6dcadf94707a6cdce0c1171c7df",
+          "created": 1796575837.195737,
+          "started": 1796575837.542889,
+          "finished": 1796575837.7944405,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.09646216900000582,
+            "cpu_seconds": 0.055387952999999934,
+            "peak_rss_mb": 50.75,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.3471522331237793,
+          "server_end_to_end_seconds": 0.5987036228179932
+        },
+        {
+          "job_id": "batch-d1af4c3093854c7a918f90b5af7510a0",
+          "created": 1796575837.2957604,
+          "started": 1796575837.6771307,
+          "finished": 1796575837.8658388,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.08709362499939743,
+            "cpu_seconds": 0.042642283,
+            "peak_rss_mb": 50.75,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.38137030601501465,
+          "server_end_to_end_seconds": 0.5700783729553223
+        },
+        {
+          "job_id": "batch-44d3dc8767ae4b07b5dbd1155a0c78cd",
+          "created": 1796575837.444374,
+          "started": 1796575837.8690026,
+          "finished": 1796575838.0801277,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0976955719961552,
+            "cpu_seconds": 0.04870101400000004,
+            "peak_rss_mb": 50.78125,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.42462849617004395,
+          "server_end_to_end_seconds": 0.6357536315917969
+        },
+        {
+          "job_id": "batch-62161c59e4034ddca4aa618e6ca825f1",
+          "created": 1796575837.5406647,
+          "started": 1796575838.003422,
+          "finished": 1796575838.369072,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.055263773996557575,
+            "cpu_seconds": 0.05373086100000002,
+            "peak_rss_mb": 50.78125,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.4627573490142822,
+          "server_end_to_end_seconds": 0.8284072875976562
+        },
+        {
+          "job_id": "batch-b4fcb2001dee47b39f9b84c1bcad1174",
+          "created": 1796575837.7440066,
+          "started": 1796575838.2887666,
+          "finished": 1796575838.6979961,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0848050950007746,
+            "cpu_seconds": 0.07634342100000002,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.54475998878479,
+          "server_end_to_end_seconds": 0.9539895057678223
+        },
+        {
+          "job_id": "batch-b15b2b1112ed40bd8424e460f7f77f8a",
+          "created": 1796575837.8524284,
+          "started": 1796575838.50468,
+          "finished": 1796575838.8914208,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.13270091299636988,
+            "cpu_seconds": 0.07213739899999994,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.6522514820098877,
+          "server_end_to_end_seconds": 1.0389924049377441
+        },
+        {
+          "job_id": "batch-e7857d1383fb413482865cefad1b561a",
+          "created": 1796575837.993486,
+          "started": 1796575838.7987173,
+          "finished": 1796575839.2411313,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.13564271399809513,
+            "cpu_seconds": 0.08077509499999991,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.8052313327789307,
+          "server_end_to_end_seconds": 1.247645378112793
+        },
+        {
+          "job_id": "batch-01d1d2ca93dc487f9207d605153ccca3",
+          "created": 1796575838.2773468,
+          "started": 1796575839.0516539,
+          "finished": 1796575839.4482586,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.08162674200139008,
+            "cpu_seconds": 0.05288854200000004,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.7743070125579834,
+          "server_end_to_end_seconds": 1.1709117889404297
+        }
+      ],
+      "used_workers": [
+        "5b8300de8108:1",
+        "9d8c5aa9b781:1"
+      ],
+      "worker_limit_vcpu_seconds": 3.123064000013983
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 2,
+      "per_worker_cpu_limit": 0.5,
+      "total_worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 1,
+      "seconds": 2.7861520999867935,
+      "submission_seconds": 2.007218599988846,
+      "jobs_per_second": 4.307015399502734,
+      "worker_compute_cpu_seconds": 0.6972760349999998,
+      "worker_compute_wall_seconds": 0.9614082160114776,
+      "queue_max_seconds": 0.3104369640350342,
+      "records": [
+        {
+          "job_id": "batch-a56b0d833aea4f118c7a1015d69e5d37",
+          "created": 1796575839.7984407,
+          "started": 1796575839.8003197,
+          "finished": 1796575839.9889324,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06294635499943979,
+            "cpu_seconds": 0.05023557299999992,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.001878976821899414,
+          "server_end_to_end_seconds": 0.1904916763305664
+        },
+        {
+          "job_id": "batch-b95cef6cf26f476dbd3b4a1b8ce7d23e",
+          "created": 1796575839.9344208,
+          "started": 1796575840.031227,
+          "finished": 1796575840.3842134,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.09467773500364274,
+            "cpu_seconds": 0.05865970599999992,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09680628776550293,
+          "server_end_to_end_seconds": 0.44979262351989746
+        },
+        {
+          "job_id": "batch-5d695ba732b840569efa0afefe168392",
+          "created": 1796575840.063314,
+          "started": 1796575840.0699003,
+          "finished": 1796575840.4601328,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10759366999991471,
+            "cpu_seconds": 0.06941564300000003,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.006586313247680664,
+          "server_end_to_end_seconds": 0.3968188762664795
+        },
+        {
+          "job_id": "batch-b29fe1043d32438d87b6ac26dd0828dd",
+          "created": 1796575840.2537491,
+          "started": 1796575840.423579,
+          "finished": 1796575840.6101792,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.050385941001877654,
+            "cpu_seconds": 0.04898572099999998,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1698298454284668,
+          "server_end_to_end_seconds": 0.3564300537109375
+        },
+        {
+          "job_id": "batch-62158f578c964cc29cd4852e8af55a21",
+          "created": 1796575840.4193058,
+          "started": 1796575840.5709484,
+          "finished": 1796575840.7999084,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.08960754299914697,
+            "cpu_seconds": 0.06386832300000012,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1516425609588623,
+          "server_end_to_end_seconds": 0.3806025981903076
+        },
+        {
+          "job_id": "batch-73f730e2a2f746a5809b47231fa549ce",
+          "created": 1796575840.564393,
+          "started": 1796575840.728995,
+          "finished": 1796575840.96232,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07137507500010543,
+            "cpu_seconds": 0.06043829699999992,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.16460204124450684,
+          "server_end_to_end_seconds": 0.39792704582214355
+        },
+        {
+          "job_id": "batch-ff5e16c477df46dfada511fddf2b9f09",
+          "created": 1796575840.7845984,
+          "started": 1796575840.854051,
+          "finished": 1796575841.0991092,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.09179509700334165,
+            "cpu_seconds": 0.04610547099999995,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.06945276260375977,
+          "server_end_to_end_seconds": 0.3145108222961426
+        },
+        {
+          "job_id": "batch-37aa7b0a14314dfd8bbec7e4a0e814f2",
+          "created": 1796575840.945798,
+          "started": 1796575841.0082202,
+          "finished": 1796575841.2629857,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07364542000141228,
+            "cpu_seconds": 0.06547679499999992,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.06242227554321289,
+          "server_end_to_end_seconds": 0.3171877861022949
+        },
+        {
+          "job_id": "batch-152dac3666e04c63b0e6c71bd302de84",
+          "created": 1796575841.089408,
+          "started": 1796575841.165872,
+          "finished": 1796575841.4867122,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0948195820019464,
+            "cpu_seconds": 0.05705836800000008,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07646417617797852,
+          "server_end_to_end_seconds": 0.3973042964935303
+        },
+        {
+          "job_id": "batch-140fba66fc7b4b7095506fdc4448bd98",
+          "created": 1796575841.249386,
+          "started": 1796575841.3431766,
+          "finished": 1796575841.735794,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10181066999939503,
+            "cpu_seconds": 0.0727694539999999,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09379053115844727,
+          "server_end_to_end_seconds": 0.486407995223999
+        },
+        {
+          "job_id": "batch-f5c69d61f14f46f8b6bc12c8786efa2c",
+          "created": 1796575841.4588902,
+          "started": 1796575841.7383697,
+          "finished": 1796575842.0827641,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06364276700332994,
+            "cpu_seconds": 0.046788775000000005,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.2794795036315918,
+          "server_end_to_end_seconds": 0.6238739490509033
+        },
+        {
+          "job_id": "batch-b5e8b064a2e94112b0c2ae9c48b4aa45",
+          "created": 1796575841.7377548,
+          "started": 1796575842.0481918,
+          "finished": 1796575842.290817,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05910836099792505,
+            "cpu_seconds": 0.057473909000000045,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.3104369640350342,
+          "server_end_to_end_seconds": 0.5530622005462646
+        }
+      ],
+      "used_workers": [
+        "5b8300de8108:1",
+        "9d8c5aa9b781:1"
+      ],
+      "worker_limit_vcpu_seconds": 2.7861520999867935
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 2,
+      "per_worker_cpu_limit": 0.5,
+      "total_worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 2,
+      "seconds": 2.66366890000063,
+      "submission_seconds": 2.053432199987583,
+      "jobs_per_second": 4.505064424485026,
+      "worker_compute_cpu_seconds": 0.6949323689999996,
+      "worker_compute_wall_seconds": 1.1061400540129398,
+      "queue_max_seconds": 0.6783561706542969,
+      "records": [
+        {
+          "job_id": "batch-0bf1534b9f8d4e9dbd00e53356ecd406",
+          "created": 1796575842.769828,
+          "started": 1796575842.8717108,
+          "finished": 1796575843.0868044,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.07765483100229176,
+            "cpu_seconds": 0.04922349199999987,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1018826961517334,
+          "server_end_to_end_seconds": 0.31697630882263184
+        },
+        {
+          "job_id": "batch-1ffedf50a7004afca3135df0f9fff5d8",
+          "created": 1796575842.8578181,
+          "started": 1796575842.8573332,
+          "finished": 1796575843.1748936,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10487684800318675,
+            "cpu_seconds": 0.05915984900000004,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.0004849433898925781,
+          "server_end_to_end_seconds": 0.3170754909515381
+        },
+        {
+          "job_id": "batch-02fac9e7775c4fe9ac80bc2ba3e92316",
+          "created": 1796575843.0280092,
+          "started": 1796575843.1531947,
+          "finished": 1796575843.358036,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06506360799539834,
+            "cpu_seconds": 0.0632633520000001,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.12518548965454102,
+          "server_end_to_end_seconds": 0.33002686500549316
+        },
+        {
+          "job_id": "batch-be4029c732954629ad893b7bcd337b0b",
+          "created": 1796575843.1852798,
+          "started": 1796575843.2630072,
+          "finished": 1796575843.4670029,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.09780569200665923,
+            "cpu_seconds": 0.051973424999999907,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0777273178100586,
+          "server_end_to_end_seconds": 0.2817230224609375
+        },
+        {
+          "job_id": "batch-a81d453466a84e0b94181dcd67807e2c",
+          "created": 1796575843.3500144,
+          "started": 1796575843.443379,
+          "finished": 1796575843.7220693,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0742378419963643,
+            "cpu_seconds": 0.05790723500000006,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09336447715759277,
+          "server_end_to_end_seconds": 0.3720548152923584
+        },
+        {
+          "job_id": "batch-5825758796ea45b9abb4719eca6603a7",
+          "created": 1796575843.4427085,
+          "started": 1796575843.539748,
+          "finished": 1796575843.769857,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10628577800525818,
+            "cpu_seconds": 0.06021242800000004,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09703946113586426,
+          "server_end_to_end_seconds": 0.3271484375
+        },
+        {
+          "job_id": "batch-f3474bf6bc244ecab6a5dd5a36ccecaa",
+          "created": 1796575843.5819001,
+          "started": 1796575843.7627647,
+          "finished": 1796575844.059738,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0794078319959226,
+            "cpu_seconds": 0.07092932500000004,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.18086457252502441,
+          "server_end_to_end_seconds": 0.47783780097961426
+        },
+        {
+          "job_id": "batch-1e070914574241a7aca77fb00bb27d36",
+          "created": 1796575843.7571611,
+          "started": 1796575843.8874445,
+          "finished": 1796575844.1725557,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.09903615499933949,
+            "cpu_seconds": 0.049147532999999965,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.13028335571289062,
+          "server_end_to_end_seconds": 0.41539454460144043
+        },
+        {
+          "job_id": "batch-b37dedc5c00c4abe93bbac9bf08c4665",
+          "created": 1796575843.8926141,
+          "started": 1796575844.1749797,
+          "finished": 1796575844.7160313,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10947432200191543,
+            "cpu_seconds": 0.06019242999999985,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.2823655605316162,
+          "server_end_to_end_seconds": 0.8234171867370605
+        },
+        {
+          "job_id": "batch-355732fe644542c0a13867e0a3f0683c",
+          "created": 1796575844.051706,
+          "started": 1796575844.5515778,
+          "finished": 1796575844.793292,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0883159360018908,
+            "cpu_seconds": 0.058729907999999886,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.49987173080444336,
+          "server_end_to_end_seconds": 0.7415859699249268
+        },
+        {
+          "job_id": "batch-1a77ff06a8e64d0ba8f5b7836e88d62c",
+          "created": 1796575844.1596828,
+          "started": 1796575844.838039,
+          "finished": 1796575845.107747,
+          "worker": "5b8300de8108:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.09989032799785491,
+            "cpu_seconds": 0.0589431079999998,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.6783561706542969,
+          "server_end_to_end_seconds": 0.9480643272399902
+        },
+        {
+          "job_id": "batch-a0ebbc47bfce480a8cd0c271dbbff53b",
+          "created": 1796575844.6370263,
+          "started": 1796575844.8707426,
+          "finished": 1796575845.1876607,
+          "worker": "9d8c5aa9b781:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10409088200685801,
+            "cpu_seconds": 0.05525028399999998,
+            "peak_rss_mb": 50.78515625,
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.23371624946594238,
+          "server_end_to_end_seconds": 0.5506343841552734
+        }
+      ],
+      "used_workers": [
+        "5b8300de8108:1",
+        "9d8c5aa9b781:1"
+      ],
+      "worker_limit_vcpu_seconds": 2.66366890000063
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 2,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 2,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 0,
+      "seconds": 3.01957720000064,
+      "submission_seconds": 2.4269077999924775,
+      "jobs_per_second": 3.97406630305642,
+      "worker_compute_cpu_seconds": 0.7286172640000002,
+      "worker_compute_wall_seconds": 0.7487619740059017,
+      "queue_max_seconds": 0.32184553146362305,
+      "records": [
+        {
+          "job_id": "batch-882dead5f4934503bbc2fe61ea6183a1",
+          "created": 1796575856.9292777,
+          "started": 1796575857.0091977,
+          "finished": 1796575857.205706,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05450529000518145,
+            "cpu_seconds": 0.05305507199999998,
+            "peak_rss_mb": 37.0,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07992005348205566,
+          "server_end_to_end_seconds": 0.27642822265625
+        },
+        {
+          "job_id": "batch-292412f1afb146c592f460e6f9db140c",
+          "created": 1796575857.0998409,
+          "started": 1796575857.254861,
+          "finished": 1796575857.5650935,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05207630900258664,
+            "cpu_seconds": 0.05068965799999997,
+            "peak_rss_mb": 50.15625,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.15502023696899414,
+          "server_end_to_end_seconds": 0.4652526378631592
+        },
+        {
+          "job_id": "batch-b613dc0ea05e4ae9b0e115f6632f5683",
+          "created": 1796575857.2407668,
+          "started": 1796575857.2061372,
+          "finished": 1796575857.6523693,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05257617500319611,
+            "cpu_seconds": 0.051178324,
+            "peak_rss_mb": 37.35546875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.03462958335876465,
+          "server_end_to_end_seconds": 0.4116024971008301
+        },
+        {
+          "job_id": "batch-9af3616f327c4c038557fbd495d3b631",
+          "created": 1796575857.428573,
+          "started": 1796575857.7504184,
+          "finished": 1796575858.0202816,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.11075023699959274,
+            "cpu_seconds": 0.10779372799999998,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.32184553146362305,
+          "server_end_to_end_seconds": 0.5917086601257324
+        },
+        {
+          "job_id": "batch-b74d6b8bd60341148f4cde5b1422b7eb",
+          "created": 1796575857.8474274,
+          "started": 1796575857.7785525,
+          "finished": 1796575858.2414718,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.10678105099941604,
+            "cpu_seconds": 0.10393331099999997,
+            "peak_rss_mb": 50.51171875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.06887483596801758,
+          "server_end_to_end_seconds": 0.3940443992614746
+        },
+        {
+          "job_id": "batch-a36e559546cf46e48f6a49e69f8a3dcc",
+          "created": 1796575858.0876293,
+          "started": 1796575858.1166563,
+          "finished": 1796575858.46226,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04703725099534495,
+            "cpu_seconds": 0.04578254100000001,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.02902698516845703,
+          "server_end_to_end_seconds": 0.3746306896209717
+        },
+        {
+          "job_id": "batch-99009baf6192406586513e7584816292",
+          "created": 1796575858.3840032,
+          "started": 1796575858.5129385,
+          "finished": 1796575858.7317936,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06501323600241449,
+            "cpu_seconds": 0.06328048399999997,
+            "peak_rss_mb": 50.921875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1289353370666504,
+          "server_end_to_end_seconds": 0.3477904796600342
+        },
+        {
+          "job_id": "batch-7ed098db6d6b47f6b501b3625f357c4c",
+          "created": 1796575858.6057508,
+          "started": 1796575858.7244446,
+          "finished": 1796575858.88837,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05411124099919107,
+            "cpu_seconds": 0.05266925500000008,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.11869382858276367,
+          "server_end_to_end_seconds": 0.2826192378997803
+        },
+        {
+          "job_id": "batch-0c1b233f7c0e4dc19560b926f48d4328",
+          "created": 1796575858.8568397,
+          "started": 1796575858.9490316,
+          "finished": 1796575859.1337674,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.043068986997241154,
+            "cpu_seconds": 0.041913094000000095,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09219193458557129,
+          "server_end_to_end_seconds": 0.2769277095794678
+        },
+        {
+          "job_id": "batch-8abd2fab916e4a0e822813fd290cbb77",
+          "created": 1796575858.9493527,
+          "started": 1796575858.9467928,
+          "finished": 1796575859.234304,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04632344599667704,
+            "cpu_seconds": 0.045088864000000006,
+            "peak_rss_mb": 50.9375,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.0025599002838134766,
+          "server_end_to_end_seconds": 0.28495121002197266
+        },
+        {
+          "job_id": "batch-accb1a0d8ac445c1803e11f5a2b1adf4",
+          "created": 1796575859.1195982,
+          "started": 1796575859.2213435,
+          "finished": 1796575859.4019146,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.056127547002688516,
+            "cpu_seconds": 0.05462952300000001,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1017453670501709,
+          "server_end_to_end_seconds": 0.2823164463043213
+        },
+        {
+          "job_id": "batch-8eefe825bf1244918200970c2cab5e3c",
+          "created": 1796575859.2869833,
+          "started": 1796575859.36453,
+          "finished": 1796575859.5547335,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.060391204002371524,
+            "cpu_seconds": 0.05860341000000002,
+            "peak_rss_mb": 50.94921875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07754683494567871,
+          "server_end_to_end_seconds": 0.26775026321411133
+        }
+      ],
+      "used_workers": [
+        "989b5b6f4a02:1",
+        "e9e035816c2f:1"
+      ],
+      "worker_limit_vcpu_seconds": 6.03915440000128
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 2,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 2,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 1,
+      "seconds": 2.3481609000009485,
+      "submission_seconds": 1.625350399990566,
+      "jobs_per_second": 5.110382342196036,
+      "worker_compute_cpu_seconds": 0.6782477580000004,
+      "worker_compute_wall_seconds": 0.6968646089953836,
+      "queue_max_seconds": 0.3132956027984619,
+      "records": [
+        {
+          "job_id": "batch-a46aed9486b047afa68206822365ddce",
+          "created": 1796575860.1792343,
+          "started": 1796575860.245876,
+          "finished": 1796575860.472492,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06216976199357305,
+            "cpu_seconds": 0.06050001500000002,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.06664180755615234,
+          "server_end_to_end_seconds": 0.2932577133178711
+        },
+        {
+          "job_id": "batch-e60b3b0ee11048b2a99c4afaea69e23b",
+          "created": 1796575860.346122,
+          "started": 1796575860.2678301,
+          "finished": 1796575860.555634,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05405985999823315,
+            "cpu_seconds": 0.052617020999999875,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.0782918930053711,
+          "server_end_to_end_seconds": 0.20951199531555176
+        },
+        {
+          "job_id": "batch-e84dddb76cb94245a279af9a07a746db",
+          "created": 1796575860.5200932,
+          "started": 1796575860.5229833,
+          "finished": 1796575860.787728,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.057291041004646104,
+            "cpu_seconds": 0.055762347000000045,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0028901100158691406,
+          "server_end_to_end_seconds": 0.26763486862182617
+        },
+        {
+          "job_id": "batch-3bf0cdb870024bef9971f21cf68a3ce1",
+          "created": 1796575860.6445115,
+          "started": 1796575860.6471558,
+          "finished": 1796575860.8939292,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.056782697000016924,
+            "cpu_seconds": 0.055267970000000055,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0026443004608154297,
+          "server_end_to_end_seconds": 0.24941778182983398
+        },
+        {
+          "job_id": "batch-1ef1ec5069f1454f8a894712cbd7854e",
+          "created": 1796575860.785681,
+          "started": 1796575860.895527,
+          "finished": 1796575861.1393967,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.052439834995311685,
+            "cpu_seconds": 0.05103123900000006,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.10984587669372559,
+          "server_end_to_end_seconds": 0.3537156581878662
+        },
+        {
+          "job_id": "batch-e84b4c3d1fd24c05982799e3e48e8ce6",
+          "created": 1796575860.8949432,
+          "started": 1796575860.9696622,
+          "finished": 1796575861.2324185,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0571123150002677,
+            "cpu_seconds": 0.05559964899999992,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07471895217895508,
+          "server_end_to_end_seconds": 0.3374752998352051
+        },
+        {
+          "job_id": "batch-604a4feec9ee46df9a95adb93274e3a2",
+          "created": 1796575860.9870913,
+          "started": 1796575861.1777673,
+          "finished": 1796575861.4519548,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0657493600010639,
+            "cpu_seconds": 0.0639915849999999,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.19067597389221191,
+          "server_end_to_end_seconds": 0.46486353874206543
+        },
+        {
+          "job_id": "batch-87680b3ded004c4c81c8d59fca170c56",
+          "created": 1796575861.1674745,
+          "started": 1796575861.3335302,
+          "finished": 1796575861.5767639,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.0584224220001488,
+            "cpu_seconds": 0.05686335900000006,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.16605567932128906,
+          "server_end_to_end_seconds": 0.4092893600463867
+        },
+        {
+          "job_id": "batch-6e56343ce060440d8f0c4518152de685",
+          "created": 1796575861.328566,
+          "started": 1796575861.5323887,
+          "finished": 1796575861.7151644,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.060336262999044266,
+            "cpu_seconds": 0.05872920000000015,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.20382261276245117,
+          "server_end_to_end_seconds": 0.3865983486175537
+        },
+        {
+          "job_id": "batch-52827302b42047589da3fade4dda310f",
+          "created": 1796575861.4704766,
+          "started": 1796575861.7030437,
+          "finished": 1796575861.9378514,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.061568306999106426,
+            "cpu_seconds": 0.05992462600000015,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.23256707191467285,
+          "server_end_to_end_seconds": 0.4673748016357422
+        },
+        {
+          "job_id": "batch-96ddd94fce94441d941e5dacb436ea67",
+          "created": 1796575861.6119688,
+          "started": 1796575861.7610233,
+          "finished": 1796575862.0049198,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.055988067004363984,
+            "cpu_seconds": 0.05449226900000004,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.14905452728271484,
+          "server_end_to_end_seconds": 0.39295101165771484
+        },
+        {
+          "job_id": "batch-bbe8142974854679bdca5673e6c58e7a",
+          "created": 1796575861.7032154,
+          "started": 1796575862.016511,
+          "finished": 1796575862.2186902,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.054944679999607615,
+            "cpu_seconds": 0.0534684780000001,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.3132956027984619,
+          "server_end_to_end_seconds": 0.515474796295166
+        }
+      ],
+      "used_workers": [
+        "989b5b6f4a02:1",
+        "e9e035816c2f:1"
+      ],
+      "worker_limit_vcpu_seconds": 4.696321800001897
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 2,
+      "per_worker_cpu_limit": 1,
+      "total_worker_cpu_limit": 2,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 2,
+      "seconds": 2.8054969999939203,
+      "submission_seconds": 1.9037208000081591,
+      "jobs_per_second": 4.277316995892708,
+      "worker_compute_cpu_seconds": 0.6919489549999995,
+      "worker_compute_wall_seconds": 0.7109089900113759,
+      "queue_max_seconds": 0.16986465454101562,
+      "records": [
+        {
+          "job_id": "batch-c7866aceae864e15a75c005e905cec26",
+          "created": 1796575862.68213,
+          "started": 1796575862.6877437,
+          "finished": 1796575862.9245539,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.061184481004602276,
+            "cpu_seconds": 0.05955352799999991,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.005613565444946289,
+          "server_end_to_end_seconds": 0.24242377281188965
+        },
+        {
+          "job_id": "batch-0fd758bce88d4944935657b2dc386011",
+          "created": 1796575862.7965732,
+          "started": 1796575862.8802793,
+          "finished": 1796575863.0612872,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05336483100109035,
+            "cpu_seconds": 0.051942296,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.08370614051818848,
+          "server_end_to_end_seconds": 0.26471400260925293
+        },
+        {
+          "job_id": "batch-f10ebe5931754438a46c87e497a77554",
+          "created": 1796575863.0365586,
+          "started": 1796575863.136501,
+          "finished": 1796575863.2869554,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.04699155500566121,
+            "cpu_seconds": 0.045738743000000026,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09994244575500488,
+          "server_end_to_end_seconds": 0.250396728515625
+        },
+        {
+          "job_id": "batch-a260a1cb81fd49f1825c526049d77f64",
+          "created": 1796575863.217995,
+          "started": 1796575863.3258762,
+          "finished": 1796575863.5242307,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05758343199704541,
+            "cpu_seconds": 0.056049267999999985,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.10788130760192871,
+          "server_end_to_end_seconds": 0.30623579025268555
+        },
+        {
+          "job_id": "batch-eddee268e7604042bae8b6b894446f0f",
+          "created": 1796575863.425855,
+          "started": 1796575863.5313494,
+          "finished": 1796575863.7610738,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06201198999769986,
+            "cpu_seconds": 0.060359760999999956,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.10549449920654297,
+          "server_end_to_end_seconds": 0.3352189064025879
+        },
+        {
+          "job_id": "batch-13d84557397642e48d9f3b1334b0e8b6",
+          "created": 1796575863.5104876,
+          "started": 1796575863.6546311,
+          "finished": 1796575863.9161057,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.051731446001213044,
+            "cpu_seconds": 0.050351156000000064,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.14414358139038086,
+          "server_end_to_end_seconds": 0.40561819076538086
+        },
+        {
+          "job_id": "batch-3e49050908144f449dc2a1b8b3b66852",
+          "created": 1796575863.6418152,
+          "started": 1796575863.8116798,
+          "finished": 1796575864.0297604,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.057732530003704596,
+            "cpu_seconds": 0.05619174300000007,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.16986465454101562,
+          "server_end_to_end_seconds": 0.38794517517089844
+        },
+        {
+          "job_id": "batch-c886f43ea78641c7b9a61c5a285f41b9",
+          "created": 1796575863.917991,
+          "started": 1796575864.012746,
+          "finished": 1796575864.262791,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06322711599932518,
+            "cpu_seconds": 0.06153928399999997,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09475517272949219,
+          "server_end_to_end_seconds": 0.3447999954223633
+        },
+        {
+          "job_id": "batch-9aee2388cf7d4424a0d5e00d39548d2c",
+          "created": 1796575864.0121415,
+          "started": 1796575864.1079812,
+          "finished": 1796575864.33281,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06867368600069312,
+            "cpu_seconds": 0.066840346,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0958397388458252,
+          "server_end_to_end_seconds": 0.32066845893859863
+        },
+        {
+          "job_id": "batch-653ee0e23e3f4a89b755fa9fe0c6d4a2",
+          "created": 1796575864.2147627,
+          "started": 1796575864.332655,
+          "finished": 1796575864.5151396,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.06445686900406145,
+            "cpu_seconds": 0.06273889499999985,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.11789226531982422,
+          "server_end_to_end_seconds": 0.30037689208984375
+        },
+        {
+          "job_id": "batch-91be6ed9a38e4a48b473449175e75d7e",
+          "created": 1796575864.3831034,
+          "started": 1796575864.5029376,
+          "finished": 1796575864.9242475,
+          "worker": "989b5b6f4a02:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.05556726599752437,
+            "cpu_seconds": 0.054085681999999746,
+            "peak_rss_mb": 50.7421875,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.11983418464660645,
+          "server_end_to_end_seconds": 0.5411441326141357
+        },
+        {
+          "job_id": "batch-c57fc8734ea245b0afdbb34c606470f3",
+          "created": 1796575864.5153847,
+          "started": 1796575864.6093428,
+          "finished": 1796575865.0210314,
+          "worker": "e9e035816c2f:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.068383787998755,
+            "cpu_seconds": 0.06655825299999996,
+            "peak_rss_mb": 50.953125,
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09395813941955566,
+          "server_end_to_end_seconds": 0.5056467056274414
+        }
+      ],
+      "used_workers": [
+        "989b5b6f4a02:1",
+        "e9e035816c2f:1"
+      ],
+      "worker_limit_vcpu_seconds": 5.610993999987841
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 4,
+      "per_worker_cpu_limit": 0.25,
+      "total_worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 0,
+      "seconds": 3.0735674000170548,
+      "submission_seconds": 2.4699457000242546,
+      "jobs_per_second": 3.9042579641928183,
+      "worker_compute_cpu_seconds": 0.6746452190000001,
+      "worker_compute_wall_seconds": 2.3258156439987943,
+      "queue_max_seconds": 0.14217638969421387,
+      "records": [
+        {
+          "job_id": "batch-8c3cae41d8314de181f13e8f21c3edca",
+          "created": 1796575879.25368,
+          "started": 1796575879.2872314,
+          "finished": 1796575879.8410306,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.23973570200178074,
+            "cpu_seconds": 0.067896709,
+            "peak_rss_mb": 37.4375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.03355145454406738,
+          "server_end_to_end_seconds": 0.587350606918335
+        },
+        {
+          "job_id": "batch-f69417f25b8546948ddfa3156b1f034d",
+          "created": 1796575879.4041138,
+          "started": 1796575879.3689315,
+          "finished": 1796575879.8525927,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.20023591999779455,
+            "cpu_seconds": 0.05323963200000004,
+            "peak_rss_mb": 37.14453125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.03518223762512207,
+          "server_end_to_end_seconds": 0.44847893714904785
+        },
+        {
+          "job_id": "batch-5415337d2a1f4bbe8babd1a70741629a",
+          "created": 1796575879.5527518,
+          "started": 1796575879.5308123,
+          "finished": 1796575880.0223844,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2311973960022442,
+            "cpu_seconds": 0.07292641900000002,
+            "peak_rss_mb": 37.18359375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.021939516067504883,
+          "server_end_to_end_seconds": 0.469632625579834
+        },
+        {
+          "job_id": "batch-d23df66d1467490a927360c491b2dc70",
+          "created": 1796575879.673218,
+          "started": 1796575879.6555274,
+          "finished": 1796575880.1427188,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.18293538299622014,
+            "cpu_seconds": 0.05711089600000002,
+            "peak_rss_mb": 37.34765625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.017690658569335938,
+          "server_end_to_end_seconds": 0.4695007801055908
+        },
+        {
+          "job_id": "batch-cabf1425c48b40a08ba3698ccfeb1b95",
+          "created": 1796575879.8529222,
+          "started": 1796575879.9724264,
+          "finished": 1796575880.389975,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1424990289960988,
+            "cpu_seconds": 0.054501566,
+            "peak_rss_mb": 50.5078125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.11950421333312988,
+          "server_end_to_end_seconds": 0.5370528697967529
+        },
+        {
+          "job_id": "batch-54e68d4076cb4d8fa0b68fc23d0e48c8",
+          "created": 1796575879.9594655,
+          "started": 1796575880.101642,
+          "finished": 1796575880.527462,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1987044080015039,
+            "cpu_seconds": 0.053075182,
+            "peak_rss_mb": 50.33984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.14217638969421387,
+          "server_end_to_end_seconds": 0.5679965019226074
+        },
+        {
+          "job_id": "batch-710bca6b0bf845a68134d17261f86628",
+          "created": 1796575880.2855997,
+          "started": 1796575880.3079882,
+          "finished": 1796575880.6859765,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.14309687400236726,
+            "cpu_seconds": 0.04658539900000003,
+            "peak_rss_mb": 42.22265625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.022388458251953125,
+          "server_end_to_end_seconds": 0.4003767967224121
+        },
+        {
+          "job_id": "batch-af2618fbeb714230892e936b50322218",
+          "created": 1796575880.5139585,
+          "started": 1796575880.587165,
+          "finished": 1796575880.9377067,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1531579939983203,
+            "cpu_seconds": 0.05042242899999999,
+            "peak_rss_mb": 42.4296875,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.07320666313171387,
+          "server_end_to_end_seconds": 0.423748254776001
+        },
+        {
+          "job_id": "batch-9cbb85ed61944ed4a4aced8510e5eb3d",
+          "created": 1796575880.7331376,
+          "started": 1796575880.6265182,
+          "finished": 1796575881.1192079,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.16935669499798678,
+            "cpu_seconds": 0.052476405000000004,
+            "peak_rss_mb": 50.9140625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.10661935806274414,
+          "server_end_to_end_seconds": 0.38607025146484375
+        },
+        {
+          "job_id": "batch-2bd62364b0474808b0ba283270405c67",
+          "created": 1796575880.882332,
+          "started": 1796575880.9865153,
+          "finished": 1796575881.361524,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.18347005800023908,
+            "cpu_seconds": 0.054158819999999996,
+            "peak_rss_mb": 51.08984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.10418319702148438,
+          "server_end_to_end_seconds": 0.47919201850891113
+        },
+        {
+          "job_id": "batch-1b969a3fff084be5baa35add66d30968",
+          "created": 1796575881.0577252,
+          "started": 1796575881.0085726,
+          "finished": 1796575881.67681,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2849107130023185,
+            "cpu_seconds": 0.061072537999999954,
+            "peak_rss_mb": 50.43359375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.04915261268615723,
+          "server_end_to_end_seconds": 0.6190848350524902
+        },
+        {
+          "job_id": "batch-7f69d4ea289a4a198880a9c01b1d8381",
+          "created": 1796575881.5690224,
+          "started": 1796575881.5820525,
+          "finished": 1796575881.973275,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.19651547200192,
+            "cpu_seconds": 0.05117922399999997,
+            "peak_rss_mb": 43.34765625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.013030052185058594,
+          "server_end_to_end_seconds": 0.4042525291442871
+        }
+      ],
+      "used_workers": [
+        "0311fc891f90:1",
+        "612974da9846:1",
+        "7b81d9d57ba6:1",
+        "e0850ba29597:1"
+      ],
+      "worker_limit_vcpu_seconds": 3.0735674000170548
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 4,
+      "per_worker_cpu_limit": 0.25,
+      "total_worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 1,
+      "seconds": 3.041912399989087,
+      "submission_seconds": 2.2916425000003073,
+      "jobs_per_second": 3.944886775846356,
+      "worker_compute_cpu_seconds": 0.6579588600000001,
+      "worker_compute_wall_seconds": 2.273527365992777,
+      "queue_max_seconds": 0.10283350944519043,
+      "records": [
+        {
+          "job_id": "batch-cdc7dc20597e4a38af5db8a384237e16",
+          "created": 1796575882.4294953,
+          "started": 1796575882.429016,
+          "finished": 1796575882.8656979,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1669255750020966,
+            "cpu_seconds": 0.048252505,
+            "peak_rss_mb": 50.7578125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.0004792213439941406,
+          "server_end_to_end_seconds": 0.4362025260925293
+        },
+        {
+          "job_id": "batch-4f496cd9b43f454faf2a2ec2b8b6d5c6",
+          "created": 1796575882.570779,
+          "started": 1796575882.5493124,
+          "finished": 1796575882.882522,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.12878433500009123,
+            "cpu_seconds": 0.044715058999999946,
+            "peak_rss_mb": 50.9140625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.021466732025146484,
+          "server_end_to_end_seconds": 0.31174302101135254
+        },
+        {
+          "job_id": "batch-0f414e05fcbd4e0cb18850e5be896627",
+          "created": 1796575882.7040431,
+          "started": 1796575882.798424,
+          "finished": 1796575883.186483,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2655062949997955,
+            "cpu_seconds": 0.058408116000000065,
+            "peak_rss_mb": 51.08984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09438085556030273,
+          "server_end_to_end_seconds": 0.4824397563934326
+        },
+        {
+          "job_id": "batch-fe41a5cd70da429d8e69bb4dff877a88",
+          "created": 1796575883.0352082,
+          "started": 1796575883.0728033,
+          "finished": 1796575883.4406404,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1442485410007066,
+            "cpu_seconds": 0.05732259900000003,
+            "peak_rss_mb": 51.2890625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.03759503364562988,
+          "server_end_to_end_seconds": 0.40543222427368164
+        },
+        {
+          "job_id": "batch-9c2e1d5fe7c148bf933d96fa7856b74e",
+          "created": 1796575883.2048478,
+          "started": 1796575883.093622,
+          "finished": 1796575883.7427359,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.16751146299793618,
+            "cpu_seconds": 0.059925969999999995,
+            "peak_rss_mb": 50.9140625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.11122584342956543,
+          "server_end_to_end_seconds": 0.5378880500793457
+        },
+        {
+          "job_id": "batch-4c9e219718fa4d77b48a4e063174fd23",
+          "created": 1796575883.3979623,
+          "started": 1796575883.5007958,
+          "finished": 1796575883.9286947,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1677425099987886,
+            "cpu_seconds": 0.05960052299999996,
+            "peak_rss_mb": 51.08984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.10283350944519043,
+          "server_end_to_end_seconds": 0.5307323932647705
+        },
+        {
+          "job_id": "batch-fcc37cf74b254259861bde72fc1e3e6e",
+          "created": 1796575883.5359857,
+          "started": 1796575883.5239358,
+          "finished": 1796575884.116411,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1872422300002654,
+            "cpu_seconds": 0.059183450000000026,
+            "peak_rss_mb": 51.39453125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.01204991340637207,
+          "server_end_to_end_seconds": 0.5804252624511719
+        },
+        {
+          "job_id": "batch-8e902ab1bb7e4d15b8e01d550fc0e625",
+          "created": 1796575883.7516148,
+          "started": 1796575883.8535578,
+          "finished": 1796575884.3798738,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1820922460028669,
+            "cpu_seconds": 0.04440531300000006,
+            "peak_rss_mb": 43.34765625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.1019430160522461,
+          "server_end_to_end_seconds": 0.6282589435577393
+        },
+        {
+          "job_id": "batch-92980e2690c048418333c040c25e396c",
+          "created": 1796575884.0304954,
+          "started": 1796575884.0140405,
+          "finished": 1796575884.5568068,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1883733740032767,
+            "cpu_seconds": 0.05254799600000004,
+            "peak_rss_mb": 50.9140625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.01645493507385254,
+          "server_end_to_end_seconds": 0.5263113975524902
+        },
+        {
+          "job_id": "batch-53c7c26611d6461dafa328a85ce1fc6f",
+          "created": 1796575884.2223964,
+          "started": 1796575884.2231214,
+          "finished": 1796575884.7665517,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.26720161699631717,
+            "cpu_seconds": 0.05653494199999998,
+            "peak_rss_mb": 51.39453125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0007250308990478516,
+          "server_end_to_end_seconds": 0.5441553592681885
+        },
+        {
+          "job_id": "batch-a2ed3c1a746a42d7b219a81db3e8c167",
+          "created": 1796575884.3335683,
+          "started": 1796575884.4272823,
+          "finished": 1796575884.874269,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2135511999949813,
+            "cpu_seconds": 0.06189394800000003,
+            "peak_rss_mb": 51.08984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.09371399879455566,
+          "server_end_to_end_seconds": 0.5407006740570068
+        },
+        {
+          "job_id": "batch-c016ce2feb9540a9b138f267dcacb1b9",
+          "created": 1796575884.63148,
+          "started": 1796575884.6669354,
+          "finished": 1796575885.081659,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.1943479799956549,
+            "cpu_seconds": 0.055168439000000014,
+            "peak_rss_mb": 43.34765625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.03545546531677246,
+          "server_end_to_end_seconds": 0.4501791000366211
+        }
+      ],
+      "used_workers": [
+        "0311fc891f90:1",
+        "612974da9846:1",
+        "7b81d9d57ba6:1",
+        "e0850ba29597:1"
+      ],
+      "worker_limit_vcpu_seconds": 3.041912399989087
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 4,
+      "per_worker_cpu_limit": 0.25,
+      "total_worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "trips_per_job": 2000,
+      "jobs": 12,
+      "repeat": 2,
+      "seconds": 2.6306117000058293,
+      "submission_seconds": 1.9779313000035472,
+      "jobs_per_second": 4.561676662493902,
+      "worker_compute_cpu_seconds": 0.7026939489999997,
+      "worker_compute_wall_seconds": 2.723526187997777,
+      "queue_max_seconds": 0.08459782600402832,
+      "records": [
+        {
+          "job_id": "batch-594ae897827d48d3872864af08c7e8a8",
+          "created": 1796575884.8463044,
+          "started": 1796575884.8693674,
+          "finished": 1796575885.2860148,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2611598090006737,
+            "cpu_seconds": 0.06536865199999997,
+            "peak_rss_mb": 51.08984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.023062944412231445,
+          "server_end_to_end_seconds": 0.4397103786468506
+        },
+        {
+          "job_id": "batch-3d0c4d1c2b134cc58afe6e8670746175",
+          "created": 1796575884.986059,
+          "started": 1796575884.8784602,
+          "finished": 1796575885.433561,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.17931245499494253,
+            "cpu_seconds": 0.05118000199999995,
+            "peak_rss_mb": 50.9140625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.10759878158569336,
+          "server_end_to_end_seconds": 0.44750213623046875
+        },
+        {
+          "job_id": "batch-0152dd96477e4f599c6f968beea45ab7",
+          "created": 1796575885.1457436,
+          "started": 1796575885.1201572,
+          "finished": 1796575885.6152942,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.20580614800564945,
+            "cpu_seconds": 0.05542530499999998,
+            "peak_rss_mb": 43.34765625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.025586366653442383,
+          "server_end_to_end_seconds": 0.46955060958862305
+        },
+        {
+          "job_id": "batch-94ddc76c6b1142fc9e83bacb7012880a",
+          "created": 1796575885.3595703,
+          "started": 1796575885.4060626,
+          "finished": 1796575886.1786258,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.292364043998532,
+            "cpu_seconds": 0.07064161899999999,
+            "peak_rss_mb": 51.39453125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.04649233818054199,
+          "server_end_to_end_seconds": 0.8190555572509766
+        },
+        {
+          "job_id": "batch-b891aacd120b4708b498a268c051586c",
+          "created": 1796575885.581212,
+          "started": 1796575885.4614801,
+          "finished": 1796575886.1786942,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2843271099991398,
+            "cpu_seconds": 0.06119317099999999,
+            "peak_rss_mb": 51.08984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.11973190307617188,
+          "server_end_to_end_seconds": 0.5974822044372559
+        },
+        {
+          "job_id": "batch-d7fa8e38bd2e49a286956020197be933",
+          "created": 1796575885.859592,
+          "started": 1796575885.860427,
+          "finished": 1796575886.3661737,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.20440018600493204,
+            "cpu_seconds": 0.053628356999999904,
+            "peak_rss_mb": 50.19921875,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0008349418640136719,
+          "server_end_to_end_seconds": 0.5065817832946777
+        },
+        {
+          "job_id": "batch-9ce991812ec44a819fb40b83f9004ea5",
+          "created": 1796575886.0503042,
+          "started": 1796575886.0623243,
+          "finished": 1796575886.4765859,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.14487352899595862,
+            "cpu_seconds": 0.052609621999999856,
+            "peak_rss_mb": 50.9140625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.012020111083984375,
+          "server_end_to_end_seconds": 0.4262816905975342
+        },
+        {
+          "job_id": "batch-ce049711202b46f3a5dab6b419f047cc",
+          "created": 1796575886.1789563,
+          "started": 1796575886.263554,
+          "finished": 1796575886.647562,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2609617950001848,
+            "cpu_seconds": 0.05949007900000014,
+            "peak_rss_mb": 51.39453125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.08459782600402832,
+          "server_end_to_end_seconds": 0.46860575675964355
+        },
+        {
+          "job_id": "batch-bee1381f0efa463ead6df9c6b908b7b1",
+          "created": 1796575886.3031886,
+          "started": 1796575886.2904463,
+          "finished": 1796575886.8780985,
+          "worker": "612974da9846:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2803204950032523,
+            "cpu_seconds": 0.06319158800000002,
+            "peak_rss_mb": 51.08984375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.012742280960083008,
+          "server_end_to_end_seconds": 0.5749099254608154
+        },
+        {
+          "job_id": "batch-956b30934bb34969a2194181a1e3ae49",
+          "created": 1796575886.478685,
+          "started": 1796575886.4784048,
+          "finished": 1796575886.9044251,
+          "worker": "7b81d9d57ba6:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.14629751999746077,
+            "cpu_seconds": 0.05536286400000001,
+            "peak_rss_mb": 51.0859375,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": -0.00028014183044433594,
+          "server_end_to_end_seconds": 0.42574024200439453
+        },
+        {
+          "job_id": "batch-3de0989492574d9e8cf49b4b3f399c51",
+          "created": 1796575886.6116881,
+          "started": 1796575886.6179783,
+          "finished": 1796575887.1351008,
+          "worker": "e0850ba29597:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.2609417650019168,
+            "cpu_seconds": 0.05864550599999996,
+            "peak_rss_mb": 50.9140625,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.0062901973724365234,
+          "server_end_to_end_seconds": 0.5234127044677734
+        },
+        {
+          "job_id": "batch-b2812c985c584a6a9cf59d15cbae4603",
+          "created": 1796575886.758516,
+          "started": 1796575886.7756197,
+          "finished": 1796575887.1527026,
+          "worker": "0311fc891f90:1",
+          "attempts": 1,
+          "metrics": {
+            "compute_seconds": 0.20276133199513424,
+            "cpu_seconds": 0.05595718399999994,
+            "peak_rss_mb": 51.39453125,
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          },
+          "output_hash": "f0e74e906b1bf12d84dd008a6cf4e64e68a9fad4a4e2eaa801505d431e229f21",
+          "queue_seconds": 0.01710367202758789,
+          "server_end_to_end_seconds": 0.39418649673461914
+        }
+      ],
+      "used_workers": [
+        "0311fc891f90:1",
+        "612974da9846:1",
+        "7b81d9d57ba6:1",
+        "e0850ba29597:1"
+      ],
+      "worker_limit_vcpu_seconds": 2.6306117000058293
+    }
+  ],
+  "errors": [],
+  "update_replay": [
+    {
+      "method": "direct-update",
+      "repeat": 0,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.05165879998821765,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 0,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.043419100024038926,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 0,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.04476269998122007,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 0,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.04445660000783391,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 0,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.043650200008414686,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 0,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.11373240000102669,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 0,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.054254199989372864,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 0,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.06736730001284741,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 0,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.0947794999810867,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 0,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.06255649999366142,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 0,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.18141499999910593,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 0,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.06861349998507649,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 0,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.06069290000596084,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 0,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.06898280000314116,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 0,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.07480599998962134,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 1,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.04490730000543408,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 1,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.05175680000684224,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 1,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.04228629998397082,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 1,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.04334179998841137,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 1,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.039628999977139756,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 1,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.07964509999146685,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 1,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.058215800003381446,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 1,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.06106459998409264,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 1,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.054314800014253706,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 1,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.05901090000406839,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 1,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.07203650000155903,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 1,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.06763979999232106,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 1,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.07292520001647063,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 1,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.06687499998952262,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 1,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.06671660000574775,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 2,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.042392400006065145,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 2,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.03950220000115223,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 2,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.038947900000493973,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 2,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.04166389998863451,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "direct-update",
+      "repeat": 2,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.03751379999448545,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 2,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.07552010001381859,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 2,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.09596359997522086,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 2,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.06555860000662506,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 2,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.07008350000251085,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "host-http-update",
+      "repeat": 2,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.0576909999945201,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 2,
+      "snapshot": 0,
+      "vehicles": 140,
+      "seconds": 0.08113599999342114,
+      "output_hash": "4da5105195096f7c716979f57f1ddd4c29e5e5ebb39df17cf236f7aef979d2e4"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 2,
+      "snapshot": 1,
+      "vehicles": 128,
+      "seconds": 0.14073920002556406,
+      "output_hash": "58e57746d33c8aa9ec97d549bccd5a3fcfe7051ae760e307119ab2e956f920dc"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 2,
+      "snapshot": 2,
+      "vehicles": 133,
+      "seconds": 0.19703320000553504,
+      "output_hash": "aefe3f4ac355928051b31f2cfb10340ee3e038789ba07c0dde7471de0d3ea3b7"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 2,
+      "snapshot": 3,
+      "vehicles": 125,
+      "seconds": 0.0646429999906104,
+      "output_hash": "f51571e4683668c32939f2b2a365548fc69ddea7f5efad4c080f0229ecb881a1"
+    },
+    {
+      "method": "container-http-update",
+      "repeat": 2,
+      "snapshot": 4,
+      "vehicles": 125,
+      "seconds": 0.10370550001971424,
+      "output_hash": "08c5fe9e373a3e334dbf1f8efa47787291944a12d7a0e3ec8eb023f048ab61b7"
+    }
+  ],
+  "deployments": [
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 1,
+      "quota": 1,
+      "ready_seconds": 0.48269109998364,
+      "container_ids": [
+        "bfc5a86cf1aefe68c2bcbd127d9b84921d65e3e6745114abbbf2e7d286ca1337"
+      ],
+      "workers": {
+        "bfc5a86cf1ae:1": {
+          "worker_id": "bfc5a86cf1ae:1",
+          "seen": 1796575802.0554318,
+          "metadata": {
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          }
+        }
+      },
+      "inspect": [
+        {
+          "id": "bfc5a86cf1aefe68c2bcbd127d9b84921d65e3e6745114abbbf2e7d286ca1337",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 1000000000,
+          "memory_limit_bytes": 268435456
+        }
+      ]
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 4,
+      "quota": 1,
+      "ready_seconds": 1.949821799993515,
+      "container_ids": [
+        "bfc5a86cf1aefe68c2bcbd127d9b84921d65e3e6745114abbbf2e7d286ca1337",
+        "fd5ccfcffaf7305c5ce32c222d98846fc988608dee896876524e8ca919e5af82",
+        "fb61632d9aea64a526f395ce0a5fa5733c950121ef13f647a20fcdf638ab88e8",
+        "99699bc6b67faae30035ad3108c1e31a0fa1d1d5dbcadea69c8cc53cf4390e54"
+      ],
+      "workers": {
+        "bfc5a86cf1ae:1": {
+          "worker_id": "bfc5a86cf1ae:1",
+          "seen": 1796575815.0317688,
+          "metadata": {
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "bfc5a86cf1ae:1"
+          }
+        },
+        "fd5ccfcffaf7:1": {
+          "worker_id": "fd5ccfcffaf7:1",
+          "seen": 1796575815.095452,
+          "metadata": {
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fd5ccfcffaf7:1"
+          }
+        },
+        "99699bc6b67f:1": {
+          "worker_id": "99699bc6b67f:1",
+          "seen": 1796575815.1156876,
+          "metadata": {
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "99699bc6b67f:1"
+          }
+        },
+        "fb61632d9aea:1": {
+          "worker_id": "fb61632d9aea:1",
+          "seen": 1796575815.013738,
+          "metadata": {
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "fb61632d9aea:1"
+          }
+        }
+      },
+      "inspect": [
+        {
+          "id": "bfc5a86cf1aefe68c2bcbd127d9b84921d65e3e6745114abbbf2e7d286ca1337",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 1000000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "fd5ccfcffaf7305c5ce32c222d98846fc988608dee896876524e8ca919e5af82",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 1000000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "fb61632d9aea64a526f395ce0a5fa5733c950121ef13f647a20fcdf638ab88e8",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 1000000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "99699bc6b67faae30035ad3108c1e31a0fa1d1d5dbcadea69c8cc53cf4390e54",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 1000000000,
+          "memory_limit_bytes": 268435456
+        }
+      ]
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 2,
+      "quota": 0.5,
+      "ready_seconds": 11.788415699993493,
+      "container_ids": [
+        "9d8c5aa9b781e48fb644750a74e9b3639d0e189e70f3124a64f946c8bbe43694",
+        "5b8300de81081e2a910fa9cd46b062ac8cf9098b169eb48a6f3a69cfd5107ddb"
+      ],
+      "workers": {
+        "5b8300de8108:1": {
+          "worker_id": "5b8300de8108:1",
+          "seen": 1796575836.2309983,
+          "metadata": {
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "5b8300de8108:1"
+          }
+        },
+        "9d8c5aa9b781:1": {
+          "worker_id": "9d8c5aa9b781:1",
+          "seen": 1796575836.1909711,
+          "metadata": {
+            "cpu_quota_vcpu": 0.5,
+            "platform": "linux-container",
+            "worker_id": "9d8c5aa9b781:1"
+          }
+        }
+      },
+      "inspect": [
+        {
+          "id": "9d8c5aa9b781e48fb644750a74e9b3639d0e189e70f3124a64f946c8bbe43694",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 500000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "5b8300de81081e2a910fa9cd46b062ac8cf9098b169eb48a6f3a69cfd5107ddb",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 500000000,
+          "memory_limit_bytes": 268435456
+        }
+      ]
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 2,
+      "quota": 1,
+      "ready_seconds": 11.703405899985228,
+      "container_ids": [
+        "e9e035816c2f2a6b409587f51647cf45b4913b396dc60358068cf42aef4ceb19",
+        "989b5b6f4a02c33c3f0ff3a173cd39e37fe5ab1a86e0e854a30809e37adc3f69"
+      ],
+      "workers": {
+        "989b5b6f4a02:1": {
+          "worker_id": "989b5b6f4a02:1",
+          "seen": 1796575856.6374176,
+          "metadata": {
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "989b5b6f4a02:1"
+          }
+        },
+        "e9e035816c2f:1": {
+          "worker_id": "e9e035816c2f:1",
+          "seen": 1796575856.636995,
+          "metadata": {
+            "cpu_quota_vcpu": 1.0,
+            "platform": "linux-container",
+            "worker_id": "e9e035816c2f:1"
+          }
+        }
+      },
+      "inspect": [
+        {
+          "id": "e9e035816c2f2a6b409587f51647cf45b4913b396dc60358068cf42aef4ceb19",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 1000000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "989b5b6f4a02c33c3f0ff3a173cd39e37fe5ab1a86e0e854a30809e37adc3f69",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 1000000000,
+          "memory_limit_bytes": 268435456
+        }
+      ]
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 4,
+      "quota": 0.25,
+      "ready_seconds": 12.691601099999389,
+      "container_ids": [
+        "e0850ba295972f2d6d79be543800140a3d560d1becc07fe402ce7d9944ec5bba",
+        "612974da9846184da7c0da1906a6b1031f01044ec1b69f9fa62ef2e82754d0bb",
+        "0311fc891f9045d485b8b29bea7af79b45b8533a095570fcb7d49b680f5ef905",
+        "7b81d9d57ba67f34ab53060b3ab9a07597fabee1a385d1dda6035c05a59c9992"
+      ],
+      "workers": {
+        "0311fc891f90:1": {
+          "worker_id": "0311fc891f90:1",
+          "seen": 1796575878.459486,
+          "metadata": {
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "0311fc891f90:1"
+          }
+        },
+        "e0850ba29597:1": {
+          "worker_id": "e0850ba29597:1",
+          "seen": 1796575878.4675848,
+          "metadata": {
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "e0850ba29597:1"
+          }
+        },
+        "7b81d9d57ba6:1": {
+          "worker_id": "7b81d9d57ba6:1",
+          "seen": 1796575878.50918,
+          "metadata": {
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "7b81d9d57ba6:1"
+          }
+        },
+        "612974da9846:1": {
+          "worker_id": "612974da9846:1",
+          "seen": 1796575878.5447166,
+          "metadata": {
+            "cpu_quota_vcpu": 0.25,
+            "platform": "linux-container",
+            "worker_id": "612974da9846:1"
+          }
+        }
+      },
+      "inspect": [
+        {
+          "id": "e0850ba295972f2d6d79be543800140a3d560d1becc07fe402ce7d9944ec5bba",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 250000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "612974da9846184da7c0da1906a6b1031f01044ec1b69f9fa62ef2e82754d0bb",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 250000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "0311fc891f9045d485b8b29bea7af79b45b8533a095570fcb7d49b680f5ef905",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 250000000,
+          "memory_limit_bytes": 268435456
+        },
+        {
+          "id": "7b81d9d57ba67f34ab53060b3ab9a07597fabee1a385d1dda6035c05a59c9992",
+          "image_id": "sha256:e239838fae3c415ad604d934f129f03b9af201546d29ecc1cb9660fbf29b06d7",
+          "cpu_limit_nanocpus": 250000000,
+          "memory_limit_bytes": 268435456
+        }
+      ]
+    }
+  ],
+  "all_output_hashes_match": true
+}

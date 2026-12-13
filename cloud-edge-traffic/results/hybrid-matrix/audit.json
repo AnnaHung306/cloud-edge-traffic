@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "cells": 36,
+  "runs": 12,
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "paired_input_hashes": [
+    {
+      "run_id": "20261209-145754-reservation-803800",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "e4d677007b44e7da23311aea2abb53701e5e5c2f42dfa30667547914dc6ea2c1",
+      "demand.rou.xml": "128af85d7d8e5dfc93c2f661a8849540155f7cdeb1628686293dd45b90fe2794",
+      "summary.json": "c34eecd4da96ed8b4dd1cd5906a08894067fc5cf336ee5175bc64f2afe9a2e7d",
+      "junction-episodes.ndjson": "1baca2f8a34d39cd73d6598743b5410cd55fd285645e923a946eba1da9dccad0"
+    },
+    {
+      "run_id": "20261209-145853-local-886600",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "e4d677007b44e7da23311aea2abb53701e5e5c2f42dfa30667547914dc6ea2c1",
+      "demand.rou.xml": "128af85d7d8e5dfc93c2f661a8849540155f7cdeb1628686293dd45b90fe2794",
+      "summary.json": "e2b046a5046c309605fdbb2f2a462ad084e9beb15371042d08688bc814ce96eb",
+      "junction-episodes.ndjson": "baa01c82727e88ae4ac4e607959e37cc091efd636d5b8ad2b1c95efea6df5ff2"
+    },
+    {
+      "run_id": "20261209-145955-fixed-285800",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "e4d677007b44e7da23311aea2abb53701e5e5c2f42dfa30667547914dc6ea2c1",
+      "demand.rou.xml": "128af85d7d8e5dfc93c2f661a8849540155f7cdeb1628686293dd45b90fe2794",
+      "summary.json": "c3aa05b3eed13e14397223d2bdfbc00cfb418c1804981dbc4b2424440eb6e872",
+      "junction-episodes.ndjson": "c0ac0da495ccef62e9383d6ca6f634df0dd6775464c0a9ea5b440995af30ea2f"
+    },
+    {
+      "run_id": "20261209-150134-reservation-49700",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "fd51f0bbb36c0cbf7ebe903e67235da2f6dd6889676f76475dff319fe2c50a5d",
+      "demand.rou.xml": "62cc96786c8ff56628d396708a336c8376bc5a911c269aa25276ea547156b402",
+      "summary.json": "19c946846718acef783ee1c184856c709829bcee16df54580587a551dc499966",
+      "junction-episodes.ndjson": "e661c0e1ae9c2fb52c2e89bf6ea51b66a2167f8e24cdf167bff2d55140c33578"
+    },
+    {
+      "run_id": "20261209-150352-local-667700",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "fd51f0bbb36c0cbf7ebe903e67235da2f6dd6889676f76475dff319fe2c50a5d",
+      "demand.rou.xml": "62cc96786c8ff56628d396708a336c8376bc5a911c269aa25276ea547156b402",
+      "summary.json": "5298f63d2ee3cd219c6c0f45967e0e7d7ec7f011219bed1214a1315921ec1775",
+      "junction-episodes.ndjson": "12b800a4a8e2a31acc70ec7ae8b073f63d7bb71754f24a77b88b54230ac30cf3"
+    },
+    {
+      "run_id": "20261209-150611-fixed-321400",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "fd51f0bbb36c0cbf7ebe903e67235da2f6dd6889676f76475dff319fe2c50a5d",
+      "demand.rou.xml": "62cc96786c8ff56628d396708a336c8376bc5a911c269aa25276ea547156b402",
+      "summary.json": "cf685de232f05b29fb0c45737686e9cbd708ed0e121229e57a5c399bac09c0f8",
+      "junction-episodes.ndjson": "0dc1eb523fbc99469f0fd39afa9a51647ceb7f33ee9ca259ea94d6ccee1577af"
+    },
+    {
+      "run_id": "20261209-151103-reservation-218800",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "9f348bc54c696a8c0dfe96980f4638873a365125fe5b48a81f1d2acd04694e6f",
+      "demand.rou.xml": "f04b1181b1fcb76e0a5c2b2e9ecfddb556680eee2853329f9fd3ee69652b2c17",
+      "summary.json": "67536be716d3b0e32eb885bb620ed507acbee2df8e303b4f520a0e691fc7e73a",
+      "junction-episodes.ndjson": "0a331a48b99d2d4c7a9b266a242f95bc0ceb511d85e8a619051e74e2d4f445f7"
+    },
+    {
+      "run_id": "20261209-151821-local-734200",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "9f348bc54c696a8c0dfe96980f4638873a365125fe5b48a81f1d2acd04694e6f",
+      "demand.rou.xml": "f04b1181b1fcb76e0a5c2b2e9ecfddb556680eee2853329f9fd3ee69652b2c17",
+      "summary.json": "35b7979ccfb5c7dbb5c905c7f4155e299fa08d50c1bafc5494b24e180d1b2077",
+      "junction-episodes.ndjson": "3f88be6a33f253ad42c7ccb42913ffedd956f65b9b4ad46622578c675b283810"
+    },
+    {
+      "run_id": "20261209-152258-fixed-101100",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "9f348bc54c696a8c0dfe96980f4638873a365125fe5b48a81f1d2acd04694e6f",
+      "demand.rou.xml": "f04b1181b1fcb76e0a5c2b2e9ecfddb556680eee2853329f9fd3ee69652b2c17",
+      "summary.json": "c3cd907c59c1f9405601bd2714222d4f3fc6dcfc220d7e9a61edc49d4a431f60",
+      "junction-episodes.ndjson": "071acf059fa8f306cb7e5c4d2d0d99e4edd510c5e89cb0b90aa3c0c80233010b"
+    },
+    {
+      "run_id": "20261209-144513-reservation-72200",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "45176a3ec229a6cd4ff94cab12294e2121bbfaf493a806f084f38662e1aa2747",
+      "demand.rou.xml": "13d5b37783a7e25bcf5979023df4f0839af164fd6745fef5ba9974b6789e9cb3",
+      "summary.json": "83327ef63e2e57ae9bb295321e388e493c730db1b339223c01dd93b1811c7183",
+      "junction-episodes.ndjson": "c4fab8a4c976a28562a85758f2b9bdc6992e7dea56196148907700cb376290a2"
+    },
+    {
+      "run_id": "20261209-143244-local-400600",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "45176a3ec229a6cd4ff94cab12294e2121bbfaf493a806f084f38662e1aa2747",
+      "demand.rou.xml": "13d5b37783a7e25bcf5979023df4f0839af164fd6745fef5ba9974b6789e9cb3",
+      "summary.json": "27202bf744432882209e878864695c582c8ecda4a3f60c853dfc3324859237f3",
+      "junction-episodes.ndjson": "ba848a4b77d0d01617fa018df4d9055d5e95d4cf8d318b460be5876d6c2d7005"
+    },
+    {
+      "run_id": "20261209-153143-fixed-455700",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "45176a3ec229a6cd4ff94cab12294e2121bbfaf493a806f084f38662e1aa2747",
+      "demand.rou.xml": "13d5b37783a7e25bcf5979023df4f0839af164fd6745fef5ba9974b6789e9cb3",
+      "summary.json": "dd67626a59f74c9474f2872201c7540136625ae36d1c2d1db5d39249971945ac",
+      "junction-episodes.ndjson": "b853ddf0e897e5883662626e8eda85110701eed8752a55a9489e8d208da1a998"
+    }
+  ],
+  "all_safety_checks_zero": true,
+  "source_amendment": null,
+  "retained_source_equivalence": []
+}

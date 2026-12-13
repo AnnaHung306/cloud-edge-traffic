@@ -1,0 +1,23 @@
+{
+  "load_run": "20261206-202135-reservation-26000",
+  "errors": [],
+  "first_large_replay_read_ms": 476.6,
+  "cloud_database_readback": "資料庫已保存 540 輪 · 最新 5390.5 s · 24 個路口 · 排隊 2 輛 · 2 條有車道路",
+  "large_replay": true,
+  "rapid_slider_100_keys": true,
+  "true_taper_geometry": true,
+  "persisted_cloud_history": true,
+  "invalid_od_rejected": true,
+  "existing_results_preserved": true,
+  "frontend_sha256": {
+    "web/app.js": "f70763f7e1a53fba0706763d88a59ed4c6a76f4816c34aa85558e461daa269e2",
+    "web/city-view.js": "0c4ee0cc73b9c6a814d812a35d4804951d4e12dc7681a638027d176f9f8145f6",
+    "web/index.html": "f50daf0d06b4d4b320df90aab1aa5bde2b270d9ed8143cfa6c8d0e62e461f1bd",
+    "web/map.js": "269613b7463b1355c2a5f5af671f59d7aa2d154729c422bbd8ab96fee1b3cad5",
+    "web/reservation-view.js": "752b2f987a81e56800a49351a7cfc2b63795edbd7a1b4d59a17ca135e4b60108",
+    "web/style.css": "7089362fe09887a2f0eee8a448683b9581cf7741cce5c2f7473efe5c23181c63",
+    "web/vendor/glass-refraction.css": "751e19dba8496ac924d78cb8b2aabcb4416f23e45d4171378f973f9ca40b961f",
+    "web/vendor/glass-refraction.mjs": "0e7db25a1b14468b21cfa854bc276e94aa45656e76f0f032923e5afc6c34803b",
+    "web/vendor/LICENSE": "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4"
+  }
+}

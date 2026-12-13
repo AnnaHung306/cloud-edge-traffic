@@ -1,0 +1,80 @@
+[
+  {
+    "control": "local",
+    "concurrency": 1,
+    "requests": 1000,
+    "seconds": 9.366,
+    "requests_per_second": 106.77,
+    "p50_ms": 3.848,
+    "p95_ms": 25.576,
+    "p99_ms": 27.96,
+    "transport_errors": 0,
+    "degraded": 0,
+    "scope": "synthetic HTTP telemetry; not physical vehicles"
+  },
+  {
+    "control": "local",
+    "concurrency": 8,
+    "requests": 1000,
+    "seconds": 0.624,
+    "requests_per_second": 1601.28,
+    "p50_ms": 1.948,
+    "p95_ms": 23.342,
+    "p99_ms": 27.4,
+    "transport_errors": 0,
+    "degraded": 0,
+    "scope": "synthetic HTTP telemetry; not physical vehicles"
+  },
+  {
+    "control": "local",
+    "concurrency": 32,
+    "requests": 1000,
+    "seconds": 0.306,
+    "requests_per_second": 3268.21,
+    "p50_ms": 8.366,
+    "p95_ms": 16.11,
+    "p99_ms": 24.417,
+    "transport_errors": 0,
+    "degraded": 0,
+    "scope": "synthetic HTTP telemetry; not physical vehicles"
+  },
+  {
+    "control": "cloud",
+    "concurrency": 1,
+    "requests": 1000,
+    "seconds": 18.131,
+    "requests_per_second": 55.16,
+    "p50_ms": 16.408,
+    "p95_ms": 39.871,
+    "p99_ms": 47.276,
+    "transport_errors": 0,
+    "degraded": 0,
+    "scope": "synthetic HTTP telemetry; not physical vehicles"
+  },
+  {
+    "control": "cloud",
+    "concurrency": 8,
+    "requests": 1000,
+    "seconds": 2.0,
+    "requests_per_second": 500.0,
+    "p50_ms": 15.655,
+    "p95_ms": 35.785,
+    "p99_ms": 42.677,
+    "transport_errors": 0,
+    "degraded": 0,
+    "scope": "synthetic HTTP telemetry; not physical vehicles"
+  },
+  {
+    "control": "cloud",
+    "concurrency": 32,
+    "requests": 1000,
+    "seconds": 0.677,
+    "requests_per_second": 1476.47,
+    "p50_ms": 17.277,
+    "p95_ms": 40.371,
+    "p99_ms": 76.889,
+    "transport_errors": 0,
+    "degraded": 0,
+    "scope": "synthetic HTTP telemetry; not physical vehicles"
+  }
+]

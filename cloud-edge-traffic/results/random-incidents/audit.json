@@ -1,0 +1,510 @@
+[
+  {
+    "run_id": "20261206-214319-reservation-798900",
+    "incident_seed": 1730987262,
+    "incident_seed_source": "specified",
+    "implementation_hash": "6585013bd6767961da1aa41f37057c3be0811ce089fc469cae93e74e0122cb68",
+    "completed": 160,
+    "maximum_simultaneous_incidents": 1,
+    "incidents": [
+      {
+        "incident_id": "breakdown-001",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 1730987262,
+        "local_merge_requests": 0,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000132",
+        "edge": "W1_J07",
+        "lane": "W1_J07_0",
+        "position": 131.58,
+        "intersection_id": "J07",
+        "lane_index": 0,
+        "road_lanes": 2,
+        "status": "cleared",
+        "created_at": 225.5,
+        "tow_id": "tow-breakdown-001",
+        "reported_at": 255.5,
+        "x": 131.57848721331428,
+        "y": 1095.2,
+        "dispatched_at": 255.5,
+        "tow_stop_position": 119.58000000000001,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 275.0,
+        "cleared_at": 295.0
+      },
+      {
+        "incident_id": "breakdown-002",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 1730987262,
+        "local_merge_requests": 27,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000128",
+        "edge": "M12x18_J18",
+        "lane": "M12x18_J18_1",
+        "position": 150.04,
+        "intersection_id": "J18",
+        "lane_index": 1,
+        "road_lanes": 2,
+        "status": "cleared",
+        "created_at": 799.5,
+        "tow_id": "tow-breakdown-002",
+        "reported_at": 803.5,
+        "x": 2298.4,
+        "y": 749.9557435554044,
+        "dispatched_at": 803.5,
+        "tow_stop_position": 138.04,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 903.5,
+        "cleared_at": 923.5
+      },
+      {
+        "incident_id": "breakdown-003",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 1730987262,
+        "local_merge_requests": 0,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000088",
+        "edge": "M21x22_J22",
+        "lane": "M21x22_J22_0",
+        "position": 102.2,
+        "intersection_id": "J22",
+        "lane_index": 0,
+        "road_lanes": 1,
+        "status": "cleared",
+        "created_at": 1132.5,
+        "tow_id": "tow-breakdown-003",
+        "reported_at": 1136.5,
+        "x": 1402.1953849935082,
+        "y": 298.4,
+        "dispatched_at": 1136.5,
+        "tow_stop_position": 90.2,
+        "rescue_access": "park_and_walk",
+        "tow_staging_position": 87.08339038196618,
+        "crew_walk_distance_m": 15.117,
+        "crew_walk_speed_mps": 1.4,
+        "crew_departed_at": 1422.5,
+        "crew_arrival_at": 1433.297857142857,
+        "on_scene_at": 1433.5,
+        "cleared_at": 1453.5
+      }
+    ],
+    "timeline": {
+      "breakdown-001": [
+        {
+          "time": 225.5,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 255.5,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 255.5,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 275.0,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 295.0,
+          "event": "incident_cleared"
+        }
+      ],
+      "breakdown-002": [
+        {
+          "time": 799.5,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 803.5,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 803.5,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 903.5,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 923.5,
+          "event": "incident_cleared"
+        }
+      ],
+      "breakdown-003": [
+        {
+          "time": 1132.5,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 1136.5,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 1136.5,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 1433.5,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 1453.5,
+          "event": "incident_cleared"
+        }
+      ]
+    },
+    "local_completed_merges": {},
+    "local_merge_requests": {
+      "breakdown-002": 27
+    },
+    "regional_hold_samples": {},
+    "global_incident_reroutes": {
+      "breakdown-002": 5
+    },
+    "zero_capacity_samples": {
+      "breakdown-003": 8
+    },
+    "cloud_saved_cleared_incidents": 3,
+    "native_audit_passed": true
+  },
+  {
+    "run_id": "20261206-214555-reservation-874300",
+    "incident_seed": 3163570327,
+    "incident_seed_source": "automatic",
+    "implementation_hash": "6585013bd6767961da1aa41f37057c3be0811ce089fc469cae93e74e0122cb68",
+    "completed": 160,
+    "maximum_simultaneous_incidents": 3,
+    "incidents": [
+      {
+        "incident_id": "breakdown-001",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 3163570327,
+        "local_merge_requests": 0,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000134",
+        "edge": "M05x11_J11",
+        "lane": "M05x11_J11_0",
+        "position": 68.21,
+        "intersection_id": "J11",
+        "lane_index": 0,
+        "road_lanes": 3,
+        "status": "cleared",
+        "created_at": 245.0,
+        "tow_id": "tow-breakdown-001",
+        "reported_at": 249.0,
+        "x": 1892.0,
+        "y": 1227.7898297261308,
+        "dispatched_at": 249.0,
+        "tow_stop_position": 56.209999999999994,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 478.0,
+        "cleared_at": 498.0
+      },
+      {
+        "incident_id": "breakdown-002",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 3163570327,
+        "local_merge_requests": 0,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000139",
+        "edge": "M14x15_J15",
+        "lane": "M14x15_J15_0",
+        "position": 68.89,
+        "intersection_id": "J15",
+        "lane_index": 0,
+        "road_lanes": 2,
+        "status": "cleared",
+        "created_at": 323.0,
+        "tow_id": "tow-breakdown-002",
+        "reported_at": 327.0,
+        "x": 972.8902850398831,
+        "y": 695.2,
+        "dispatched_at": 327.0,
+        "tow_stop_position": 56.89,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 482.0,
+        "cleared_at": 502.0
+      },
+      {
+        "incident_id": "breakdown-003",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 3163570327,
+        "local_merge_requests": 0,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000097",
+        "edge": "J15_M09x15",
+        "lane": "J15_M09x15_0",
+        "position": 137.84,
+        "intersection_id": "J15",
+        "lane_index": 0,
+        "road_lanes": 2,
+        "status": "cleared",
+        "created_at": 445.0,
+        "tow_id": "tow-breakdown-003",
+        "reported_at": 449.5,
+        "x": 1104.8,
+        "y": 848.2358727254039,
+        "dispatched_at": 449.5,
+        "tow_stop_position": 125.84,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 652.5,
+        "cleared_at": 672.5
+      }
+    ],
+    "timeline": {
+      "breakdown-001": [
+        {
+          "time": 245.0,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 249.0,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 249.0,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 478.0,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 498.0,
+          "event": "incident_cleared"
+        }
+      ],
+      "breakdown-002": [
+        {
+          "time": 323.0,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 327.0,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 327.0,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 482.0,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 502.0,
+          "event": "incident_cleared"
+        }
+      ],
+      "breakdown-003": [
+        {
+          "time": 445.0,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 449.5,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 449.5,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 652.5,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 672.5,
+          "event": "incident_cleared"
+        }
+      ]
+    },
+    "local_completed_merges": {},
+    "local_merge_requests": {},
+    "regional_hold_samples": {},
+    "global_incident_reroutes": {
+      "breakdown-002": 11
+    },
+    "zero_capacity_samples": {},
+    "cloud_saved_cleared_incidents": 3,
+    "native_audit_passed": true
+  },
+  {
+    "run_id": "20261206-214809-reservation-201600",
+    "incident_seed": 1921598571,
+    "incident_seed_source": "automatic",
+    "implementation_hash": "6585013bd6767961da1aa41f37057c3be0811ce089fc469cae93e74e0122cb68",
+    "completed": 160,
+    "maximum_simultaneous_incidents": 3,
+    "incidents": [
+      {
+        "incident_id": "breakdown-001",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 1921598571,
+        "local_merge_requests": 274,
+        "local_merged_vehicles": 5,
+        "vehicle_id": "v000062",
+        "edge": "W1_J07",
+        "lane": "W1_J07_0",
+        "position": 254.38,
+        "intersection_id": "J07",
+        "lane_index": 0,
+        "road_lanes": 2,
+        "status": "cleared",
+        "created_at": 524.5,
+        "tow_id": "tow-breakdown-001",
+        "reported_at": 559.5,
+        "x": 254.38002362194857,
+        "y": 1095.2,
+        "dispatched_at": 559.5,
+        "tow_stop_position": 242.38,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 735.0,
+        "cleared_at": 755.0
+      },
+      {
+        "incident_id": "breakdown-002",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 1921598571,
+        "local_merge_requests": 0,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000080",
+        "edge": "M07x08_J08",
+        "lane": "M07x08_J08_0",
+        "position": 80.75,
+        "intersection_id": "J08",
+        "lane_index": 0,
+        "road_lanes": 3,
+        "status": "cleared",
+        "created_at": 634.0,
+        "tow_id": "tow-breakdown-002",
+        "reported_at": 638.0,
+        "x": 584.7543900179627,
+        "y": 1092.0,
+        "dispatched_at": 638.0,
+        "tow_stop_position": 68.75,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 909.0,
+        "cleared_at": 929.0
+      },
+      {
+        "incident_id": "breakdown-003",
+        "event_type": "vehicle_breakdown",
+        "trigger": "random_probability",
+        "incident_seed": 1921598571,
+        "local_merge_requests": 0,
+        "local_merged_vehicles": 0,
+        "vehicle_id": "v000144",
+        "edge": "M08x14_J14",
+        "lane": "M08x14_J14_2",
+        "position": 77.53,
+        "intersection_id": "J14",
+        "lane_index": 2,
+        "road_lanes": 3,
+        "status": "cleared",
+        "created_at": 674.0,
+        "tow_id": "tow-breakdown-003",
+        "reported_at": 678.0,
+        "x": 698.4,
+        "y": 822.4729041853535,
+        "dispatched_at": 678.0,
+        "tow_stop_position": 65.53,
+        "rescue_access": "direct_stop",
+        "on_scene_at": 1003.0,
+        "cleared_at": 1023.0
+      }
+    ],
+    "timeline": {
+      "breakdown-001": [
+        {
+          "time": 524.5,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 559.5,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 559.5,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 735.0,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 755.0,
+          "event": "incident_cleared"
+        }
+      ],
+      "breakdown-002": [
+        {
+          "time": 634.0,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 638.0,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 638.0,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 909.0,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 929.0,
+          "event": "incident_cleared"
+        }
+      ],
+      "breakdown-003": [
+        {
+          "time": 674.0,
+          "event": "breakdown_braking"
+        },
+        {
+          "time": 678.0,
+          "event": "rescue_requested"
+        },
+        {
+          "time": 678.0,
+          "event": "tow_dispatched"
+        },
+        {
+          "time": 1003.0,
+          "event": "tow_on_scene"
+        },
+        {
+          "time": 1023.0,
+          "event": "incident_cleared"
+        }
+      ]
+    },
+    "local_completed_merges": {
+      "breakdown-001": 5
+    },
+    "local_merge_requests": {
+      "breakdown-001": 274
+    },
+    "regional_hold_samples": {},
+    "global_incident_reroutes": {
+      "breakdown-003": 1
+    },
+    "zero_capacity_samples": {},
+    "cloud_saved_cleared_incidents": 3,
+    "native_audit_passed": true
+  }
+]

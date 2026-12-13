@@ -1,0 +1,3 @@
+{$TRAFFIC_CLOUD_HOST} {
+	reverse_proxy control:8000
+}

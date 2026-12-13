@@ -1,0 +1,16 @@
+{
+  "archived_v4": {
+    "tests": 1,
+    "passed": false,
+    "errors": [
+      "Traceback (most recent call last):\n  File \"C:\\Users\\HP\\OneDrive\\附件\\文件\\ChatGPT\\嵌入式\\cloud-edge-traffic\\tests\\test_native_lateral.py\", line 96, in test_brakes_during_native_lane_change_before_angled_target_lane_tail\n    self.assertGreater(caps_seen, 0)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: 0 not greater than 0\n"
+    ]
+  },
+  "current": {
+    "tests": 1,
+    "passed": true,
+    "errors": []
+  },
+  "archived_v4_source": "661db8f3cac6b76ce90b37680351ccec260f36828fa67dcfe1d3686c4037ce5a",
+  "interpretation": "Controlled native three-car case detects missing target-corridor protection in v4; full 1440 local case remains required after this short regression"
+}

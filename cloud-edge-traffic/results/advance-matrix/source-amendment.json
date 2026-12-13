@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "baseline_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+  "baseline_sources": [
+    "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+    "9818a08d8f73e2a734ddd7ac1c8c365f751abdb4888ea4cb3068dcafb7189dbc"
+  ],
+  "updated_source": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+  "changed_files_by_baseline": {
+    "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5": [
+      "simulation/city/signal_adapter.py",
+      "simulation/incidents.py",
+      "simulation/rescue_access.py",
+      "simulation/reservation_adapter.py"
+    ],
+    "9818a08d8f73e2a734ddd7ac1c8c365f751abdb4888ea4cb3068dcafb7189dbc": [
+      "simulation/incidents.py"
+    ]
+  },
+  "retention_rule": "Only incident_mode=off and zero incident items: modified diversion/rescue branches unreachable, old/new blocked-edge inputs empty. All other source bytes identical.",
+  "rerun_required": "All three random-incident controls, including current-lane queue staging and measured crew walking.",
+  "scope": "Traffic semantics. Original HTTP, CPU and wall-time measurements remain source-specific observations.",
+  "native_sources_preserved": true
+}

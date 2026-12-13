@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "paired_seeds": 1,
+  "incident_seed": 91573,
+  "runs": [
+    {
+      "mode": "reservation",
+      "run_id": "20261209-151103-reservation-218800",
+      "vehicles": 720,
+      "mean_elapsed_s": 492.05,
+      "mean_departure_wait_s": 0.5555555555555556,
+      "mean_physical_stop_s": 108.33,
+      "mean_nonstopped_s": 383.1644444444445,
+      "mean_actual_route_m": 2428.5041944444447,
+      "simulation_end_s": 1724.0,
+      "tail_after_demand_end_s": 824.0,
+      "incidents": [
+        {
+          "id": "breakdown-001",
+          "edge": "J16_M15x16",
+          "lane": "J16_M15x16_0",
+          "created": 179.0,
+          "cleared": 382.0,
+          "blocked_lane_seconds": 203.0,
+          "rescue_access": "park_and_walk",
+          "local_merged": 0
+        },
+        {
+          "id": "breakdown-002",
+          "edge": "J13_M13x14",
+          "lane": "J13_M13x14_0",
+          "created": 253.5,
+          "cleared": 364.5,
+          "blocked_lane_seconds": 111.0,
+          "rescue_access": "park_and_walk",
+          "local_merged": 7
+        },
+        {
+          "id": "breakdown-003",
+          "edge": "J07_M07x08",
+          "lane": "J07_M07x08_0",
+          "created": 283.5,
+          "cleared": 361.5,
+          "blocked_lane_seconds": 78.0,
+          "rescue_access": "direct_stop",
+          "local_merged": 7
+        }
+      ],
+      "last_incident_cleared_s": 382.0,
+      "checkpoints": [
+        {
+          "requested_time": 400,
+          "observed_time": 400.0,
+          "arrived": 58,
+          "active": 250,
+          "pending": 412
+        },
+        {
+          "requested_time": 600,
+          "observed_time": 600.0,
+          "arrived": 166,
+          "active": 332,
+          "pending": 222
+        },
+        {
+          "requested_time": 900,
+          "observed_time": 900.0,
+          "arrived": 338,
+          "active": 382,
+          "pending": 0
+        },
+        {
+          "requested_time": 1200,
+          "observed_time": 1200.0,
+          "arrived": 523,
+          "active": 197,
+          "pending": 0
+        },
+        {
+          "requested_time": 1500,
+          "observed_time": 1500.0,
+          "arrived": 671,
+          "active": 49,
+          "pending": 0
+        }
+      ],
+      "sampled_stopped_vehicle_seconds": {
+        "approach_at_road_limit": 56455.0,
+        "wait_adaptive_group": 5725.0,
+        "clearing_previous_group": 5030.0,
+        "exit_has_no_physical_space": 4405.0,
+        "native_queue_or_unannotated": 2490.0,
+        "turn_lane_preparation": 2345.0,
+        "same_path_safe_following_lease": 505.0,
+        "pace_to_advance_appointment; physical_gate_retained": 485.0,
+        "conflicting_path_occupied": 445.0,
+        "broken_vehicle": 380.0,
+        "taper_merge": 25.0
+      },
+      "sampling_note": "Approximate left-sample integration of saved ~5s frames, mutually exclusive status labels; associations, not causal attribution.",
+      "platoon_total_clearance_junction_seconds": 2641.0,
+      "formal_physical_stopped_vehicle_seconds": 77997.5
+    },
+    {
+      "mode": "local",
+      "run_id": "20261209-151821-local-734200",
+      "vehicles": 720,
+      "mean_elapsed_s": 393.82916666666665,
+      "mean_departure_wait_s": 0.5902777777777778,
+      "mean_physical_stop_s": 60.775,
+      "mean_nonstopped_s": 332.4638888888889,
+      "mean_actual_route_m": 2425.342402777778,
+      "simulation_end_s": 1366.5,
+      "tail_after_demand_end_s": 466.5,
+      "incidents": [
+        {
+          "id": "breakdown-001",
+          "edge": "M09x10_J10",
+          "lane": "M09x10_J10_1",
+          "created": 178.5,
+          "cleared": 399.0,
+          "blocked_lane_seconds": 220.5,
+          "rescue_access": "direct_stop",
+          "local_merged": 1
+        },
+        {
+          "id": "breakdown-002",
+          "edge": "E2_J18",
+          "lane": "E2_J18_0",
+          "created": 254.5,
+          "cleared": 302.0,
+          "blocked_lane_seconds": 47.5,
+          "rescue_access": "direct_stop",
+          "local_merged": 5
+        },
+        {
+          "id": "breakdown-003",
+          "edge": "W1_J07",
+          "lane": "W1_J07_0",
+          "created": 284.5,
+          "cleared": 348.5,
+          "blocked_lane_seconds": 64.0,
+          "rescue_access": "park_and_walk",
+          "local_merged": 0
+        }
+      ],
+      "last_incident_cleared_s": 399.0,
+      "checkpoints": [
+        {
+          "requested_time": 400,
+          "observed_time": 400.0,
+          "arrived": 54,
+          "active": 254,
+          "pending": 412
+        },
+        {
+          "requested_time": 600,
+          "observed_time": 600.0,
+          "arrived": 166,
+          "active": 332,
+          "pending": 222
+        },
+        {
+          "requested_time": 900,
+          "observed_time": 900.0,
+          "arrived": 389,
+          "active": 331,
+          "pending": 0
+        },
+        {
+          "requested_time": 1200,
+          "observed_time": 1200.0,
+          "arrived": 649,
+          "active": 71,
+          "pending": 0
+        }
+      ],
+      "sampled_stopped_vehicle_seconds": {
+        "native_queue_or_unannotated": 42770.0,
+        "turn_lane_preparation": 825.0,
+        "broken_vehicle": 320.0
+      },
+      "sampling_note": "Approximate left-sample integration of saved ~5s frames, mutually exclusive status labels; associations, not causal attribution.",
+      "platoon_total_clearance_junction_seconds": 0.0,
+      "formal_physical_stopped_vehicle_seconds": 43758.0
+    },
+    {
+      "mode": "fixed",
+      "run_id": "20261209-152258-fixed-101100",
+      "vehicles": 720,
+      "mean_elapsed_s": 792.6388888888889,
+      "mean_departure_wait_s": 1.586111111111111,
+      "mean_physical_stop_s": 456.645,
+      "mean_nonstopped_s": 334.4077777777778,
+      "mean_actual_route_m": 2379.483527777778,
+      "simulation_end_s": 2144.0,
+      "tail_after_demand_end_s": 1244.0,
+      "incidents": [
+        {
+          "id": "breakdown-001",
+          "edge": "E2_J18",
+          "lane": "E2_J18_0",
+          "created": 187.5,
+          "cleared": 249.5,
+          "blocked_lane_seconds": 62.0,
+          "rescue_access": "direct_stop",
+          "local_merged": 8
+        },
+        {
+          "id": "breakdown-002",
+          "edge": "E2_J18",
+          "lane": "E2_J18_1",
+          "created": 301.5,
+          "cleared": 382.5,
+          "blocked_lane_seconds": 81.0,
+          "rescue_access": "direct_stop",
+          "local_merged": 5
+        },
+        {
+          "id": "breakdown-003",
+          "edge": "E1_J12",
+          "lane": "E1_J12_0",
+          "created": 332.0,
+          "cleared": 417.5,
+          "blocked_lane_seconds": 85.5,
+          "rescue_access": "park_and_walk",
+          "local_merged": 2
+        }
+      ],
+      "last_incident_cleared_s": 417.5,
+      "checkpoints": [
+        {
+          "requested_time": 400,
+          "observed_time": 400.0,
+          "arrived": 31,
+          "active": 277,
+          "pending": 412
+        },
+        {
+          "requested_time": 600,
+          "observed_time": 600.0,
+          "arrived": 50,
+          "active": 448,
+          "pending": 222
+        },
+        {
+          "requested_time": 900,
+          "observed_time": 900.0,
+          "arrived": 182,
+          "active": 538,
+          "pending": 0
+        },
+        {
+          "requested_time": 1200,
+          "observed_time": 1200.0,
+          "arrived": 339,
+          "active": 381,
+          "pending": 0
+        },
+        {
+          "requested_time": 1500,
+          "observed_time": 1500.0,
+          "arrived": 488,
+          "active": 232,
+          "pending": 0
+        }
+      ],
+      "sampled_stopped_vehicle_seconds": {
+        "native_queue_or_unannotated": 325040.0,
+        "turn_lane_preparation": 3700.0,
+        "broken_vehicle": 205.0,
+        "taper_merge": 5.0
+      },
+      "sampling_note": "Approximate left-sample integration of saved ~5s frames, mutually exclusive status labels; associations, not causal attribution.",
+      "platoon_total_clearance_junction_seconds": 0.0,
+      "formal_physical_stopped_vehicle_seconds": 328784.5
+    }
+  ],
+  "reservation_minus_smart": {
+    "mean_elapsed_s": 98.22083333333336,
+    "mean_departure_wait_s": -0.03472222222222221,
+    "mean_physical_stop_s": 47.555,
+    "mean_nonstopped_s": 50.70055555555558,
+    "mean_actual_route_m": 3.161791666666886
+  },
+  "causal_limit": "Different endogenous eligible-vehicle samples produce different realized incidents. No same-incident counterfactual has been measured."
+}

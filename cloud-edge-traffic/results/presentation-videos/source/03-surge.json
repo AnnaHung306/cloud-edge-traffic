@@ -1,0 +1,3498 @@
+{
+  "status": "encoded",
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "scenario": "surge",
+  "run_id": "20261209-144513-reservation-72200",
+  "seed": 74,
+  "incident_seed": 777,
+  "selection": "Exact frozen table run; all saved native frames; no cherry-picked alternative run.",
+  "statistical_scope": "One paired seed, not a repeated-run population mean.",
+  "source_file": "results/20261209-144513-reservation-72200/frames.ndjson",
+  "source_sha256": "cb220f40a6b33ca0d4c26b2aa9b03a8cad26bd24d97bfefe6125e0600e01b27f",
+  "output": "03-surge.mp4",
+  "output_sha256": "1c6cad12548f262716225ea80553f8654e216881d7d9248ccdb49e9426da4a38",
+  "frames_captured": 386,
+  "expected_seconds": 71.33333333333333,
+  "frames": [
+    {
+      "frame_index": 0,
+      "simulation_time": 0.5,
+      "video_start_seconds": 3.0,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 0,
+      "screenshot_sha256": "dbb0c6c771d089df6bb569bb272e4487f207ad746ab31fd78b8f19d7d6df0ce2"
+    },
+    {
+      "frame_index": 1,
+      "simulation_time": 5.0,
+      "video_start_seconds": 3.1666666666666665,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 8,
+      "screenshot_sha256": "55bad73240300ea920ad9f4961b556b2493764430322fc08b347ee0e021898ba"
+    },
+    {
+      "frame_index": 2,
+      "simulation_time": 10.0,
+      "video_start_seconds": 3.3333333333333335,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 20,
+      "screenshot_sha256": "0ad477245471309b9397a77e74c6934b113046bc529f838d2684458049143e11"
+    },
+    {
+      "frame_index": 3,
+      "simulation_time": 15.0,
+      "video_start_seconds": 3.5,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 37,
+      "screenshot_sha256": "ba547c0250d7def45eb9345cab6933840dbe6b4e6e458e38a1460dd2581621f5"
+    },
+    {
+      "frame_index": 4,
+      "simulation_time": 20.0,
+      "video_start_seconds": 3.6666666666666665,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 56,
+      "screenshot_sha256": "b9ccd73e5a774be3f2312a836c25771b0983ea839881987b381d8121905e35b1"
+    },
+    {
+      "frame_index": 5,
+      "simulation_time": 25.0,
+      "video_start_seconds": 3.8333333333333335,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 72,
+      "screenshot_sha256": "5e4f621a71114be586111785fc4f53165799ccab15c375eeb42c713ef63ed369"
+    },
+    {
+      "frame_index": 6,
+      "simulation_time": 30.0,
+      "video_start_seconds": 4.0,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 88,
+      "screenshot_sha256": "5d1f723febf45a2273342c39853e0c216d3d15c63efb5f33b6118884ef67b614"
+    },
+    {
+      "frame_index": 7,
+      "simulation_time": 35.0,
+      "video_start_seconds": 4.166666666666667,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 105,
+      "screenshot_sha256": "749a4669c43df4b8937549b74915de9de40abbe7c4575230703e993f1d31564b"
+    },
+    {
+      "frame_index": 8,
+      "simulation_time": 40.0,
+      "video_start_seconds": 4.333333333333333,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 120,
+      "screenshot_sha256": "1be1ea25639d9b3754f7233dbd6dc9cadcc06ced429bd3e44bfb885374a5bc0f"
+    },
+    {
+      "frame_index": 9,
+      "simulation_time": 45.0,
+      "video_start_seconds": 4.5,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 135,
+      "screenshot_sha256": "3e284e9ffe134b3ec5366286a8a40c5dad8b4e2d4ebc805d4212d0c6f778aa3c"
+    },
+    {
+      "frame_index": 10,
+      "simulation_time": 50.0,
+      "video_start_seconds": 4.666666666666667,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 153,
+      "screenshot_sha256": "5b4d31952d3f3afb47ec12ff763e24664775777516ef641f8f5dc068ec0766f0"
+    },
+    {
+      "frame_index": 11,
+      "simulation_time": 55.0,
+      "video_start_seconds": 4.833333333333333,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 171,
+      "screenshot_sha256": "b51eccba609d6bfdc7df8199fc3ac1c090d47d1e99e5cfa859fc5b8ea2403a51"
+    },
+    {
+      "frame_index": 12,
+      "simulation_time": 60.0,
+      "video_start_seconds": 5.0,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 189,
+      "screenshot_sha256": "fbe2189cebaadc4dfc87e4b48bbdcd051240ffe28a370d28831e6c3cf52bb805"
+    },
+    {
+      "frame_index": 13,
+      "simulation_time": 65.0,
+      "video_start_seconds": 5.166666666666667,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 208,
+      "screenshot_sha256": "89585a0ac5d3b4bc7b856272b3c6269694d4a378dbefcdbfce351ebe93871d47"
+    },
+    {
+      "frame_index": 14,
+      "simulation_time": 70.0,
+      "video_start_seconds": 5.333333333333333,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 222,
+      "screenshot_sha256": "46ec868d770a0c137e0e3e46be91ed3786c59a0b3baaf1e8e1efbb5dbef522c5"
+    },
+    {
+      "frame_index": 15,
+      "simulation_time": 75.0,
+      "video_start_seconds": 5.5,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 241,
+      "screenshot_sha256": "29db364d6bdfe84bdd621b39e04058cf73bc5096e360e87f833d997cbebcf8c9"
+    },
+    {
+      "frame_index": 16,
+      "simulation_time": 80.0,
+      "video_start_seconds": 5.666666666666667,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 255,
+      "screenshot_sha256": "b0b1f62c959a270b7af68572c453f103e49eb4928da90d9e4a9b4929d1c0a3e2"
+    },
+    {
+      "frame_index": 17,
+      "simulation_time": 85.0,
+      "video_start_seconds": 5.833333333333333,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 271,
+      "screenshot_sha256": "bea65fefb4aba9b64eb64f2cae8b12634969bcae0ef798ec7a06a6bc266fb869"
+    },
+    {
+      "frame_index": 18,
+      "simulation_time": 90.0,
+      "video_start_seconds": 6.0,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 290,
+      "screenshot_sha256": "846648473562e199e5c17f6759a1457c085fe3509718e52ad549bcd00cbcfce9"
+    },
+    {
+      "frame_index": 19,
+      "simulation_time": 95.0,
+      "video_start_seconds": 6.166666666666667,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 304,
+      "screenshot_sha256": "35c2f8291f65eef324543903d79e3faa51909a8d6ed85e8f15e9796d159b0d6a"
+    },
+    {
+      "frame_index": 20,
+      "simulation_time": 100.0,
+      "video_start_seconds": 6.333333333333333,
+      "camera": "city",
+      "native_arrived": 0,
+      "native_active": 324,
+      "screenshot_sha256": "e347af42467af7095b35ef1bf332dc520fd80342a44e9b76c98377071e351392"
+    },
+    {
+      "frame_index": 21,
+      "simulation_time": 105.0,
+      "video_start_seconds": 6.5,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 341,
+      "screenshot_sha256": "3cf9774bea9e2429b38e5a1a2b1820d39815bed43596289915ccd342b1a5cf5b"
+    },
+    {
+      "frame_index": 22,
+      "simulation_time": 110.0,
+      "video_start_seconds": 6.666666666666667,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 360,
+      "screenshot_sha256": "163af271cf3b29f22e4f8a1b9af67185d80162653d83bc2b13a9e59cd9db5730"
+    },
+    {
+      "frame_index": 23,
+      "simulation_time": 115.0,
+      "video_start_seconds": 6.833333333333333,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 380,
+      "screenshot_sha256": "c38c7a370f3d3a0d90439f09f6da9fe7fd20137d533ee7559412a401daa76f24"
+    },
+    {
+      "frame_index": 24,
+      "simulation_time": 120.0,
+      "video_start_seconds": 7.0,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 400,
+      "screenshot_sha256": "b2030942af6ea97caabcbee61ea82d186493be5cd0da1d065b3b960829a5a75b"
+    },
+    {
+      "frame_index": 25,
+      "simulation_time": 125.0,
+      "video_start_seconds": 7.166666666666667,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 419,
+      "screenshot_sha256": "53c7ec80bf126f10b53403ff0c78a641d63f3e095d55c3038552912b89c57738"
+    },
+    {
+      "frame_index": 26,
+      "simulation_time": 130.0,
+      "video_start_seconds": 7.333333333333333,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 434,
+      "screenshot_sha256": "57781e025074d65129c310201520ec5f9cdd40fad29ac92ced4a412be524336e"
+    },
+    {
+      "frame_index": 27,
+      "simulation_time": 135.0,
+      "video_start_seconds": 7.5,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 454,
+      "screenshot_sha256": "91ff83d63ef83088ef4cd8dbeaa8ab0c2c7307025329cad9f9e56266aedb9676"
+    },
+    {
+      "frame_index": 28,
+      "simulation_time": 140.0,
+      "video_start_seconds": 7.666666666666667,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 470,
+      "screenshot_sha256": "c182cb1e7a6bc07c910f8aafc328d8c749998f886ce754b115a6a75cc061b273"
+    },
+    {
+      "frame_index": 29,
+      "simulation_time": 145.0,
+      "video_start_seconds": 7.833333333333333,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 487,
+      "screenshot_sha256": "37566db5e893a0c7aadd1b44dd702cb9c10f3e0dfc44fe49c610b553e6b731b4"
+    },
+    {
+      "frame_index": 30,
+      "simulation_time": 150.0,
+      "video_start_seconds": 8.0,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 507,
+      "screenshot_sha256": "e964354a22612190ee7e85b150768fd23194a3f7811df103a1e58335d53f883f"
+    },
+    {
+      "frame_index": 31,
+      "simulation_time": 155.0,
+      "video_start_seconds": 8.166666666666666,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 525,
+      "screenshot_sha256": "b0a5fe37c02f91e8879821eda51afc894678149a1efd6f0ae38bda53b226b2d9"
+    },
+    {
+      "frame_index": 32,
+      "simulation_time": 160.0,
+      "video_start_seconds": 8.333333333333334,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 543,
+      "screenshot_sha256": "43f17f8582a7e9f91f17776eb99ce9e4f16506c8958d7bd425778166afa13875"
+    },
+    {
+      "frame_index": 33,
+      "simulation_time": 165.0,
+      "video_start_seconds": 8.5,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 559,
+      "screenshot_sha256": "f0b42168bc77f6b6e8d13349ce94782e42d784eef38b4eac93e2977a45683ae5"
+    },
+    {
+      "frame_index": 34,
+      "simulation_time": 170.0,
+      "video_start_seconds": 8.666666666666666,
+      "camera": "city",
+      "native_arrived": 1,
+      "native_active": 577,
+      "screenshot_sha256": "0ffc26c970f25e3c5a2af4ad3237b1d27584d128f0d18f1c1e8dcdc15f661ec7"
+    },
+    {
+      "frame_index": 35,
+      "simulation_time": 175.0,
+      "video_start_seconds": 8.833333333333334,
+      "camera": "city",
+      "native_arrived": 2,
+      "native_active": 592,
+      "screenshot_sha256": "c82f081f4956c153d24e55b3ba0a8c96a8d2144110838bc5b0bcecd63fae93b6"
+    },
+    {
+      "frame_index": 36,
+      "simulation_time": 180.0,
+      "video_start_seconds": 9.0,
+      "camera": "city",
+      "native_arrived": 2,
+      "native_active": 606,
+      "screenshot_sha256": "98a693fdbd81923e488cd2b34aea8f9049dcb432cac97e157993969247cd6686"
+    },
+    {
+      "frame_index": 37,
+      "simulation_time": 185.0,
+      "video_start_seconds": 9.166666666666666,
+      "camera": "city",
+      "native_arrived": 2,
+      "native_active": 619,
+      "screenshot_sha256": "73ad1c8e13a3bb6d82150323e4571bb6815a5829fd7cbdc893e9c237d191e7ba"
+    },
+    {
+      "frame_index": 38,
+      "simulation_time": 190.0,
+      "video_start_seconds": 9.333333333333334,
+      "camera": "city",
+      "native_arrived": 3,
+      "native_active": 635,
+      "screenshot_sha256": "583b4055c65de59c5821e984489d85bf9fce2b0b279130ad245982dca211ac8c"
+    },
+    {
+      "frame_index": 39,
+      "simulation_time": 195.0,
+      "video_start_seconds": 9.5,
+      "camera": "city",
+      "native_arrived": 4,
+      "native_active": 652,
+      "screenshot_sha256": "2fd5cac64a70bf4811f21cdb6def6ab4c0c25dd0b71dd66f4540a28daf58bb20"
+    },
+    {
+      "frame_index": 40,
+      "simulation_time": 200.0,
+      "video_start_seconds": 9.666666666666666,
+      "camera": "city",
+      "native_arrived": 4,
+      "native_active": 667,
+      "screenshot_sha256": "fd1d0457a4f0d9dcdcb026400beca4be3836e4b11bc0a8171bbf0e6d2d5252e5"
+    },
+    {
+      "frame_index": 41,
+      "simulation_time": 205.0,
+      "video_start_seconds": 9.833333333333334,
+      "camera": "city",
+      "native_arrived": 6,
+      "native_active": 678,
+      "screenshot_sha256": "7ebe797f21a8252d572ca2d30c8da53bce7929929efbe3596c3aeecab3303456"
+    },
+    {
+      "frame_index": 42,
+      "simulation_time": 210.0,
+      "video_start_seconds": 10.0,
+      "camera": "city",
+      "native_arrived": 7,
+      "native_active": 692,
+      "screenshot_sha256": "17f9079f27ab7d0b6a1c0f568a4530a5e1bff4218cc3776fd263889cc0401a2f"
+    },
+    {
+      "frame_index": 43,
+      "simulation_time": 215.0,
+      "video_start_seconds": 10.166666666666666,
+      "camera": "city",
+      "native_arrived": 8,
+      "native_active": 706,
+      "screenshot_sha256": "263c969bcbb91f1923320e66606d5ef169b8c5f1af929a97fb1c2298767f809a"
+    },
+    {
+      "frame_index": 44,
+      "simulation_time": 220.0,
+      "video_start_seconds": 10.333333333333334,
+      "camera": "city",
+      "native_arrived": 10,
+      "native_active": 719,
+      "screenshot_sha256": "6ea88ae83d8f18aa11a387f72fcd32ecd66e1993b64dcb810589b0b85b8d95e7"
+    },
+    {
+      "frame_index": 45,
+      "simulation_time": 225.0,
+      "video_start_seconds": 10.5,
+      "camera": "city",
+      "native_arrived": 10,
+      "native_active": 735,
+      "screenshot_sha256": "9b8a629a82539b1a145e42f9d2e65f66a555b71245ec624e06e5e9caa83922f0"
+    },
+    {
+      "frame_index": 46,
+      "simulation_time": 230.0,
+      "video_start_seconds": 10.666666666666666,
+      "camera": "city",
+      "native_arrived": 15,
+      "native_active": 745,
+      "screenshot_sha256": "9ed89e155058e95e8713a67eb5d07254faa7c406c8dab329442f05816e3421a4"
+    },
+    {
+      "frame_index": 47,
+      "simulation_time": 235.0,
+      "video_start_seconds": 10.833333333333334,
+      "camera": "city",
+      "native_arrived": 16,
+      "native_active": 759,
+      "screenshot_sha256": "7be27dd4dabf6304524bec8f8e398c7bc1e2c5cdaf0ad0aaed166102e45a04ec"
+    },
+    {
+      "frame_index": 48,
+      "simulation_time": 240.0,
+      "video_start_seconds": 11.0,
+      "camera": "city",
+      "native_arrived": 18,
+      "native_active": 770,
+      "screenshot_sha256": "e580b9b81446884983545938401f8cf7ae54b0c9457f77620f343eb07d5c0a91"
+    },
+    {
+      "frame_index": 49,
+      "simulation_time": 245.0,
+      "video_start_seconds": 11.166666666666666,
+      "camera": "city",
+      "native_arrived": 19,
+      "native_active": 785,
+      "screenshot_sha256": "7120fb02fca6689d2c0739a31a2b83bc36d821676ad0cb22503f91a92e26a39d"
+    },
+    {
+      "frame_index": 50,
+      "simulation_time": 250.0,
+      "video_start_seconds": 11.333333333333334,
+      "camera": "city",
+      "native_arrived": 21,
+      "native_active": 794,
+      "screenshot_sha256": "edf5167b9c1ea2ab4d5a95c1ee82ecd091171bd6b4c8100019922f64958fbd47"
+    },
+    {
+      "frame_index": 51,
+      "simulation_time": 255.0,
+      "video_start_seconds": 11.5,
+      "camera": "city",
+      "native_arrived": 23,
+      "native_active": 803,
+      "screenshot_sha256": "e857c7419d91e108e21aa0c2d6a94900991fbd7f5a7af4dc7357bc5209069206"
+    },
+    {
+      "frame_index": 52,
+      "simulation_time": 260.0,
+      "video_start_seconds": 11.666666666666666,
+      "camera": "city",
+      "native_arrived": 27,
+      "native_active": 811,
+      "screenshot_sha256": "ce6dc8501ff16bf8501621dcdb7cc4bb51842fd070ea5ff31cec484bcec7abd8"
+    },
+    {
+      "frame_index": 53,
+      "simulation_time": 265.0,
+      "video_start_seconds": 11.833333333333334,
+      "camera": "city",
+      "native_arrived": 29,
+      "native_active": 823,
+      "screenshot_sha256": "84bb6acd1ee3e7ae719f465a214ec1194bf7dfb3ae489e53e2f1b13b1ff76b55"
+    },
+    {
+      "frame_index": 54,
+      "simulation_time": 270.0,
+      "video_start_seconds": 12.0,
+      "camera": "city",
+      "native_arrived": 33,
+      "native_active": 828,
+      "screenshot_sha256": "31a049a79f5840c924e8e470f0bb7a550371e7fe6ffa83b62a9310a771f92bdf"
+    },
+    {
+      "frame_index": 55,
+      "simulation_time": 275.0,
+      "video_start_seconds": 12.166666666666666,
+      "camera": "city",
+      "native_arrived": 36,
+      "native_active": 836,
+      "screenshot_sha256": "d6c3829d1573892d5ebedb7dfb0026dc0f2da96ea428c21c9729d800fa034f62"
+    },
+    {
+      "frame_index": 56,
+      "simulation_time": 280.0,
+      "video_start_seconds": 12.333333333333334,
+      "camera": "city",
+      "native_arrived": 38,
+      "native_active": 845,
+      "screenshot_sha256": "e32473e0705c517f920fc132327720308188ae656177d4185652907a74a3f279"
+    },
+    {
+      "frame_index": 57,
+      "simulation_time": 285.0,
+      "video_start_seconds": 12.5,
+      "camera": "city",
+      "native_arrived": 40,
+      "native_active": 854,
+      "screenshot_sha256": "e52b49fd0ba5a465895e8b0f6bd8556f23434f0ac8de5d168e6d7b381b9c341f"
+    },
+    {
+      "frame_index": 58,
+      "simulation_time": 290.0,
+      "video_start_seconds": 12.666666666666666,
+      "camera": "city",
+      "native_arrived": 41,
+      "native_active": 858,
+      "screenshot_sha256": "3def76769243e81036b8b24fda86755431f7a6e0240bac68dd50e8cd6cd92486"
+    },
+    {
+      "frame_index": 59,
+      "simulation_time": 295.0,
+      "video_start_seconds": 12.833333333333334,
+      "camera": "city",
+      "native_arrived": 44,
+      "native_active": 867,
+      "screenshot_sha256": "bd9d0e1341c392ebe93376942b645a5bd6ffa0f981e45d6cc42b2c994d649fa0"
+    },
+    {
+      "frame_index": 60,
+      "simulation_time": 300.0,
+      "video_start_seconds": 13.0,
+      "camera": "city",
+      "native_arrived": 49,
+      "native_active": 867,
+      "screenshot_sha256": "2765c1fc668fb4c97a906bcfe16b3515488d369d064d305e8c5c453362a1e745"
+    },
+    {
+      "frame_index": 61,
+      "simulation_time": 305.0,
+      "video_start_seconds": 13.166666666666666,
+      "camera": "city",
+      "native_arrived": 54,
+      "native_active": 871,
+      "screenshot_sha256": "a310631ba352dc0ee161a4831a7bb2e0e722a16865ea9406fac8bdfa85436c25"
+    },
+    {
+      "frame_index": 62,
+      "simulation_time": 310.0,
+      "video_start_seconds": 13.333333333333334,
+      "camera": "city",
+      "native_arrived": 56,
+      "native_active": 874,
+      "screenshot_sha256": "6449fa5e0b70b26e3f17c2410ab25487085e3d82ba60721a6a60379f1603132c"
+    },
+    {
+      "frame_index": 63,
+      "simulation_time": 315.0,
+      "video_start_seconds": 13.5,
+      "camera": "city",
+      "native_arrived": 62,
+      "native_active": 882,
+      "screenshot_sha256": "c73b17ac5f198673362bf61810a63e205b195ef9ee14d491951f92e1704c0971"
+    },
+    {
+      "frame_index": 64,
+      "simulation_time": 320.0,
+      "video_start_seconds": 13.666666666666666,
+      "camera": "city",
+      "native_arrived": 66,
+      "native_active": 881,
+      "screenshot_sha256": "d9d9cf8ff94124257ee1abd22069cf30142c2ad1165ae9b5e1694c65171f5a81"
+    },
+    {
+      "frame_index": 65,
+      "simulation_time": 325.0,
+      "video_start_seconds": 13.833333333333334,
+      "camera": "city",
+      "native_arrived": 66,
+      "native_active": 892,
+      "screenshot_sha256": "b81249a423a8eda426c33ff3ecd37521928dd396746d7dfed1e40c0462acbe4a"
+    },
+    {
+      "frame_index": 66,
+      "simulation_time": 330.0,
+      "video_start_seconds": 14.0,
+      "camera": "city",
+      "native_arrived": 73,
+      "native_active": 892,
+      "screenshot_sha256": "9a3f491e2385e91f1d31248c504c2f05de2667e0073ebac755f732f172074bc8"
+    },
+    {
+      "frame_index": 67,
+      "simulation_time": 335.0,
+      "video_start_seconds": 14.166666666666666,
+      "camera": "city",
+      "native_arrived": 78,
+      "native_active": 891,
+      "screenshot_sha256": "e9b6756da8b5a406cd0fd80cc2dd3ce0bad9a6100d35a6f74d0a4ab79abf0088"
+    },
+    {
+      "frame_index": 68,
+      "simulation_time": 340.0,
+      "video_start_seconds": 14.333333333333334,
+      "camera": "city",
+      "native_arrived": 83,
+      "native_active": 893,
+      "screenshot_sha256": "e1c24e5dac754c5dc4b71bf7ab7f52dadbfffadc13677935a4ee03b150b8bdf6"
+    },
+    {
+      "frame_index": 69,
+      "simulation_time": 345.0,
+      "video_start_seconds": 14.5,
+      "camera": "city",
+      "native_arrived": 86,
+      "native_active": 895,
+      "screenshot_sha256": "8565a54af74d4d092e9bdf6635d9eb782d82e266b706171595f91c63fcf3ab88"
+    },
+    {
+      "frame_index": 70,
+      "simulation_time": 350.0,
+      "video_start_seconds": 14.666666666666666,
+      "camera": "city",
+      "native_arrived": 91,
+      "native_active": 896,
+      "screenshot_sha256": "5696bda434b0f2221dd2328b09a5cd3ea52e6b9ac182aa6f93e97cfa0ffd1271"
+    },
+    {
+      "frame_index": 71,
+      "simulation_time": 355.0,
+      "video_start_seconds": 14.833333333333334,
+      "camera": "city",
+      "native_arrived": 96,
+      "native_active": 899,
+      "screenshot_sha256": "9b9078745777c78fdbad3fdd0f4dbc8095a4d9e59004ad1024e10826cd043bd0"
+    },
+    {
+      "frame_index": 72,
+      "simulation_time": 360.0,
+      "video_start_seconds": 15.0,
+      "camera": "city",
+      "native_arrived": 102,
+      "native_active": 898,
+      "screenshot_sha256": "eb568f217683051a3148bb9d8fcf4bee146263f353653fa9bb83d612ac0a4702"
+    },
+    {
+      "frame_index": 73,
+      "simulation_time": 365.0,
+      "video_start_seconds": 15.166666666666666,
+      "camera": "city",
+      "native_arrived": 107,
+      "native_active": 902,
+      "screenshot_sha256": "e340a066cc0f63b65aa6888beefa3ba5baa2c990296f7bde2e4b1522a3f0aa9e"
+    },
+    {
+      "frame_index": 74,
+      "simulation_time": 370.0,
+      "video_start_seconds": 15.333333333333334,
+      "camera": "city",
+      "native_arrived": 112,
+      "native_active": 904,
+      "screenshot_sha256": "1ae6f7187dbc4dc917be3e0569b00bcc734a95989f4e9550cc2c334d407c015c"
+    },
+    {
+      "frame_index": 75,
+      "simulation_time": 375.0,
+      "video_start_seconds": 15.5,
+      "camera": "city",
+      "native_arrived": 119,
+      "native_active": 902,
+      "screenshot_sha256": "e237d89989f94222c8457a7558ce16dcd427bbfdb665a9ebd2f41baf5235651f"
+    },
+    {
+      "frame_index": 76,
+      "simulation_time": 380.0,
+      "video_start_seconds": 15.666666666666666,
+      "camera": "city",
+      "native_arrived": 128,
+      "native_active": 900,
+      "screenshot_sha256": "4b81032c68d2d053dd3b2b3aea9c39374637b6bd760851eb047397150959ebc2"
+    },
+    {
+      "frame_index": 77,
+      "simulation_time": 385.0,
+      "video_start_seconds": 15.833333333333334,
+      "camera": "J11",
+      "native_arrived": 134,
+      "native_active": 903,
+      "screenshot_sha256": "68d7d4054384982f2ab14403875d4eddf37f036789c1cbef90df512f53e03db9"
+    },
+    {
+      "frame_index": 78,
+      "simulation_time": 390.0,
+      "video_start_seconds": 16.0,
+      "camera": "J11",
+      "native_arrived": 139,
+      "native_active": 901,
+      "screenshot_sha256": "28f6f3cc7875597ae70552118989570c61cd2d1b57d794bf1d7eb4e73df7d24a"
+    },
+    {
+      "frame_index": 79,
+      "simulation_time": 395.0,
+      "video_start_seconds": 16.166666666666668,
+      "camera": "J11",
+      "native_arrived": 144,
+      "native_active": 905,
+      "screenshot_sha256": "37c2be434ba44538a4ae5d583d81bf9aaab9b037f75e497787c054e7afbf9e6e"
+    },
+    {
+      "frame_index": 80,
+      "simulation_time": 400.0,
+      "video_start_seconds": 16.333333333333332,
+      "camera": "J11",
+      "native_arrived": 146,
+      "native_active": 909,
+      "screenshot_sha256": "753bd892eed386311135178d943c9ed7555b0f76ad3a5e52f5f436fb20c0c538"
+    },
+    {
+      "frame_index": 81,
+      "simulation_time": 405.0,
+      "video_start_seconds": 16.5,
+      "camera": "J11",
+      "native_arrived": 150,
+      "native_active": 912,
+      "screenshot_sha256": "f6f53d8cf5e9ccd3e884aabd1a1a259f8d620dca704feafb175b37a31ae784a7"
+    },
+    {
+      "frame_index": 82,
+      "simulation_time": 410.0,
+      "video_start_seconds": 16.666666666666668,
+      "camera": "J11",
+      "native_arrived": 155,
+      "native_active": 914,
+      "screenshot_sha256": "32b5e98c43aebffbf4a7414e2cb1e25ee3e77e6b4d1547baea52988fa5a6f667"
+    },
+    {
+      "frame_index": 83,
+      "simulation_time": 415.0,
+      "video_start_seconds": 16.833333333333332,
+      "camera": "J11",
+      "native_arrived": 161,
+      "native_active": 915,
+      "screenshot_sha256": "4c6018ccc4d78e58b58364b945f25ec3586b4ae38ec7194e9fdf0cf9a9d4efc8"
+    },
+    {
+      "frame_index": 84,
+      "simulation_time": 420.0,
+      "video_start_seconds": 17.0,
+      "camera": "J11",
+      "native_arrived": 168,
+      "native_active": 916,
+      "screenshot_sha256": "525189617aef7aeee82f6adf35271011335fdb4d6b37b5df87482eb698a2dbd1"
+    },
+    {
+      "frame_index": 85,
+      "simulation_time": 425.0,
+      "video_start_seconds": 17.166666666666668,
+      "camera": "J11",
+      "native_arrived": 172,
+      "native_active": 915,
+      "screenshot_sha256": "9e9d71b54967bb0ceaec23c579e9d8cee45bd4a6f8f4dd604be5586e5887d7d3"
+    },
+    {
+      "frame_index": 86,
+      "simulation_time": 430.0,
+      "video_start_seconds": 17.333333333333332,
+      "camera": "J11",
+      "native_arrived": 174,
+      "native_active": 918,
+      "screenshot_sha256": "8a2b71de04d5a6f6b937682dab5e1dff4e9b34557dfa0db715b54ac9fad62353"
+    },
+    {
+      "frame_index": 87,
+      "simulation_time": 435.0,
+      "video_start_seconds": 17.5,
+      "camera": "J11",
+      "native_arrived": 180,
+      "native_active": 920,
+      "screenshot_sha256": "de1ff94f7caf02be5bf6b94749656280c7d98de58a9b2529c87c362dbc278775"
+    },
+    {
+      "frame_index": 88,
+      "simulation_time": 440.0,
+      "video_start_seconds": 17.666666666666668,
+      "camera": "J11",
+      "native_arrived": 187,
+      "native_active": 924,
+      "screenshot_sha256": "b3f99f83fafdc56b34e7d6f84b8babb06a6e60792425bf498f186b8521f6a6c0"
+    },
+    {
+      "frame_index": 89,
+      "simulation_time": 445.0,
+      "video_start_seconds": 17.833333333333332,
+      "camera": "J11",
+      "native_arrived": 192,
+      "native_active": 923,
+      "screenshot_sha256": "8892663a1b03bd6b60e33401bd956b4bb79d54278f6e892871b80e37be6cc1b2"
+    },
+    {
+      "frame_index": 90,
+      "simulation_time": 450.0,
+      "video_start_seconds": 18.0,
+      "camera": "J11",
+      "native_arrived": 197,
+      "native_active": 922,
+      "screenshot_sha256": "a50fdc61682296d234b558db9766ad66dfbf17f79169ac9d635871227a23434b"
+    },
+    {
+      "frame_index": 91,
+      "simulation_time": 455.0,
+      "video_start_seconds": 18.166666666666668,
+      "camera": "J11",
+      "native_arrived": 201,
+      "native_active": 926,
+      "screenshot_sha256": "117ae78bb4f7a9c08b2020ab2805459bf60c5512f1dd8c178969f92080466f42"
+    },
+    {
+      "frame_index": 92,
+      "simulation_time": 460.0,
+      "video_start_seconds": 18.333333333333332,
+      "camera": "J11",
+      "native_arrived": 209,
+      "native_active": 926,
+      "screenshot_sha256": "645d8cf42e6ca30a6002f9f9965162e45cb41e6c89f2c1e54c46aa2bf952ea66"
+    },
+    {
+      "frame_index": 93,
+      "simulation_time": 465.0,
+      "video_start_seconds": 18.5,
+      "camera": "J11",
+      "native_arrived": 212,
+      "native_active": 929,
+      "screenshot_sha256": "d279f8ddc14fd7292963cae8852deeaa30e628dc5eabec87a50ace23506db42f"
+    },
+    {
+      "frame_index": 94,
+      "simulation_time": 470.0,
+      "video_start_seconds": 18.666666666666668,
+      "camera": "J11",
+      "native_arrived": 213,
+      "native_active": 933,
+      "screenshot_sha256": "00b49a0aebb6385588ce44f3c4ddf14433d97fd64fac8a0f0f178ed2aad26d86"
+    },
+    {
+      "frame_index": 95,
+      "simulation_time": 475.0,
+      "video_start_seconds": 18.833333333333332,
+      "camera": "J11",
+      "native_arrived": 221,
+      "native_active": 935,
+      "screenshot_sha256": "4da728f14c8d8472e0903aa2bdcfa9c4111cb069954006857f23e62d28b5df1a"
+    },
+    {
+      "frame_index": 96,
+      "simulation_time": 480.0,
+      "video_start_seconds": 19.0,
+      "camera": "J11",
+      "native_arrived": 228,
+      "native_active": 932,
+      "screenshot_sha256": "2e8a9332612601e1c120e605dd3116d270c5a2acc22f4bbfabf463b274418ff2"
+    },
+    {
+      "frame_index": 97,
+      "simulation_time": 485.0,
+      "video_start_seconds": 19.166666666666668,
+      "camera": "J11",
+      "native_arrived": 234,
+      "native_active": 934,
+      "screenshot_sha256": "d9ba132d51a1588c7509df7a6597d88d95791c5a2209974abc448015368386b5"
+    },
+    {
+      "frame_index": 98,
+      "simulation_time": 490.0,
+      "video_start_seconds": 19.333333333333332,
+      "camera": "J11",
+      "native_arrived": 236,
+      "native_active": 936,
+      "screenshot_sha256": "e3f57b9239df6a6adc00188bf44aaaab9bd791dc8a0688a6f57257197ce4e4c1"
+    },
+    {
+      "frame_index": 99,
+      "simulation_time": 495.0,
+      "video_start_seconds": 19.5,
+      "camera": "J11",
+      "native_arrived": 238,
+      "native_active": 939,
+      "screenshot_sha256": "04949b857e8c9ef01a421b345043bfbf46a827d5c77e190e25a5d8a1be6f22e0"
+    },
+    {
+      "frame_index": 100,
+      "simulation_time": 500.0,
+      "video_start_seconds": 19.666666666666668,
+      "camera": "J11",
+      "native_arrived": 244,
+      "native_active": 941,
+      "screenshot_sha256": "431972f6017bd7e58a9dac2983e7afa4c7596e63e300fc6e234e56b5358f6265"
+    },
+    {
+      "frame_index": 101,
+      "simulation_time": 505.0,
+      "video_start_seconds": 19.833333333333332,
+      "camera": "J11",
+      "native_arrived": 249,
+      "native_active": 942,
+      "screenshot_sha256": "49969fd34a5da62ed0d0de78fd8a45123fa1e02f77bb1e798516089ea4bb4509"
+    },
+    {
+      "frame_index": 102,
+      "simulation_time": 510.0,
+      "video_start_seconds": 20.0,
+      "camera": "J11",
+      "native_arrived": 253,
+      "native_active": 944,
+      "screenshot_sha256": "9c15845843af432c7b0cee6f7f2dfcbe4ce97b69e382bf3cf88adaf869b62a01"
+    },
+    {
+      "frame_index": 103,
+      "simulation_time": 515.0,
+      "video_start_seconds": 20.166666666666668,
+      "camera": "J11",
+      "native_arrived": 255,
+      "native_active": 952,
+      "screenshot_sha256": "eff96687f18d4d566605d158d489b6cfdc8c983b881f9bfba0700a1b20640166"
+    },
+    {
+      "frame_index": 104,
+      "simulation_time": 520.0,
+      "video_start_seconds": 20.333333333333332,
+      "camera": "J11",
+      "native_arrived": 257,
+      "native_active": 958,
+      "screenshot_sha256": "a7eea90a1014fc2064c065068fb2f2b9b0df2db4ed367c6f6ea602a57db034ce"
+    },
+    {
+      "frame_index": 105,
+      "simulation_time": 525.0,
+      "video_start_seconds": 20.5,
+      "camera": "J11",
+      "native_arrived": 263,
+      "native_active": 958,
+      "screenshot_sha256": "5d424fb2b554388ac30dcda4387658c7e58892ae9122b6f3472739eecda19a52"
+    },
+    {
+      "frame_index": 106,
+      "simulation_time": 530.0,
+      "video_start_seconds": 20.666666666666668,
+      "camera": "J11",
+      "native_arrived": 267,
+      "native_active": 961,
+      "screenshot_sha256": "43256f7b79cc9321b584d11efe5a5700f864b25bf90f6763b82d1757c8eea810"
+    },
+    {
+      "frame_index": 107,
+      "simulation_time": 535.0,
+      "video_start_seconds": 20.833333333333332,
+      "camera": "J11",
+      "native_arrived": 269,
+      "native_active": 966,
+      "screenshot_sha256": "8ce38f9e3b32d3e3610f98ebfbbfab998767bcd69c565b50ae1cec6e4afd944d"
+    },
+    {
+      "frame_index": 108,
+      "simulation_time": 540.0,
+      "video_start_seconds": 21.0,
+      "camera": "J11",
+      "native_arrived": 273,
+      "native_active": 967,
+      "screenshot_sha256": "33e395a60b044a8349c230eaa97f630fc47f2f0f1421e0dea95a25c2ba8bd525"
+    },
+    {
+      "frame_index": 109,
+      "simulation_time": 545.0,
+      "video_start_seconds": 21.166666666666668,
+      "camera": "J11",
+      "native_arrived": 280,
+      "native_active": 968,
+      "screenshot_sha256": "54d7e2137d1d137d88fbb58ca00a48d14b1e408188046675fa1baeb9cb57d181"
+    },
+    {
+      "frame_index": 110,
+      "simulation_time": 550.0,
+      "video_start_seconds": 21.333333333333332,
+      "camera": "J11",
+      "native_arrived": 286,
+      "native_active": 968,
+      "screenshot_sha256": "80ef5383945cf6d4fd043fadcf07b2f77d5516d6c89c35cefd777f0498e1172e"
+    },
+    {
+      "frame_index": 111,
+      "simulation_time": 555.0,
+      "video_start_seconds": 21.5,
+      "camera": "J11",
+      "native_arrived": 291,
+      "native_active": 970,
+      "screenshot_sha256": "0dfe7e2b26f571494820719b9648f86355be925af38f6e9010db793874494d13"
+    },
+    {
+      "frame_index": 112,
+      "simulation_time": 560.0,
+      "video_start_seconds": 21.666666666666668,
+      "camera": "J11",
+      "native_arrived": 292,
+      "native_active": 973,
+      "screenshot_sha256": "f01ad4ba6c1c7701382d5d8e605ac0e546f47c23fb010a8d41b71135ff17d602"
+    },
+    {
+      "frame_index": 113,
+      "simulation_time": 565.0,
+      "video_start_seconds": 21.833333333333332,
+      "camera": "J11",
+      "native_arrived": 295,
+      "native_active": 973,
+      "screenshot_sha256": "f4add917adb2c5772820c2e96f15b1cff8e945ea1bafab3e97d585c9c802e75b"
+    },
+    {
+      "frame_index": 114,
+      "simulation_time": 570.0,
+      "video_start_seconds": 22.0,
+      "camera": "J11",
+      "native_arrived": 301,
+      "native_active": 972,
+      "screenshot_sha256": "bb1a24b70c0dd6ddc20049bca8e87eb3e1b063ba34d94870fc62255f1fd06cab"
+    },
+    {
+      "frame_index": 115,
+      "simulation_time": 575.0,
+      "video_start_seconds": 22.166666666666668,
+      "camera": "J11",
+      "native_arrived": 305,
+      "native_active": 973,
+      "screenshot_sha256": "9f9e5ef29c4f51ede4ce2080a83a2aa01aabf596f79486d9491ade84bdaee030"
+    },
+    {
+      "frame_index": 116,
+      "simulation_time": 580.0,
+      "video_start_seconds": 22.333333333333332,
+      "camera": "J11",
+      "native_arrived": 309,
+      "native_active": 975,
+      "screenshot_sha256": "070a2111e650a737bcfc64ab6211bb61222ef2e3457fac08401c9c65ddb9a92e"
+    },
+    {
+      "frame_index": 117,
+      "simulation_time": 585.0,
+      "video_start_seconds": 22.5,
+      "camera": "J11",
+      "native_arrived": 312,
+      "native_active": 977,
+      "screenshot_sha256": "5ca1e0ef754883c2606e8916f08fe77e26dac8ff937a3eca2a484a8174d1e5bd"
+    },
+    {
+      "frame_index": 118,
+      "simulation_time": 590.0,
+      "video_start_seconds": 22.666666666666668,
+      "camera": "J11",
+      "native_arrived": 316,
+      "native_active": 977,
+      "screenshot_sha256": "45e133deec453e40593f723bc6272eaca41bd9c5caf5922fc143b4d62a405ec7"
+    },
+    {
+      "frame_index": 119,
+      "simulation_time": 595.0,
+      "video_start_seconds": 22.833333333333332,
+      "camera": "J11",
+      "native_arrived": 323,
+      "native_active": 974,
+      "screenshot_sha256": "8e1807ecbf0007d0c41ac86b0553689758e82b948dc7385ece52e1c045571944"
+    },
+    {
+      "frame_index": 120,
+      "simulation_time": 600.0,
+      "video_start_seconds": 23.0,
+      "camera": "J11",
+      "native_arrived": 332,
+      "native_active": 971,
+      "screenshot_sha256": "b37a6ddc91e628b8d1f2954b1ed3d3eded923fd232927a87b49dc8177f291b8b"
+    },
+    {
+      "frame_index": 121,
+      "simulation_time": 605.0,
+      "video_start_seconds": 23.166666666666668,
+      "camera": "J11",
+      "native_arrived": 339,
+      "native_active": 968,
+      "screenshot_sha256": "dc89d7e3c8ccd41b5a2d5760942100a2b688a7c3bc8866ebcb59d5f1201df798"
+    },
+    {
+      "frame_index": 122,
+      "simulation_time": 610.0,
+      "video_start_seconds": 23.333333333333332,
+      "camera": "J11",
+      "native_arrived": 343,
+      "native_active": 966,
+      "screenshot_sha256": "717fbad06eb6c713f3271721af945d7c54efe8ae01d79a93daa6247889441e3a"
+    },
+    {
+      "frame_index": 123,
+      "simulation_time": 615.0,
+      "video_start_seconds": 23.5,
+      "camera": "J11",
+      "native_arrived": 347,
+      "native_active": 971,
+      "screenshot_sha256": "4ebe33067cc5a3543a76d05be30f7f2faab1cc7d27ecf36377e83124d0a4202b"
+    },
+    {
+      "frame_index": 124,
+      "simulation_time": 620.0,
+      "video_start_seconds": 23.666666666666668,
+      "camera": "J11",
+      "native_arrived": 352,
+      "native_active": 970,
+      "screenshot_sha256": "b832094e32bfb0a958b17a7c9fcfc171ec9aecbcf1fac5d932a71f69be71b2f6"
+    },
+    {
+      "frame_index": 125,
+      "simulation_time": 625.0,
+      "video_start_seconds": 23.833333333333332,
+      "camera": "J11",
+      "native_arrived": 357,
+      "native_active": 970,
+      "screenshot_sha256": "5a0c34e391076aa4b32409aedd7231dec75f60b31965184a151cb2809b496806"
+    },
+    {
+      "frame_index": 126,
+      "simulation_time": 630.0,
+      "video_start_seconds": 24.0,
+      "camera": "J11",
+      "native_arrived": 364,
+      "native_active": 970,
+      "screenshot_sha256": "15c0b5d5db7339fffed36247b058b5bf20ebd95792a4c47477e3316faac9feb7"
+    },
+    {
+      "frame_index": 127,
+      "simulation_time": 635.0,
+      "video_start_seconds": 24.166666666666668,
+      "camera": "J11",
+      "native_arrived": 371,
+      "native_active": 965,
+      "screenshot_sha256": "a5661de1020a4c8bdd30451402844732edbe1b4ce0e90f59e6a2bded1de6a0ec"
+    },
+    {
+      "frame_index": 128,
+      "simulation_time": 640.0,
+      "video_start_seconds": 24.333333333333332,
+      "camera": "J11",
+      "native_arrived": 375,
+      "native_active": 967,
+      "screenshot_sha256": "c10cce507ef769b71416dfdfcc1deb721ed5a3ab5dff8ae4a1b8d215912e166c"
+    },
+    {
+      "frame_index": 129,
+      "simulation_time": 645.0,
+      "video_start_seconds": 24.5,
+      "camera": "J11",
+      "native_arrived": 386,
+      "native_active": 959,
+      "screenshot_sha256": "61404d18a6fe769a86154f0bece02455ef8bb7db3e7b7ea462f4542449630f75"
+    },
+    {
+      "frame_index": 130,
+      "simulation_time": 650.0,
+      "video_start_seconds": 24.666666666666668,
+      "camera": "J11",
+      "native_arrived": 389,
+      "native_active": 961,
+      "screenshot_sha256": "0b4b29c952516fdbdb6ad00aacee3433cda738eed0a9783811f828b7a2c3acda"
+    },
+    {
+      "frame_index": 131,
+      "simulation_time": 655.0,
+      "video_start_seconds": 24.833333333333332,
+      "camera": "J11",
+      "native_arrived": 391,
+      "native_active": 962,
+      "screenshot_sha256": "6d762e9c5765facef83af134dd8cafc1545bb520ad7ef0d9279857a0da04f81d"
+    },
+    {
+      "frame_index": 132,
+      "simulation_time": 660.0,
+      "video_start_seconds": 25.0,
+      "camera": "J11",
+      "native_arrived": 394,
+      "native_active": 960,
+      "screenshot_sha256": "8ea75db60a19d74e0430b0d268c4453a6a668fd111c12d28c1900b871c3d3dc3"
+    },
+    {
+      "frame_index": 133,
+      "simulation_time": 665.0,
+      "video_start_seconds": 25.166666666666668,
+      "camera": "J11",
+      "native_arrived": 402,
+      "native_active": 962,
+      "screenshot_sha256": "6c1cf698738f314cfe53b38ea31afb4438098b5af8d980daeee203f86b776ea7"
+    },
+    {
+      "frame_index": 134,
+      "simulation_time": 670.0,
+      "video_start_seconds": 25.333333333333332,
+      "camera": "J11",
+      "native_arrived": 413,
+      "native_active": 954,
+      "screenshot_sha256": "d856c86919e52ec9c07e2a8884fb8ba1cadd8cfa6f655d7b3be61f3da33fa2d7"
+    },
+    {
+      "frame_index": 135,
+      "simulation_time": 675.0,
+      "video_start_seconds": 25.5,
+      "camera": "J08",
+      "native_arrived": 418,
+      "native_active": 951,
+      "screenshot_sha256": "b2ccaf710623f6f64d3966beac26657eeb4460173ca5873e481d1ef58e42db15"
+    },
+    {
+      "frame_index": 136,
+      "simulation_time": 680.0,
+      "video_start_seconds": 25.666666666666668,
+      "camera": "J08",
+      "native_arrived": 421,
+      "native_active": 952,
+      "screenshot_sha256": "4fa8f30644541bd1244bc5500b1405e98b8c19ca984936bbe196c61fc1ffbba6"
+    },
+    {
+      "frame_index": 137,
+      "simulation_time": 685.0,
+      "video_start_seconds": 25.833333333333332,
+      "camera": "J08",
+      "native_arrived": 423,
+      "native_active": 951,
+      "screenshot_sha256": "b1dedb7d765e8d89af410d102c4cbb884b206d7fb7992337ca8788e2cb84772e"
+    },
+    {
+      "frame_index": 138,
+      "simulation_time": 690.0,
+      "video_start_seconds": 26.0,
+      "camera": "J08",
+      "native_arrived": 428,
+      "native_active": 952,
+      "screenshot_sha256": "ea5d31a4d1c18b49d3d74fd74bc47ae1f95fac79bda10e0cc246f84f105fbd08"
+    },
+    {
+      "frame_index": 139,
+      "simulation_time": 695.0,
+      "video_start_seconds": 26.166666666666668,
+      "camera": "J08",
+      "native_arrived": 434,
+      "native_active": 948,
+      "screenshot_sha256": "9b9dc95b0c2aee785599b9664ab796a2e89a6fec6ad38a6ff61c9e5c422ba83a"
+    },
+    {
+      "frame_index": 140,
+      "simulation_time": 700.0,
+      "video_start_seconds": 26.333333333333332,
+      "camera": "J08",
+      "native_arrived": 438,
+      "native_active": 950,
+      "screenshot_sha256": "03546bea6ae9b0708f45304fd4edabf93f588a4e9b7708d47edca17879222a03"
+    },
+    {
+      "frame_index": 141,
+      "simulation_time": 705.0,
+      "video_start_seconds": 26.5,
+      "camera": "J08",
+      "native_arrived": 445,
+      "native_active": 944,
+      "screenshot_sha256": "594a6391d56c467db281cb9601d4c4872f2a60362002e437a8c837c895b8aaca"
+    },
+    {
+      "frame_index": 142,
+      "simulation_time": 710.0,
+      "video_start_seconds": 26.666666666666668,
+      "camera": "J08",
+      "native_arrived": 450,
+      "native_active": 945,
+      "screenshot_sha256": "6c3b06c36df848a3498305bb9e88bc3ec8a7bb88cb0a34a049514d8f0c0b2304"
+    },
+    {
+      "frame_index": 143,
+      "simulation_time": 715.0,
+      "video_start_seconds": 26.833333333333332,
+      "camera": "J08",
+      "native_arrived": 457,
+      "native_active": 940,
+      "screenshot_sha256": "aad9ffd100eae2efe4f9f321e0349ccb45200ea9d66d2affc1311f32f752a716"
+    },
+    {
+      "frame_index": 144,
+      "simulation_time": 720.0,
+      "video_start_seconds": 27.0,
+      "camera": "J08",
+      "native_arrived": 463,
+      "native_active": 937,
+      "screenshot_sha256": "7e7d12797a3dc64061cc2bee852d6d90849b5eeecf3fa0a9d2243b49d6a7a81d"
+    },
+    {
+      "frame_index": 145,
+      "simulation_time": 725.0,
+      "video_start_seconds": 27.166666666666668,
+      "camera": "J08",
+      "native_arrived": 469,
+      "native_active": 935,
+      "screenshot_sha256": "53c0f94d8a055a711528462397e2c7ae6494f925533c575ce3f603dcba30a815"
+    },
+    {
+      "frame_index": 146,
+      "simulation_time": 730.0,
+      "video_start_seconds": 27.333333333333332,
+      "camera": "J08",
+      "native_arrived": 473,
+      "native_active": 932,
+      "screenshot_sha256": "4b95d1bf29b0550598b65a3b8dd060641bfea95fcf4813ac5dc754390e5a7276"
+    },
+    {
+      "frame_index": 147,
+      "simulation_time": 735.0,
+      "video_start_seconds": 27.5,
+      "camera": "J08",
+      "native_arrived": 478,
+      "native_active": 932,
+      "screenshot_sha256": "cd02a0569840820200005a4575682c8efea96ae1d3c1aa557b386a6945f7c90d"
+    },
+    {
+      "frame_index": 148,
+      "simulation_time": 740.0,
+      "video_start_seconds": 27.666666666666668,
+      "camera": "J08",
+      "native_arrived": 489,
+      "native_active": 923,
+      "screenshot_sha256": "7b6481dd35e4579db400d2ac5157e0b8ecd5f2ae236f3b6f3755d9f4472e2dad"
+    },
+    {
+      "frame_index": 149,
+      "simulation_time": 745.0,
+      "video_start_seconds": 27.833333333333332,
+      "camera": "J08",
+      "native_arrived": 492,
+      "native_active": 922,
+      "screenshot_sha256": "450efd81709e9d33d0dcc6a6afd8de001a8de0ab4a3fbc8e16f83a32ecd3abfc"
+    },
+    {
+      "frame_index": 150,
+      "simulation_time": 750.0,
+      "video_start_seconds": 28.0,
+      "camera": "J08",
+      "native_arrived": 494,
+      "native_active": 922,
+      "screenshot_sha256": "93cfefe53aa3bcd8ade566df862cada62ad655e71fa9904cf76aa7f71ef74d17"
+    },
+    {
+      "frame_index": 151,
+      "simulation_time": 755.0,
+      "video_start_seconds": 28.166666666666668,
+      "camera": "J08",
+      "native_arrived": 498,
+      "native_active": 919,
+      "screenshot_sha256": "9ca2e5e078609683547daa1a23d5b204f1e41a97225fa404d1fb345c6e4e22d8"
+    },
+    {
+      "frame_index": 152,
+      "simulation_time": 760.0,
+      "video_start_seconds": 28.333333333333332,
+      "camera": "J08",
+      "native_arrived": 504,
+      "native_active": 917,
+      "screenshot_sha256": "c9105d0dd04494c87d4e2459ebe00748bb64e254c5a4bb503a4556ccec01668c"
+    },
+    {
+      "frame_index": 153,
+      "simulation_time": 765.0,
+      "video_start_seconds": 28.5,
+      "camera": "J08",
+      "native_arrived": 513,
+      "native_active": 908,
+      "screenshot_sha256": "35827c9d9e117f874d9b5072f0555ac06a713d21c6ae3ad09e665ffa24f4d72d"
+    },
+    {
+      "frame_index": 154,
+      "simulation_time": 770.0,
+      "video_start_seconds": 28.666666666666668,
+      "camera": "J08",
+      "native_arrived": 516,
+      "native_active": 907,
+      "screenshot_sha256": "f5027e6ddb877d1b805d7659224b3c754f673ed3fc8500af6d724156232a33ff"
+    },
+    {
+      "frame_index": 155,
+      "simulation_time": 775.0,
+      "video_start_seconds": 28.833333333333332,
+      "camera": "J08",
+      "native_arrived": 518,
+      "native_active": 907,
+      "screenshot_sha256": "c3b2610b7ee6aefddb725d8a3f32f53dee7933d216a7a45f0a551e1c34070c3e"
+    },
+    {
+      "frame_index": 156,
+      "simulation_time": 780.0,
+      "video_start_seconds": 29.0,
+      "camera": "J08",
+      "native_arrived": 523,
+      "native_active": 903,
+      "screenshot_sha256": "72fe687ffc8888a05d82c276bd41477dea86fb12b7f10d7841e4936f6bd7a1bf"
+    },
+    {
+      "frame_index": 157,
+      "simulation_time": 785.0,
+      "video_start_seconds": 29.166666666666668,
+      "camera": "J08",
+      "native_arrived": 532,
+      "native_active": 897,
+      "screenshot_sha256": "4b94b114af0ef62b1da79a57789b84e4c6f0c36bc41d82190122e28827afb31a"
+    },
+    {
+      "frame_index": 158,
+      "simulation_time": 790.0,
+      "video_start_seconds": 29.333333333333332,
+      "camera": "J08",
+      "native_arrived": 537,
+      "native_active": 893,
+      "screenshot_sha256": "5d8872f11c018abd9fbd3f73751ecab26c0e7dca45aaf58119de0dd656c6ee84"
+    },
+    {
+      "frame_index": 159,
+      "simulation_time": 795.0,
+      "video_start_seconds": 29.5,
+      "camera": "J08",
+      "native_arrived": 540,
+      "native_active": 892,
+      "screenshot_sha256": "676dbe7a3f24283284241c4ac6641afb33c985cce2e55445b001d91f7da81862"
+    },
+    {
+      "frame_index": 160,
+      "simulation_time": 800.0,
+      "video_start_seconds": 29.666666666666668,
+      "camera": "J08",
+      "native_arrived": 543,
+      "native_active": 889,
+      "screenshot_sha256": "9e9862dfa636a2a7a471d57e02a7f8d442d4338dc1b4a7c7be3d6b35d38dae57"
+    },
+    {
+      "frame_index": 161,
+      "simulation_time": 805.0,
+      "video_start_seconds": 29.833333333333332,
+      "camera": "J08",
+      "native_arrived": 547,
+      "native_active": 887,
+      "screenshot_sha256": "09abbf440de0de013baa6760ea424d5fa381fa0d55f3cf8378df78c218bf0cbe"
+    },
+    {
+      "frame_index": 162,
+      "simulation_time": 810.0,
+      "video_start_seconds": 30.0,
+      "camera": "J08",
+      "native_arrived": 554,
+      "native_active": 880,
+      "screenshot_sha256": "c44bffd3218826df4886609ef06b501b15517a344d84fc41a5b5ef900f9a375e"
+    },
+    {
+      "frame_index": 163,
+      "simulation_time": 815.0,
+      "video_start_seconds": 30.166666666666668,
+      "camera": "J08",
+      "native_arrived": 559,
+      "native_active": 877,
+      "screenshot_sha256": "448e4280a60b4361d576209513a7c587fb5443bc0f040e50d63719f079f9ff4b"
+    },
+    {
+      "frame_index": 164,
+      "simulation_time": 820.0,
+      "video_start_seconds": 30.333333333333332,
+      "camera": "J08",
+      "native_arrived": 563,
+      "native_active": 873,
+      "screenshot_sha256": "c30ece6a47887b31288937b899033b98ad71180168921742e56a583d80ae9b95"
+    },
+    {
+      "frame_index": 165,
+      "simulation_time": 825.0,
+      "video_start_seconds": 30.5,
+      "camera": "J08",
+      "native_arrived": 566,
+      "native_active": 872,
+      "screenshot_sha256": "8635ab6a7fb9c51cf018e150081d32a581a1a9945e352501a48c0e1a74c5cc8a"
+    },
+    {
+      "frame_index": 166,
+      "simulation_time": 830.0,
+      "video_start_seconds": 30.666666666666668,
+      "camera": "J08",
+      "native_arrived": 574,
+      "native_active": 864,
+      "screenshot_sha256": "d1ee9676bbaec4dd3a751617fca91e574516128a1f1939646817a25642641cb3"
+    },
+    {
+      "frame_index": 167,
+      "simulation_time": 835.0,
+      "video_start_seconds": 30.833333333333332,
+      "camera": "J08",
+      "native_arrived": 580,
+      "native_active": 859,
+      "screenshot_sha256": "509d6bcfd3cdbca30ad2e21372f13123432088c1affc98b09ff7d246a87bbb06"
+    },
+    {
+      "frame_index": 168,
+      "simulation_time": 840.0,
+      "video_start_seconds": 31.0,
+      "camera": "J08",
+      "native_arrived": 585,
+      "native_active": 854,
+      "screenshot_sha256": "67705f1714ba23af634e8c1299f1926eb4b660c6f8af44e42b3f1c93ed1ddc6d"
+    },
+    {
+      "frame_index": 169,
+      "simulation_time": 845.0,
+      "video_start_seconds": 31.166666666666668,
+      "camera": "J08",
+      "native_arrived": 585,
+      "native_active": 855,
+      "screenshot_sha256": "54206656727b42282834bd0542f3942c25b1bb595121bddd8b43d346ba8354eb"
+    },
+    {
+      "frame_index": 170,
+      "simulation_time": 850.0,
+      "video_start_seconds": 31.333333333333332,
+      "camera": "J08",
+      "native_arrived": 592,
+      "native_active": 848,
+      "screenshot_sha256": "bf1a3fb82bf6b28ef496deb5175156b710d1ed13a9e63d3908cb5f3b1d6af9a5"
+    },
+    {
+      "frame_index": 171,
+      "simulation_time": 855.0,
+      "video_start_seconds": 31.5,
+      "camera": "J08",
+      "native_arrived": 595,
+      "native_active": 845,
+      "screenshot_sha256": "688d989d62f73888c3aec3c1600d6dc657295492ba21e7e82ba04d031b78f4e3"
+    },
+    {
+      "frame_index": 172,
+      "simulation_time": 860.0,
+      "video_start_seconds": 31.666666666666668,
+      "camera": "J08",
+      "native_arrived": 599,
+      "native_active": 841,
+      "screenshot_sha256": "429862c677c908accae284807b37c1275f632390b969e21515df68f59a7de97e"
+    },
+    {
+      "frame_index": 173,
+      "simulation_time": 865.0,
+      "video_start_seconds": 31.833333333333332,
+      "camera": "J08",
+      "native_arrived": 601,
+      "native_active": 839,
+      "screenshot_sha256": "3479b8c32cb4b22a670aa502c68419799a47d63a915e89513050afc4fab0d80b"
+    },
+    {
+      "frame_index": 174,
+      "simulation_time": 870.0,
+      "video_start_seconds": 32.0,
+      "camera": "J08",
+      "native_arrived": 610,
+      "native_active": 830,
+      "screenshot_sha256": "2f40972e002b67701c1bdc71ff5d1f3d82ada204a4dd692c7907584a141ea9b4"
+    },
+    {
+      "frame_index": 175,
+      "simulation_time": 875.0,
+      "video_start_seconds": 32.166666666666664,
+      "camera": "J08",
+      "native_arrived": 613,
+      "native_active": 827,
+      "screenshot_sha256": "deb549cb465e35c592cbedff7b8dfa1856ec36c35ab95a52495dec2a0b5898cc"
+    },
+    {
+      "frame_index": 176,
+      "simulation_time": 880.0,
+      "video_start_seconds": 32.333333333333336,
+      "camera": "J08",
+      "native_arrived": 619,
+      "native_active": 821,
+      "screenshot_sha256": "c050fa43d0208b3a888404e772805fe8d8f35c17421195753a351bd618e8b3d0"
+    },
+    {
+      "frame_index": 177,
+      "simulation_time": 885.0,
+      "video_start_seconds": 32.5,
+      "camera": "J08",
+      "native_arrived": 623,
+      "native_active": 817,
+      "screenshot_sha256": "75e4c9217205dfaeab70fedcebf559e3ae49b9a9feb82b58e8dfcb048e0bdcbd"
+    },
+    {
+      "frame_index": 178,
+      "simulation_time": 890.0,
+      "video_start_seconds": 32.666666666666664,
+      "camera": "J08",
+      "native_arrived": 624,
+      "native_active": 816,
+      "screenshot_sha256": "0f7920f915c90b3664fe8a40ad0b6580dd980ad8b58dbc6a7e2fb40b9b8d3847"
+    },
+    {
+      "frame_index": 179,
+      "simulation_time": 895.0,
+      "video_start_seconds": 32.833333333333336,
+      "camera": "J08",
+      "native_arrived": 626,
+      "native_active": 814,
+      "screenshot_sha256": "129700cd5c7b14af595dc8f938d6462a853531512b5ad126bf0b2846a883a667"
+    },
+    {
+      "frame_index": 180,
+      "simulation_time": 900.0,
+      "video_start_seconds": 33.0,
+      "camera": "J08",
+      "native_arrived": 632,
+      "native_active": 808,
+      "screenshot_sha256": "b0003f428a16b2002defce39fc037a1275981725730dade752f2d7c0017155c3"
+    },
+    {
+      "frame_index": 181,
+      "simulation_time": 905.0,
+      "video_start_seconds": 33.166666666666664,
+      "camera": "J08",
+      "native_arrived": 635,
+      "native_active": 805,
+      "screenshot_sha256": "780c321cfca89b73b9dc89a29a5bcd38e6e53acb0406bf2ac86e72877e68dfe8"
+    },
+    {
+      "frame_index": 182,
+      "simulation_time": 910.0,
+      "video_start_seconds": 33.333333333333336,
+      "camera": "J08",
+      "native_arrived": 639,
+      "native_active": 801,
+      "screenshot_sha256": "cf72286cf00b173e14ff9be041dcb736e1d7b582deca3bf34dfca736e42e5ab0"
+    },
+    {
+      "frame_index": 183,
+      "simulation_time": 915.0,
+      "video_start_seconds": 33.5,
+      "camera": "J08",
+      "native_arrived": 643,
+      "native_active": 797,
+      "screenshot_sha256": "8c1fac765f3f1009eba9d10222ea52f83bb6efe6c89465cb529b225560a07e2e"
+    },
+    {
+      "frame_index": 184,
+      "simulation_time": 920.0,
+      "video_start_seconds": 33.666666666666664,
+      "camera": "J08",
+      "native_arrived": 645,
+      "native_active": 795,
+      "screenshot_sha256": "33a97f272a1e2f42e7711ce8ba54c7bcec78258675da51c2759f47c2b9e20785"
+    },
+    {
+      "frame_index": 185,
+      "simulation_time": 925.0,
+      "video_start_seconds": 33.833333333333336,
+      "camera": "J08",
+      "native_arrived": 649,
+      "native_active": 791,
+      "screenshot_sha256": "bc95ba9f4725fc2ca3e2ed5514b21f26513af4ef9ad9f56e4ad3445cd53d2f17"
+    },
+    {
+      "frame_index": 186,
+      "simulation_time": 930.0,
+      "video_start_seconds": 34.0,
+      "camera": "J08",
+      "native_arrived": 654,
+      "native_active": 786,
+      "screenshot_sha256": "67cd980c9be815f06d42816696183e7284e598d980a774a8e8c1bfce2ba0f3a5"
+    },
+    {
+      "frame_index": 187,
+      "simulation_time": 935.0,
+      "video_start_seconds": 34.166666666666664,
+      "camera": "J08",
+      "native_arrived": 657,
+      "native_active": 783,
+      "screenshot_sha256": "4f0e8dbd726aeff53ec3fb84e2a2ccbfda931e5b15ed3c80652d437619987344"
+    },
+    {
+      "frame_index": 188,
+      "simulation_time": 940.0,
+      "video_start_seconds": 34.333333333333336,
+      "camera": "J08",
+      "native_arrived": 666,
+      "native_active": 774,
+      "screenshot_sha256": "87e5479b970d7164601fca109529c815cb1d70965f810755839803515adfce9f"
+    },
+    {
+      "frame_index": 189,
+      "simulation_time": 945.0,
+      "video_start_seconds": 34.5,
+      "camera": "J08",
+      "native_arrived": 669,
+      "native_active": 771,
+      "screenshot_sha256": "f06ac0a8acb63a936ca6042a1705949140e867dd086efb3d1a9566272f97c517"
+    },
+    {
+      "frame_index": 190,
+      "simulation_time": 950.0,
+      "video_start_seconds": 34.666666666666664,
+      "camera": "J08",
+      "native_arrived": 672,
+      "native_active": 768,
+      "screenshot_sha256": "b1ab8f6c41cb8fa9d012fa14f0ee05bc3918522c2278ac1cb462df4a2855745f"
+    },
+    {
+      "frame_index": 191,
+      "simulation_time": 955.0,
+      "video_start_seconds": 34.833333333333336,
+      "camera": "J08",
+      "native_arrived": 676,
+      "native_active": 764,
+      "screenshot_sha256": "ae2537f7677855a8bd6f226ebd662b5687d16557b571051f0f484d839ff46239"
+    },
+    {
+      "frame_index": 192,
+      "simulation_time": 960.0,
+      "video_start_seconds": 35.0,
+      "camera": "J08",
+      "native_arrived": 678,
+      "native_active": 762,
+      "screenshot_sha256": "cdf4ac981fbcae436a5038e9b2ffbdf36f99af8867e3d8e59652cb028207d909"
+    },
+    {
+      "frame_index": 193,
+      "simulation_time": 965.0,
+      "video_start_seconds": 35.166666666666664,
+      "camera": "J03",
+      "native_arrived": 686,
+      "native_active": 754,
+      "screenshot_sha256": "2a45292909a77c871a9e764780e25762ba2a6d0aa415fb02528b69525cb3e2bf"
+    },
+    {
+      "frame_index": 194,
+      "simulation_time": 970.0,
+      "video_start_seconds": 35.333333333333336,
+      "camera": "J03",
+      "native_arrived": 689,
+      "native_active": 751,
+      "screenshot_sha256": "bc8698fc9a9eeae9568f2515e5eceef60835de0e47852ccec365d7f0f3f381fe"
+    },
+    {
+      "frame_index": 195,
+      "simulation_time": 975.0,
+      "video_start_seconds": 35.5,
+      "camera": "J03",
+      "native_arrived": 691,
+      "native_active": 749,
+      "screenshot_sha256": "80148f302c089b26162dc6283dbf70aa46ece33a67607d7523ac2669d06bbd0f"
+    },
+    {
+      "frame_index": 196,
+      "simulation_time": 980.0,
+      "video_start_seconds": 35.666666666666664,
+      "camera": "J03",
+      "native_arrived": 697,
+      "native_active": 743,
+      "screenshot_sha256": "2118183ba4c8b0fe80897da2301a833015b33bc7ee6d4058f63b6daa35fa16ab"
+    },
+    {
+      "frame_index": 197,
+      "simulation_time": 985.0,
+      "video_start_seconds": 35.833333333333336,
+      "camera": "J03",
+      "native_arrived": 699,
+      "native_active": 741,
+      "screenshot_sha256": "783755fe435777a7f2fdad9d6f65dbc655ca3277c40d408628b1bc6f0ee3c39c"
+    },
+    {
+      "frame_index": 198,
+      "simulation_time": 990.0,
+      "video_start_seconds": 36.0,
+      "camera": "J03",
+      "native_arrived": 704,
+      "native_active": 736,
+      "screenshot_sha256": "31ec01a83b6f8c81c772528a7dc2707a21780a8ebf5328bd5502b762e81d6308"
+    },
+    {
+      "frame_index": 199,
+      "simulation_time": 995.0,
+      "video_start_seconds": 36.166666666666664,
+      "camera": "J03",
+      "native_arrived": 706,
+      "native_active": 734,
+      "screenshot_sha256": "709756e2def2bca61101c5709ffb5f637970de94999926f3ae3ab09639740e8c"
+    },
+    {
+      "frame_index": 200,
+      "simulation_time": 1000.0,
+      "video_start_seconds": 36.333333333333336,
+      "camera": "J03",
+      "native_arrived": 708,
+      "native_active": 732,
+      "screenshot_sha256": "762c32eee6cdb079be305034c29b21a2b54e3ed4ed25679d332fdfa3ac911001"
+    },
+    {
+      "frame_index": 201,
+      "simulation_time": 1005.0,
+      "video_start_seconds": 36.5,
+      "camera": "J03",
+      "native_arrived": 711,
+      "native_active": 729,
+      "screenshot_sha256": "978ed94bda3af117e9d25c6869625294aeb6ccec60f27dc6e1d60762f4c71b4d"
+    },
+    {
+      "frame_index": 202,
+      "simulation_time": 1010.0,
+      "video_start_seconds": 36.666666666666664,
+      "camera": "J03",
+      "native_arrived": 719,
+      "native_active": 721,
+      "screenshot_sha256": "5d37ab411a98094c35ce2bb76da4565f79381cc03d918fb145722dac066e5b4d"
+    },
+    {
+      "frame_index": 203,
+      "simulation_time": 1015.0,
+      "video_start_seconds": 36.833333333333336,
+      "camera": "J03",
+      "native_arrived": 721,
+      "native_active": 719,
+      "screenshot_sha256": "d95237050eea2bde5e74bc370edbe870a76bfad3d51986ed7be4627b94525625"
+    },
+    {
+      "frame_index": 204,
+      "simulation_time": 1020.0,
+      "video_start_seconds": 37.0,
+      "camera": "J03",
+      "native_arrived": 723,
+      "native_active": 717,
+      "screenshot_sha256": "50eaafc525376b7388d591e037eedfcd2ba3ec32c631c38f8b76184619019b7f"
+    },
+    {
+      "frame_index": 205,
+      "simulation_time": 1025.0,
+      "video_start_seconds": 37.166666666666664,
+      "camera": "J03",
+      "native_arrived": 728,
+      "native_active": 712,
+      "screenshot_sha256": "eb85f7c5dd14f009007e40f6a9e38b1072f0d05883b89ceed8b00a2c99943d6e"
+    },
+    {
+      "frame_index": 206,
+      "simulation_time": 1030.0,
+      "video_start_seconds": 37.333333333333336,
+      "camera": "J03",
+      "native_arrived": 736,
+      "native_active": 704,
+      "screenshot_sha256": "3d4b2c74d2ad6ddff48c1cb8d6351e6075d1e7e0b3bef688484b26602af059af"
+    },
+    {
+      "frame_index": 207,
+      "simulation_time": 1035.0,
+      "video_start_seconds": 37.5,
+      "camera": "J03",
+      "native_arrived": 740,
+      "native_active": 700,
+      "screenshot_sha256": "bd101007531b863f789ac756fbf960cf2456d701cbc5970282e79defc4631167"
+    },
+    {
+      "frame_index": 208,
+      "simulation_time": 1040.0,
+      "video_start_seconds": 37.666666666666664,
+      "camera": "J03",
+      "native_arrived": 742,
+      "native_active": 698,
+      "screenshot_sha256": "16a4a648cacc2548759be8770d81ff374c3cc57177ff325ed2a08329dee9d895"
+    },
+    {
+      "frame_index": 209,
+      "simulation_time": 1045.0,
+      "video_start_seconds": 37.833333333333336,
+      "camera": "J03",
+      "native_arrived": 746,
+      "native_active": 694,
+      "screenshot_sha256": "38d6f7fba8cbe5375508733ef6c7a72a52b2e5dd6912a5cc8db748da454233b8"
+    },
+    {
+      "frame_index": 210,
+      "simulation_time": 1050.0,
+      "video_start_seconds": 38.0,
+      "camera": "J03",
+      "native_arrived": 750,
+      "native_active": 690,
+      "screenshot_sha256": "55871f093cd86fc375479192626123dfabb05a1d82d4ff158ead19cba58286e7"
+    },
+    {
+      "frame_index": 211,
+      "simulation_time": 1055.0,
+      "video_start_seconds": 38.166666666666664,
+      "camera": "J03",
+      "native_arrived": 755,
+      "native_active": 685,
+      "screenshot_sha256": "9a1ce9f05770e044e8eb12524037454a58826e5e373c37d0f9a68e811bc4bf79"
+    },
+    {
+      "frame_index": 212,
+      "simulation_time": 1060.0,
+      "video_start_seconds": 38.333333333333336,
+      "camera": "J03",
+      "native_arrived": 759,
+      "native_active": 681,
+      "screenshot_sha256": "77a0a2ae2da4288f63e4ec50f95add6db11b36a81bd193d5902df7c3548c4ff7"
+    },
+    {
+      "frame_index": 213,
+      "simulation_time": 1065.0,
+      "video_start_seconds": 38.5,
+      "camera": "J03",
+      "native_arrived": 761,
+      "native_active": 679,
+      "screenshot_sha256": "755fcab579fb45d99b769b85e06d00009ec26096ad0506f17e451cfab2c3daf5"
+    },
+    {
+      "frame_index": 214,
+      "simulation_time": 1070.0,
+      "video_start_seconds": 38.666666666666664,
+      "camera": "J03",
+      "native_arrived": 764,
+      "native_active": 676,
+      "screenshot_sha256": "c961889dcb746905599d39766ca4d711afd6125f198eaac04dadb83d7d7947f0"
+    },
+    {
+      "frame_index": 215,
+      "simulation_time": 1075.0,
+      "video_start_seconds": 38.833333333333336,
+      "camera": "J03",
+      "native_arrived": 769,
+      "native_active": 671,
+      "screenshot_sha256": "b4373dc30d03c20d19908ac2eca450322a8bb69810ac1c3c35dc4fe136ec156b"
+    },
+    {
+      "frame_index": 216,
+      "simulation_time": 1080.0,
+      "video_start_seconds": 39.0,
+      "camera": "J03",
+      "native_arrived": 774,
+      "native_active": 666,
+      "screenshot_sha256": "0a18b0b5892b80ff7f1e0fd2b5fb6bc15fb261a6acc41e3a30b9cb8a029c5016"
+    },
+    {
+      "frame_index": 217,
+      "simulation_time": 1085.0,
+      "video_start_seconds": 39.166666666666664,
+      "camera": "J03",
+      "native_arrived": 780,
+      "native_active": 660,
+      "screenshot_sha256": "2c8273f34d99d125a85539cb164ea5a0162be94874b66ae14bb0813f978043ac"
+    },
+    {
+      "frame_index": 218,
+      "simulation_time": 1090.0,
+      "video_start_seconds": 39.333333333333336,
+      "camera": "J03",
+      "native_arrived": 783,
+      "native_active": 657,
+      "screenshot_sha256": "c91b3afd4baf213b2734e9ed9ea9e2b23d0c9ba6fd5a668eab0386683d4ad58a"
+    },
+    {
+      "frame_index": 219,
+      "simulation_time": 1095.0,
+      "video_start_seconds": 39.5,
+      "camera": "J03",
+      "native_arrived": 786,
+      "native_active": 654,
+      "screenshot_sha256": "975374c60d56789e6178276c821c3b42e28ecd888968f5bcc661331485cfe724"
+    },
+    {
+      "frame_index": 220,
+      "simulation_time": 1100.0,
+      "video_start_seconds": 39.666666666666664,
+      "camera": "J03",
+      "native_arrived": 790,
+      "native_active": 650,
+      "screenshot_sha256": "bc4052f5163f2931d7f1db52808c8607dc8c3fc7789c1ce67a6d07d6764d39f8"
+    },
+    {
+      "frame_index": 221,
+      "simulation_time": 1105.0,
+      "video_start_seconds": 39.833333333333336,
+      "camera": "J03",
+      "native_arrived": 791,
+      "native_active": 649,
+      "screenshot_sha256": "9c7b93e9cd3f9de1980b2883eca3f558721be7cf8f503a4dbdb19ceafe4b3655"
+    },
+    {
+      "frame_index": 222,
+      "simulation_time": 1110.0,
+      "video_start_seconds": 40.0,
+      "camera": "J03",
+      "native_arrived": 797,
+      "native_active": 643,
+      "screenshot_sha256": "40fe2dfda2ab396fba49be2c980fd4c5ed96ba6c7f415d38d831b022258654d1"
+    },
+    {
+      "frame_index": 223,
+      "simulation_time": 1115.0,
+      "video_start_seconds": 40.166666666666664,
+      "camera": "J03",
+      "native_arrived": 799,
+      "native_active": 641,
+      "screenshot_sha256": "1b6758f56734c0f3fcc71f64c0fb59c3133041ad7b15c401c4d4368daf68af42"
+    },
+    {
+      "frame_index": 224,
+      "simulation_time": 1120.0,
+      "video_start_seconds": 40.333333333333336,
+      "camera": "J03",
+      "native_arrived": 805,
+      "native_active": 635,
+      "screenshot_sha256": "4306ccbdf46a61a3645b6854fe02ba766f1fa9f9746424492eb17619249c841f"
+    },
+    {
+      "frame_index": 225,
+      "simulation_time": 1125.0,
+      "video_start_seconds": 40.5,
+      "camera": "J03",
+      "native_arrived": 810,
+      "native_active": 630,
+      "screenshot_sha256": "ee0ee91f784f3cb33fcca084dd32b99730b74a184404d9fd0ecebbf93ac4839c"
+    },
+    {
+      "frame_index": 226,
+      "simulation_time": 1130.0,
+      "video_start_seconds": 40.666666666666664,
+      "camera": "J03",
+      "native_arrived": 814,
+      "native_active": 626,
+      "screenshot_sha256": "71ad2dbc22d1e5a55fcecd7cfc60e5d15d231d3ef1a6b41df97d88148b8ba7fc"
+    },
+    {
+      "frame_index": 227,
+      "simulation_time": 1135.0,
+      "video_start_seconds": 40.833333333333336,
+      "camera": "J03",
+      "native_arrived": 819,
+      "native_active": 621,
+      "screenshot_sha256": "5a667c6ae11f080b8d465f4d1d286a7b8fc8429f7bbea33be53cf299a064087d"
+    },
+    {
+      "frame_index": 228,
+      "simulation_time": 1140.0,
+      "video_start_seconds": 41.0,
+      "camera": "J03",
+      "native_arrived": 822,
+      "native_active": 618,
+      "screenshot_sha256": "2ea7159079b9544a4660f29c0cfab15414533b56df3a6c0f90beca1673bfc47d"
+    },
+    {
+      "frame_index": 229,
+      "simulation_time": 1145.0,
+      "video_start_seconds": 41.166666666666664,
+      "camera": "J03",
+      "native_arrived": 823,
+      "native_active": 617,
+      "screenshot_sha256": "50b806e3a01dd3ead9decd6becb43bbeea98a320e8f5d9ccc91c84763781193f"
+    },
+    {
+      "frame_index": 230,
+      "simulation_time": 1150.0,
+      "video_start_seconds": 41.333333333333336,
+      "camera": "J03",
+      "native_arrived": 832,
+      "native_active": 608,
+      "screenshot_sha256": "f6414255fc46a19ef96fd3a012ed84465d4e835270aafba2fd471b94d87dc814"
+    },
+    {
+      "frame_index": 231,
+      "simulation_time": 1155.0,
+      "video_start_seconds": 41.5,
+      "camera": "city",
+      "native_arrived": 839,
+      "native_active": 601,
+      "screenshot_sha256": "d5ce54b0eb26831d076c5b90c8dd66ecfd6c6724fdcb72658d47ce3b48effa1d"
+    },
+    {
+      "frame_index": 232,
+      "simulation_time": 1160.0,
+      "video_start_seconds": 41.666666666666664,
+      "camera": "city",
+      "native_arrived": 843,
+      "native_active": 597,
+      "screenshot_sha256": "8b42fb967b5a4b071f973cc558fe559a4df1c9fad110fc4445ee0d0b08723cf9"
+    },
+    {
+      "frame_index": 233,
+      "simulation_time": 1165.0,
+      "video_start_seconds": 41.833333333333336,
+      "camera": "city",
+      "native_arrived": 846,
+      "native_active": 594,
+      "screenshot_sha256": "829268eddb1785c7b0a937a8da3856fe2f98362024c7ab03f097b81c094d40cd"
+    },
+    {
+      "frame_index": 234,
+      "simulation_time": 1170.0,
+      "video_start_seconds": 42.0,
+      "camera": "city",
+      "native_arrived": 847,
+      "native_active": 593,
+      "screenshot_sha256": "b8c1cf1bd8f1b4d9422ee9b8dae922bc55bb313d9d46281ab1bc300735db4c7a"
+    },
+    {
+      "frame_index": 235,
+      "simulation_time": 1175.0,
+      "video_start_seconds": 42.166666666666664,
+      "camera": "city",
+      "native_arrived": 850,
+      "native_active": 590,
+      "screenshot_sha256": "d7635d7834d1d328c463c7c0716bb366d7509021698ae4add68c925a27d72e18"
+    },
+    {
+      "frame_index": 236,
+      "simulation_time": 1180.0,
+      "video_start_seconds": 42.333333333333336,
+      "camera": "city",
+      "native_arrived": 856,
+      "native_active": 584,
+      "screenshot_sha256": "5caa8a2a9a5e6c7e5c78623b029850adf6bc91c64d7e24f2fbc4e42f8efe8edd"
+    },
+    {
+      "frame_index": 237,
+      "simulation_time": 1185.0,
+      "video_start_seconds": 42.5,
+      "camera": "city",
+      "native_arrived": 857,
+      "native_active": 583,
+      "screenshot_sha256": "1b8fe1d20adc6263142b58794572b326ecf869b0992304d07bc83513a76925fc"
+    },
+    {
+      "frame_index": 238,
+      "simulation_time": 1190.0,
+      "video_start_seconds": 42.666666666666664,
+      "camera": "city",
+      "native_arrived": 862,
+      "native_active": 578,
+      "screenshot_sha256": "b869eff2118d5119e2c3222df78c572654d80e8e762e1b6dc88c9ccd5fdba7d7"
+    },
+    {
+      "frame_index": 239,
+      "simulation_time": 1195.0,
+      "video_start_seconds": 42.833333333333336,
+      "camera": "city",
+      "native_arrived": 864,
+      "native_active": 576,
+      "screenshot_sha256": "de63c4c8d842a86f50718d5688aa3f5eb7e993ba135100788c82e73c426f56f4"
+    },
+    {
+      "frame_index": 240,
+      "simulation_time": 1200.0,
+      "video_start_seconds": 43.0,
+      "camera": "city",
+      "native_arrived": 868,
+      "native_active": 572,
+      "screenshot_sha256": "acad791d92f97486c1f2fba72bc5a882999fb8837f82758e41dc6e6416887547"
+    },
+    {
+      "frame_index": 241,
+      "simulation_time": 1205.0,
+      "video_start_seconds": 43.166666666666664,
+      "camera": "city",
+      "native_arrived": 874,
+      "native_active": 566,
+      "screenshot_sha256": "fcffa6e44d5751fd4266448c0dbad675a36ebaf35626932a4e1c6a16040e3d0f"
+    },
+    {
+      "frame_index": 242,
+      "simulation_time": 1210.0,
+      "video_start_seconds": 43.333333333333336,
+      "camera": "city",
+      "native_arrived": 880,
+      "native_active": 560,
+      "screenshot_sha256": "8dc70028c0d2c5658e3950b5046149406804b022b5526dc6ef071f456200d443"
+    },
+    {
+      "frame_index": 243,
+      "simulation_time": 1215.0,
+      "video_start_seconds": 43.5,
+      "camera": "city",
+      "native_arrived": 884,
+      "native_active": 556,
+      "screenshot_sha256": "b2b9b138ff5cdc257a9c1cda679ddf3b110319cad377cd696350e258cfcc93fe"
+    },
+    {
+      "frame_index": 244,
+      "simulation_time": 1220.0,
+      "video_start_seconds": 43.666666666666664,
+      "camera": "city",
+      "native_arrived": 891,
+      "native_active": 549,
+      "screenshot_sha256": "8d76d203e1024ea02c3d27548fba93f1f751de81ff31fff3d5e66fb213b88350"
+    },
+    {
+      "frame_index": 245,
+      "simulation_time": 1225.0,
+      "video_start_seconds": 43.833333333333336,
+      "camera": "city",
+      "native_arrived": 897,
+      "native_active": 543,
+      "screenshot_sha256": "73a305ef9b6b225ccdd46a6fdccb1076d3b33dec276f1374c5477186d3a13347"
+    },
+    {
+      "frame_index": 246,
+      "simulation_time": 1230.0,
+      "video_start_seconds": 44.0,
+      "camera": "city",
+      "native_arrived": 900,
+      "native_active": 540,
+      "screenshot_sha256": "46ce40a4aae2fd403d2550384c988fb9b56dd1338a07f358f43e740089809d92"
+    },
+    {
+      "frame_index": 247,
+      "simulation_time": 1235.0,
+      "video_start_seconds": 44.166666666666664,
+      "camera": "city",
+      "native_arrived": 903,
+      "native_active": 537,
+      "screenshot_sha256": "c76b5d7326600f6812f752e9483f7cacfa671a7afdddf5e8056a7395261e5ccb"
+    },
+    {
+      "frame_index": 248,
+      "simulation_time": 1240.0,
+      "video_start_seconds": 44.333333333333336,
+      "camera": "city",
+      "native_arrived": 908,
+      "native_active": 532,
+      "screenshot_sha256": "87c5e7635f0fc458b8911cc1414a88fbaeb91319307bbdd8df627f7e76856d5b"
+    },
+    {
+      "frame_index": 249,
+      "simulation_time": 1245.0,
+      "video_start_seconds": 44.5,
+      "camera": "city",
+      "native_arrived": 915,
+      "native_active": 525,
+      "screenshot_sha256": "63657df0e0cabbf30093a08b6a6185f4112139966d4daf15d993ebd24796496c"
+    },
+    {
+      "frame_index": 250,
+      "simulation_time": 1250.0,
+      "video_start_seconds": 44.666666666666664,
+      "camera": "city",
+      "native_arrived": 918,
+      "native_active": 522,
+      "screenshot_sha256": "48e4237eb997dd0a1fd3f0df9a9d3253967f86520725aeb5d1e0eee2bdbac1c8"
+    },
+    {
+      "frame_index": 251,
+      "simulation_time": 1255.0,
+      "video_start_seconds": 44.833333333333336,
+      "camera": "city",
+      "native_arrived": 922,
+      "native_active": 518,
+      "screenshot_sha256": "37f7fc89ac1fcfe7bf871a1a0a04d302b998a62269d99d0dacefdc5461a5a3fc"
+    },
+    {
+      "frame_index": 252,
+      "simulation_time": 1260.0,
+      "video_start_seconds": 45.0,
+      "camera": "city",
+      "native_arrived": 927,
+      "native_active": 513,
+      "screenshot_sha256": "6bdf106051f820c0f9c84dfb40b5bce67a6d278fb660290df6dd8d2706a10a06"
+    },
+    {
+      "frame_index": 253,
+      "simulation_time": 1265.0,
+      "video_start_seconds": 45.166666666666664,
+      "camera": "city",
+      "native_arrived": 932,
+      "native_active": 508,
+      "screenshot_sha256": "3eee43fdd6ead365845144cfc7e49570e26842f76b7ef9733a2558dd915700fe"
+    },
+    {
+      "frame_index": 254,
+      "simulation_time": 1270.0,
+      "video_start_seconds": 45.333333333333336,
+      "camera": "city",
+      "native_arrived": 936,
+      "native_active": 504,
+      "screenshot_sha256": "a3c66f207fda3f7ebccb66702eb047dd7c0596abe03ba8d9b3bc4ba9b274f8ec"
+    },
+    {
+      "frame_index": 255,
+      "simulation_time": 1275.0,
+      "video_start_seconds": 45.5,
+      "camera": "city",
+      "native_arrived": 943,
+      "native_active": 497,
+      "screenshot_sha256": "2ddf62d46d1ce563980a0869b372c5c7fb62e64288eb94bf7b380ffae04749f4"
+    },
+    {
+      "frame_index": 256,
+      "simulation_time": 1280.0,
+      "video_start_seconds": 45.666666666666664,
+      "camera": "city",
+      "native_arrived": 948,
+      "native_active": 492,
+      "screenshot_sha256": "85f0000528bc52bd796dc401b19daad44cebde6373c879e825c4214947254559"
+    },
+    {
+      "frame_index": 257,
+      "simulation_time": 1285.0,
+      "video_start_seconds": 45.833333333333336,
+      "camera": "city",
+      "native_arrived": 953,
+      "native_active": 487,
+      "screenshot_sha256": "821cb7b46c2b45cd081579ce9337a21128485846098f4f1acc6adfe0043d39c8"
+    },
+    {
+      "frame_index": 258,
+      "simulation_time": 1290.0,
+      "video_start_seconds": 46.0,
+      "camera": "city",
+      "native_arrived": 959,
+      "native_active": 481,
+      "screenshot_sha256": "39785803ba3f19b48d60d9397b2ef736a52106ee3fef2bef6d244524950f5cdd"
+    },
+    {
+      "frame_index": 259,
+      "simulation_time": 1295.0,
+      "video_start_seconds": 46.166666666666664,
+      "camera": "city",
+      "native_arrived": 960,
+      "native_active": 480,
+      "screenshot_sha256": "4c5dbeb18aab7a5bc886ea50446f23c7848355991bddbfd78eda338ec351b27b"
+    },
+    {
+      "frame_index": 260,
+      "simulation_time": 1300.0,
+      "video_start_seconds": 46.333333333333336,
+      "camera": "city",
+      "native_arrived": 967,
+      "native_active": 473,
+      "screenshot_sha256": "e562dcb1633ead599c3043b2a68a03d45dd0867430b11b37b548d2347fabb8f2"
+    },
+    {
+      "frame_index": 261,
+      "simulation_time": 1305.0,
+      "video_start_seconds": 46.5,
+      "camera": "city",
+      "native_arrived": 973,
+      "native_active": 467,
+      "screenshot_sha256": "c2eeb5248a793444f357ab029fa6ec206d65a3490e13c3c5aa2210f22e988432"
+    },
+    {
+      "frame_index": 262,
+      "simulation_time": 1310.0,
+      "video_start_seconds": 46.666666666666664,
+      "camera": "city",
+      "native_arrived": 981,
+      "native_active": 459,
+      "screenshot_sha256": "67289059a6d0c311e731ec508ae46bcf56b253a8bf04ec8d31a87d2973fcc526"
+    },
+    {
+      "frame_index": 263,
+      "simulation_time": 1315.0,
+      "video_start_seconds": 46.833333333333336,
+      "camera": "city",
+      "native_arrived": 983,
+      "native_active": 457,
+      "screenshot_sha256": "c66539ffa98a0f384896212f5c370058a695c3513bb9fc948abd30745eb31d21"
+    },
+    {
+      "frame_index": 264,
+      "simulation_time": 1320.0,
+      "video_start_seconds": 47.0,
+      "camera": "city",
+      "native_arrived": 987,
+      "native_active": 453,
+      "screenshot_sha256": "d7220ba44bb5462ec050b81ad07bf4908124a51298f38bcff18e217386224ee2"
+    },
+    {
+      "frame_index": 265,
+      "simulation_time": 1325.0,
+      "video_start_seconds": 47.166666666666664,
+      "camera": "city",
+      "native_arrived": 994,
+      "native_active": 446,
+      "screenshot_sha256": "f5243b8951ec61c65710b78e377bd0a2bcaa77aa1d0d23234d23d2291ccfa8eb"
+    },
+    {
+      "frame_index": 266,
+      "simulation_time": 1330.0,
+      "video_start_seconds": 47.333333333333336,
+      "camera": "city",
+      "native_arrived": 999,
+      "native_active": 441,
+      "screenshot_sha256": "86bf1961e43a670b0c18eb5b426352d169854ca7bf331056058a5eb7ccb8bba7"
+    },
+    {
+      "frame_index": 267,
+      "simulation_time": 1335.0,
+      "video_start_seconds": 47.5,
+      "camera": "city",
+      "native_arrived": 1002,
+      "native_active": 438,
+      "screenshot_sha256": "f08767805f0e12d434376239554fe141fb617828eba0bcba493ed75ff42b67be"
+    },
+    {
+      "frame_index": 268,
+      "simulation_time": 1340.0,
+      "video_start_seconds": 47.666666666666664,
+      "camera": "city",
+      "native_arrived": 1009,
+      "native_active": 431,
+      "screenshot_sha256": "1880602fc4f9689141d0e04941c22800b4df90b7efa9ad3af14bc38796ad1deb"
+    },
+    {
+      "frame_index": 269,
+      "simulation_time": 1345.0,
+      "video_start_seconds": 47.833333333333336,
+      "camera": "city",
+      "native_arrived": 1015,
+      "native_active": 425,
+      "screenshot_sha256": "49c040a571e734f2df6ae5738be5cef0fa0e7fda55807a9764fc15dc4a71070a"
+    },
+    {
+      "frame_index": 270,
+      "simulation_time": 1350.0,
+      "video_start_seconds": 48.0,
+      "camera": "city",
+      "native_arrived": 1017,
+      "native_active": 423,
+      "screenshot_sha256": "e383b4a3059f0ea31137c036eae16a26a92b446a8d4ef0c74b2e6843ef6c0934"
+    },
+    {
+      "frame_index": 271,
+      "simulation_time": 1355.0,
+      "video_start_seconds": 48.166666666666664,
+      "camera": "city",
+      "native_arrived": 1022,
+      "native_active": 418,
+      "screenshot_sha256": "0f24e9cbd00687b7c54531000d58cbc1f0331b4b2265c04cce30123eec497bc7"
+    },
+    {
+      "frame_index": 272,
+      "simulation_time": 1360.0,
+      "video_start_seconds": 48.333333333333336,
+      "camera": "city",
+      "native_arrived": 1029,
+      "native_active": 411,
+      "screenshot_sha256": "9e7046f384bd211d04c99efda12f00101991d7d18373a816c035c71393519e89"
+    },
+    {
+      "frame_index": 273,
+      "simulation_time": 1365.0,
+      "video_start_seconds": 48.5,
+      "camera": "city",
+      "native_arrived": 1032,
+      "native_active": 408,
+      "screenshot_sha256": "b6d9d5c64f8b98f84871d7dd2115addee1f85151f053f7bea027d987794ec417"
+    },
+    {
+      "frame_index": 274,
+      "simulation_time": 1370.0,
+      "video_start_seconds": 48.666666666666664,
+      "camera": "city",
+      "native_arrived": 1035,
+      "native_active": 405,
+      "screenshot_sha256": "e9adec07f4da314c7a71e828dff6a10ccc7b360a00d45bd7f380974dd7279f3b"
+    },
+    {
+      "frame_index": 275,
+      "simulation_time": 1375.0,
+      "video_start_seconds": 48.833333333333336,
+      "camera": "city",
+      "native_arrived": 1043,
+      "native_active": 397,
+      "screenshot_sha256": "2dc679043bd98f0a35baaf7ca5839434efd16aead5ff7078c7ee960e0176d777"
+    },
+    {
+      "frame_index": 276,
+      "simulation_time": 1380.0,
+      "video_start_seconds": 49.0,
+      "camera": "city",
+      "native_arrived": 1046,
+      "native_active": 394,
+      "screenshot_sha256": "721418545cf7bbdfda5902026d0d8f0c6bfb75e8a797d32c860d1ba449be0b7b"
+    },
+    {
+      "frame_index": 277,
+      "simulation_time": 1385.0,
+      "video_start_seconds": 49.166666666666664,
+      "camera": "city",
+      "native_arrived": 1052,
+      "native_active": 388,
+      "screenshot_sha256": "0f0331e558876db41664f9dbc928012bd8209b14537887ca62f9de14b1b6961a"
+    },
+    {
+      "frame_index": 278,
+      "simulation_time": 1390.0,
+      "video_start_seconds": 49.333333333333336,
+      "camera": "city",
+      "native_arrived": 1058,
+      "native_active": 382,
+      "screenshot_sha256": "d4e06a046a893dcf2425db2e70cd4525b9590d4a170e8ba4418a4ef9134d5054"
+    },
+    {
+      "frame_index": 279,
+      "simulation_time": 1395.0,
+      "video_start_seconds": 49.5,
+      "camera": "city",
+      "native_arrived": 1063,
+      "native_active": 377,
+      "screenshot_sha256": "3f9e3b037ffa4d3202783d14eee2a7012cc42c713d1b5db7d08e414ff5f89a29"
+    },
+    {
+      "frame_index": 280,
+      "simulation_time": 1400.0,
+      "video_start_seconds": 49.666666666666664,
+      "camera": "city",
+      "native_arrived": 1067,
+      "native_active": 373,
+      "screenshot_sha256": "d79148d78029a8ecd1b0e255dce3955fef0d760df3fe4ac3d9382a40eafd9f5d"
+    },
+    {
+      "frame_index": 281,
+      "simulation_time": 1405.0,
+      "video_start_seconds": 49.833333333333336,
+      "camera": "city",
+      "native_arrived": 1070,
+      "native_active": 370,
+      "screenshot_sha256": "1c1263d7a2bd00c4c877581dcb0ac7849cc3960919c44de41c7f6816de6edf14"
+    },
+    {
+      "frame_index": 282,
+      "simulation_time": 1410.0,
+      "video_start_seconds": 50.0,
+      "camera": "city",
+      "native_arrived": 1073,
+      "native_active": 367,
+      "screenshot_sha256": "bf2e45018a293176ed20779e79c6e7b7222457115881852b75a78778590abe39"
+    },
+    {
+      "frame_index": 283,
+      "simulation_time": 1415.0,
+      "video_start_seconds": 50.166666666666664,
+      "camera": "city",
+      "native_arrived": 1081,
+      "native_active": 359,
+      "screenshot_sha256": "4f4580dc80bd44b7deeb788bef8b79909c8709aca570da764b6e7b19d2741fe3"
+    },
+    {
+      "frame_index": 284,
+      "simulation_time": 1420.0,
+      "video_start_seconds": 50.333333333333336,
+      "camera": "city",
+      "native_arrived": 1089,
+      "native_active": 351,
+      "screenshot_sha256": "88bd98943c08a01702a07942fb6c39c77d3e050803cc51dadf32aa74475174ac"
+    },
+    {
+      "frame_index": 285,
+      "simulation_time": 1425.0,
+      "video_start_seconds": 50.5,
+      "camera": "city",
+      "native_arrived": 1096,
+      "native_active": 344,
+      "screenshot_sha256": "eb317dc1a91e0d46e433362c3e74845464f7b75eee7878052b9143db9df90e36"
+    },
+    {
+      "frame_index": 286,
+      "simulation_time": 1430.0,
+      "video_start_seconds": 50.666666666666664,
+      "camera": "city",
+      "native_arrived": 1099,
+      "native_active": 341,
+      "screenshot_sha256": "9d245b2ac00c9b4b0350596ba4ba6d59915ddd7b20f10c74799540940debd616"
+    },
+    {
+      "frame_index": 287,
+      "simulation_time": 1435.0,
+      "video_start_seconds": 50.833333333333336,
+      "camera": "city",
+      "native_arrived": 1100,
+      "native_active": 340,
+      "screenshot_sha256": "55a4c867c649d385c461ea8097c0c876da0eb91054d7e5c84f46b8b35202e973"
+    },
+    {
+      "frame_index": 288,
+      "simulation_time": 1440.0,
+      "video_start_seconds": 51.0,
+      "camera": "city",
+      "native_arrived": 1110,
+      "native_active": 330,
+      "screenshot_sha256": "52d23b8eb2bf2b6e1b91482cf88d1aa336dd36335623850f90ac41ad814a2a7a"
+    },
+    {
+      "frame_index": 289,
+      "simulation_time": 1445.0,
+      "video_start_seconds": 51.166666666666664,
+      "camera": "city",
+      "native_arrived": 1112,
+      "native_active": 328,
+      "screenshot_sha256": "81334aa67ed4d44171b71f3f1779fa58dcf240284c02d3ca4e6adedaa7d1e44d"
+    },
+    {
+      "frame_index": 290,
+      "simulation_time": 1450.0,
+      "video_start_seconds": 51.333333333333336,
+      "camera": "city",
+      "native_arrived": 1121,
+      "native_active": 319,
+      "screenshot_sha256": "8e0b24a395e44fa6a1c518be1f2ec7565febc1a78a7f76a18b2986556e748213"
+    },
+    {
+      "frame_index": 291,
+      "simulation_time": 1455.0,
+      "video_start_seconds": 51.5,
+      "camera": "city",
+      "native_arrived": 1125,
+      "native_active": 315,
+      "screenshot_sha256": "5c79a24f9a7d232f17c63e3e12b546f245ca0772224d1f93154c11e2a2b1cba0"
+    },
+    {
+      "frame_index": 292,
+      "simulation_time": 1460.0,
+      "video_start_seconds": 51.666666666666664,
+      "camera": "city",
+      "native_arrived": 1127,
+      "native_active": 313,
+      "screenshot_sha256": "5874c580f0046554ecffbab39090f12a13c981394c47d1a7e8358047771bd0a7"
+    },
+    {
+      "frame_index": 293,
+      "simulation_time": 1465.0,
+      "video_start_seconds": 51.833333333333336,
+      "camera": "city",
+      "native_arrived": 1134,
+      "native_active": 306,
+      "screenshot_sha256": "c175ce4bed1a0182f233cf68796f68d3f1cf5f5e2eaf982bb7a457e95d12abd3"
+    },
+    {
+      "frame_index": 294,
+      "simulation_time": 1470.0,
+      "video_start_seconds": 52.0,
+      "camera": "city",
+      "native_arrived": 1139,
+      "native_active": 301,
+      "screenshot_sha256": "6116d3fb71826077783759f079c1d95a3ac0655ee92a379c2738aa4e44730855"
+    },
+    {
+      "frame_index": 295,
+      "simulation_time": 1475.0,
+      "video_start_seconds": 52.166666666666664,
+      "camera": "city",
+      "native_arrived": 1143,
+      "native_active": 297,
+      "screenshot_sha256": "5df8066f581b219bf65380a654764c6b85a6e6d9527a77d9f6f9b60baa01dfc8"
+    },
+    {
+      "frame_index": 296,
+      "simulation_time": 1480.0,
+      "video_start_seconds": 52.333333333333336,
+      "camera": "city",
+      "native_arrived": 1145,
+      "native_active": 295,
+      "screenshot_sha256": "9de6d679781f2c2ece321cc811dfc93bfff850ef0ea331794653c9ba1d59fa2d"
+    },
+    {
+      "frame_index": 297,
+      "simulation_time": 1485.0,
+      "video_start_seconds": 52.5,
+      "camera": "city",
+      "native_arrived": 1149,
+      "native_active": 291,
+      "screenshot_sha256": "5985fb596356f5ab0ba88a032944c1517d3ff37fb58b51f7490ad9206d52c810"
+    },
+    {
+      "frame_index": 298,
+      "simulation_time": 1490.0,
+      "video_start_seconds": 52.666666666666664,
+      "camera": "city",
+      "native_arrived": 1157,
+      "native_active": 283,
+      "screenshot_sha256": "97a205a3bcc0a3ff720e2218b35a533e8f7b6575addb74da0bf15d3f306ef7df"
+    },
+    {
+      "frame_index": 299,
+      "simulation_time": 1495.0,
+      "video_start_seconds": 52.833333333333336,
+      "camera": "city",
+      "native_arrived": 1161,
+      "native_active": 279,
+      "screenshot_sha256": "1b2eb1f0e9147671a264806ffd839376dd9e731709960afb320ca7dcfebe418b"
+    },
+    {
+      "frame_index": 300,
+      "simulation_time": 1500.0,
+      "video_start_seconds": 53.0,
+      "camera": "city",
+      "native_arrived": 1163,
+      "native_active": 277,
+      "screenshot_sha256": "b2fc923056bb2c545e0b448c70fb530e6e0468834ef4b4a7d863fd94c05b7c68"
+    },
+    {
+      "frame_index": 301,
+      "simulation_time": 1505.0,
+      "video_start_seconds": 53.166666666666664,
+      "camera": "city",
+      "native_arrived": 1168,
+      "native_active": 272,
+      "screenshot_sha256": "c1d1e9f7826d0d3b9e957b82b6a6bd06aab34e253c5bca8bb07f51144608731d"
+    },
+    {
+      "frame_index": 302,
+      "simulation_time": 1510.0,
+      "video_start_seconds": 53.333333333333336,
+      "camera": "city",
+      "native_arrived": 1172,
+      "native_active": 268,
+      "screenshot_sha256": "f2ded93d75634d7e7ef68cd8432a62364dabe4c8167fc61baaedc9962ef7b3a0"
+    },
+    {
+      "frame_index": 303,
+      "simulation_time": 1515.0,
+      "video_start_seconds": 53.5,
+      "camera": "city",
+      "native_arrived": 1176,
+      "native_active": 264,
+      "screenshot_sha256": "ce489c20ba23cfe312fdabd384e01eb542ab1fa29f550ffbe5e26564a01f51a6"
+    },
+    {
+      "frame_index": 304,
+      "simulation_time": 1520.0,
+      "video_start_seconds": 53.666666666666664,
+      "camera": "city",
+      "native_arrived": 1179,
+      "native_active": 261,
+      "screenshot_sha256": "aedebd125f83f72a03cceaec11e2607c59c944dbf4e4721bf2a8311aa8ce8ed9"
+    },
+    {
+      "frame_index": 305,
+      "simulation_time": 1525.0,
+      "video_start_seconds": 53.833333333333336,
+      "camera": "city",
+      "native_arrived": 1184,
+      "native_active": 256,
+      "screenshot_sha256": "8009d0535434e18651c3956aa7014365a834d3e9b25cf37facb36090ad4d4ead"
+    },
+    {
+      "frame_index": 306,
+      "simulation_time": 1530.0,
+      "video_start_seconds": 54.0,
+      "camera": "city",
+      "native_arrived": 1187,
+      "native_active": 253,
+      "screenshot_sha256": "1c940441f9d7c9da7cbbbcfbae125b01e8bd94213f2cb405e21cc7b3547ad83f"
+    },
+    {
+      "frame_index": 307,
+      "simulation_time": 1535.0,
+      "video_start_seconds": 54.166666666666664,
+      "camera": "city",
+      "native_arrived": 1193,
+      "native_active": 247,
+      "screenshot_sha256": "645a86880a9a64b06da9c1964fb64c6ff07b2a6ec78c446432ec50b07d4087f0"
+    },
+    {
+      "frame_index": 308,
+      "simulation_time": 1540.0,
+      "video_start_seconds": 54.333333333333336,
+      "camera": "city",
+      "native_arrived": 1194,
+      "native_active": 246,
+      "screenshot_sha256": "ba94687e7f0ba5246d79356437305da529f43f68c6e0e9f9f3c5c5b873a65fe8"
+    },
+    {
+      "frame_index": 309,
+      "simulation_time": 1545.0,
+      "video_start_seconds": 54.5,
+      "camera": "city",
+      "native_arrived": 1197,
+      "native_active": 243,
+      "screenshot_sha256": "6373b54b4e9f07b9e95a3c41f7501adc6f82e63cece3f9e26c7daa1072b20e48"
+    },
+    {
+      "frame_index": 310,
+      "simulation_time": 1550.0,
+      "video_start_seconds": 54.666666666666664,
+      "camera": "city",
+      "native_arrived": 1203,
+      "native_active": 237,
+      "screenshot_sha256": "d7f3283817ca3132beb9bec4ec3c918c898b0c05335d6a3e6e0289b16bc13fdf"
+    },
+    {
+      "frame_index": 311,
+      "simulation_time": 1555.0,
+      "video_start_seconds": 54.833333333333336,
+      "camera": "city",
+      "native_arrived": 1204,
+      "native_active": 236,
+      "screenshot_sha256": "d00168de53da5284ea203358cb22d8aab3dc13924b40d500e21861d79d74f51c"
+    },
+    {
+      "frame_index": 312,
+      "simulation_time": 1560.0,
+      "video_start_seconds": 55.0,
+      "camera": "city",
+      "native_arrived": 1209,
+      "native_active": 231,
+      "screenshot_sha256": "f99ed9838f9bd8335233274e2dd1f278b800c1fdb278a7e896d89485313aca40"
+    },
+    {
+      "frame_index": 313,
+      "simulation_time": 1565.0,
+      "video_start_seconds": 55.166666666666664,
+      "camera": "city",
+      "native_arrived": 1214,
+      "native_active": 226,
+      "screenshot_sha256": "b9d7f07ff3720b1cfc5ad1d21ef3fa13616fbe3a085f221e6c78af7e7d02f2a0"
+    },
+    {
+      "frame_index": 314,
+      "simulation_time": 1570.0,
+      "video_start_seconds": 55.333333333333336,
+      "camera": "city",
+      "native_arrived": 1219,
+      "native_active": 221,
+      "screenshot_sha256": "71b7d25c5ad62b2f0b3f1d5b397d887f75254559e04b9063de12873675662cea"
+    },
+    {
+      "frame_index": 315,
+      "simulation_time": 1575.0,
+      "video_start_seconds": 55.5,
+      "camera": "city",
+      "native_arrived": 1224,
+      "native_active": 216,
+      "screenshot_sha256": "11d6d7ce6f5bca82fd00df4ba4cf42e704e27c30be3b225b73b08d57d2eda3c5"
+    },
+    {
+      "frame_index": 316,
+      "simulation_time": 1580.0,
+      "video_start_seconds": 55.666666666666664,
+      "camera": "city",
+      "native_arrived": 1230,
+      "native_active": 210,
+      "screenshot_sha256": "b60f10b0b7bb76f8c7c8fa8b94573537a9e0e96631d6c503c85a91e0b471b6ff"
+    },
+    {
+      "frame_index": 317,
+      "simulation_time": 1585.0,
+      "video_start_seconds": 55.833333333333336,
+      "camera": "city",
+      "native_arrived": 1237,
+      "native_active": 203,
+      "screenshot_sha256": "d91392a35b16ee208ad5fc0ba4454ca471ec396b110bb1bd2bf3d23e8bb19b76"
+    },
+    {
+      "frame_index": 318,
+      "simulation_time": 1590.0,
+      "video_start_seconds": 56.0,
+      "camera": "city",
+      "native_arrived": 1242,
+      "native_active": 198,
+      "screenshot_sha256": "9c17d059709b0a08351dfb4bd14641023bfb556397c32301a9ae74ffef58bbac"
+    },
+    {
+      "frame_index": 319,
+      "simulation_time": 1595.0,
+      "video_start_seconds": 56.166666666666664,
+      "camera": "city",
+      "native_arrived": 1245,
+      "native_active": 195,
+      "screenshot_sha256": "d8929968506bd27101982ec19175d231ac77ad716c0af5ad1f463cc80eb9c902"
+    },
+    {
+      "frame_index": 320,
+      "simulation_time": 1600.0,
+      "video_start_seconds": 56.333333333333336,
+      "camera": "city",
+      "native_arrived": 1247,
+      "native_active": 193,
+      "screenshot_sha256": "b670377649041d52fa21b769e41f59a71c92ef039a7b09d4088253f581d04005"
+    },
+    {
+      "frame_index": 321,
+      "simulation_time": 1605.0,
+      "video_start_seconds": 56.5,
+      "camera": "city",
+      "native_arrived": 1251,
+      "native_active": 189,
+      "screenshot_sha256": "330d8b47800dac5aa5fcd97772401fcd402030c2c0d93e797d0dde57bac387ed"
+    },
+    {
+      "frame_index": 322,
+      "simulation_time": 1610.0,
+      "video_start_seconds": 56.666666666666664,
+      "camera": "city",
+      "native_arrived": 1254,
+      "native_active": 186,
+      "screenshot_sha256": "f2b2299200ccd87fc46f532f97480a867b6da758b6f8631664a1644ad74d9a92"
+    },
+    {
+      "frame_index": 323,
+      "simulation_time": 1615.0,
+      "video_start_seconds": 56.833333333333336,
+      "camera": "city",
+      "native_arrived": 1256,
+      "native_active": 184,
+      "screenshot_sha256": "2a73513dfcd420fb6cab6748fef9bf59cf7701897fb1c93db1e10781cc96d70d"
+    },
+    {
+      "frame_index": 324,
+      "simulation_time": 1620.0,
+      "video_start_seconds": 57.0,
+      "camera": "city",
+      "native_arrived": 1259,
+      "native_active": 181,
+      "screenshot_sha256": "20ed9f129e202b00f48bc1d979477081f706a70a605e158d43de2b899f7f16d8"
+    },
+    {
+      "frame_index": 325,
+      "simulation_time": 1625.0,
+      "video_start_seconds": 57.166666666666664,
+      "camera": "city",
+      "native_arrived": 1264,
+      "native_active": 176,
+      "screenshot_sha256": "56d8d74eb31a68f34aeef13f6b4bdad5edb9788c483d44e5eb85067140c4ed9d"
+    },
+    {
+      "frame_index": 326,
+      "simulation_time": 1630.0,
+      "video_start_seconds": 57.333333333333336,
+      "camera": "city",
+      "native_arrived": 1272,
+      "native_active": 168,
+      "screenshot_sha256": "0ea5ca5594c309388999b494716939a7ee2f51e1aafc0bcd364550469b1fbb77"
+    },
+    {
+      "frame_index": 327,
+      "simulation_time": 1635.0,
+      "video_start_seconds": 57.5,
+      "camera": "city",
+      "native_arrived": 1276,
+      "native_active": 164,
+      "screenshot_sha256": "41fb6f6b0154482c766a070230590a5697d875943be1a85cb61b5723b4be2138"
+    },
+    {
+      "frame_index": 328,
+      "simulation_time": 1640.0,
+      "video_start_seconds": 57.666666666666664,
+      "camera": "city",
+      "native_arrived": 1279,
+      "native_active": 161,
+      "screenshot_sha256": "da3d416072c7c55d86befd3d52a2d956a6a3a70fd58c93f232655d87392882b0"
+    },
+    {
+      "frame_index": 329,
+      "simulation_time": 1645.0,
+      "video_start_seconds": 57.833333333333336,
+      "camera": "city",
+      "native_arrived": 1283,
+      "native_active": 157,
+      "screenshot_sha256": "07e83ec72ccf0ed19981c77f666bb7e0941cdd6613b067c33fc07bb38b408253"
+    },
+    {
+      "frame_index": 330,
+      "simulation_time": 1650.0,
+      "video_start_seconds": 58.0,
+      "camera": "city",
+      "native_arrived": 1285,
+      "native_active": 155,
+      "screenshot_sha256": "b6ce939b323acbda6ee95391a4e716a938c57642054e2feb84386dcc90c2d65d"
+    },
+    {
+      "frame_index": 331,
+      "simulation_time": 1655.0,
+      "video_start_seconds": 58.166666666666664,
+      "camera": "city",
+      "native_arrived": 1287,
+      "native_active": 153,
+      "screenshot_sha256": "ac4db1c10169cd8a76c8733d957bb3d2470cf9b59b5480458c0d56c3f526097d"
+    },
+    {
+      "frame_index": 332,
+      "simulation_time": 1660.0,
+      "video_start_seconds": 58.333333333333336,
+      "camera": "city",
+      "native_arrived": 1290,
+      "native_active": 150,
+      "screenshot_sha256": "50f2a986a88feff62c8e6c0aec620739b9fd81cd20fec26eca3ddb8c6fa42c4d"
+    },
+    {
+      "frame_index": 333,
+      "simulation_time": 1665.0,
+      "video_start_seconds": 58.5,
+      "camera": "city",
+      "native_arrived": 1295,
+      "native_active": 145,
+      "screenshot_sha256": "28824b623dbd1c3dfc29404fb892efe9548a53642a7d2fec020c9229b2c552c2"
+    },
+    {
+      "frame_index": 334,
+      "simulation_time": 1670.0,
+      "video_start_seconds": 58.666666666666664,
+      "camera": "city",
+      "native_arrived": 1299,
+      "native_active": 141,
+      "screenshot_sha256": "773e3299869ff4474c1fffab24059a12465c22e835137e5d055167c9cc2aacd1"
+    },
+    {
+      "frame_index": 335,
+      "simulation_time": 1675.0,
+      "video_start_seconds": 58.833333333333336,
+      "camera": "city",
+      "native_arrived": 1303,
+      "native_active": 137,
+      "screenshot_sha256": "6f3627b79d586817715a0e1d0a2b38a4b301e9a4bc5553ff228ef5a54dc420ea"
+    },
+    {
+      "frame_index": 336,
+      "simulation_time": 1680.0,
+      "video_start_seconds": 59.0,
+      "camera": "city",
+      "native_arrived": 1306,
+      "native_active": 134,
+      "screenshot_sha256": "8d7fd4f9b115d124620e5e7af1722f06cb0a7199a0dfc75e74f65852ea457e04"
+    },
+    {
+      "frame_index": 337,
+      "simulation_time": 1685.0,
+      "video_start_seconds": 59.166666666666664,
+      "camera": "city",
+      "native_arrived": 1309,
+      "native_active": 131,
+      "screenshot_sha256": "9b0d57f66bb4bbb8fe8694adf508f64852c11240210c6595b6269cc2c3d7c5b2"
+    },
+    {
+      "frame_index": 338,
+      "simulation_time": 1690.0,
+      "video_start_seconds": 59.333333333333336,
+      "camera": "city",
+      "native_arrived": 1316,
+      "native_active": 124,
+      "screenshot_sha256": "8bcfc5a21feb063c42d25baa7a2974eddf827522799b94984674903f9e226215"
+    },
+    {
+      "frame_index": 339,
+      "simulation_time": 1695.0,
+      "video_start_seconds": 59.5,
+      "camera": "city",
+      "native_arrived": 1320,
+      "native_active": 120,
+      "screenshot_sha256": "b02352a984f0caecf5d54c1dbc257f1157cdaca5e5155386ff70e26af96d7381"
+    },
+    {
+      "frame_index": 340,
+      "simulation_time": 1700.0,
+      "video_start_seconds": 59.666666666666664,
+      "camera": "city",
+      "native_arrived": 1323,
+      "native_active": 117,
+      "screenshot_sha256": "04827c6d72bfccc37d3b0466e0a0a4d633367f2398c3e39f7cf4b217a9ae947a"
+    },
+    {
+      "frame_index": 341,
+      "simulation_time": 1705.0,
+      "video_start_seconds": 59.833333333333336,
+      "camera": "city",
+      "native_arrived": 1326,
+      "native_active": 114,
+      "screenshot_sha256": "c920e470e632be03f1942eeb80d6cda44722d5ba4ae2dcc12a6c8b72dda6a20d"
+    },
+    {
+      "frame_index": 342,
+      "simulation_time": 1710.0,
+      "video_start_seconds": 60.0,
+      "camera": "city",
+      "native_arrived": 1328,
+      "native_active": 112,
+      "screenshot_sha256": "436b3900dc92c33fa4f600278ba7c5fb9b611cbd7e88ffeee3677fc49c1376f2"
+    },
+    {
+      "frame_index": 343,
+      "simulation_time": 1715.0,
+      "video_start_seconds": 60.166666666666664,
+      "camera": "city",
+      "native_arrived": 1332,
+      "native_active": 108,
+      "screenshot_sha256": "e13d90643e3ecfa8d0c140331758e50347e22bcaf7479bd3c3fe90c5cd6a6dfd"
+    },
+    {
+      "frame_index": 344,
+      "simulation_time": 1720.0,
+      "video_start_seconds": 60.333333333333336,
+      "camera": "city",
+      "native_arrived": 1337,
+      "native_active": 103,
+      "screenshot_sha256": "1bcab9d805645740cf268f4da46abfb6550a045efc4a02a5beb34bb029fa91fb"
+    },
+    {
+      "frame_index": 345,
+      "simulation_time": 1725.0,
+      "video_start_seconds": 60.5,
+      "camera": "city",
+      "native_arrived": 1340,
+      "native_active": 100,
+      "screenshot_sha256": "16a613c327d10c0eb32ec37cd9021cbca5e1705eb506a739f8d6d044d4910c8e"
+    },
+    {
+      "frame_index": 346,
+      "simulation_time": 1730.0,
+      "video_start_seconds": 60.666666666666664,
+      "camera": "city",
+      "native_arrived": 1342,
+      "native_active": 98,
+      "screenshot_sha256": "59c757c060298eb41035fd81d9dc1fc998e4aee78283d56c02605344bd581061"
+    },
+    {
+      "frame_index": 347,
+      "simulation_time": 1735.0,
+      "video_start_seconds": 60.833333333333336,
+      "camera": "city",
+      "native_arrived": 1347,
+      "native_active": 93,
+      "screenshot_sha256": "c9b8c94f3024fb7ce86d1e9d165b571f756df39670c542f6421a7f0a3542968f"
+    },
+    {
+      "frame_index": 348,
+      "simulation_time": 1740.0,
+      "video_start_seconds": 61.0,
+      "camera": "city",
+      "native_arrived": 1347,
+      "native_active": 93,
+      "screenshot_sha256": "be1140804dd62a3b6093ab6235567ad4b7f728ac615010634b4a87a7c59b9a9c"
+    },
+    {
+      "frame_index": 349,
+      "simulation_time": 1745.0,
+      "video_start_seconds": 61.166666666666664,
+      "camera": "city",
+      "native_arrived": 1351,
+      "native_active": 89,
+      "screenshot_sha256": "9e7200c77d2bf2ef856c562d056da4597e84fc7f058ef175fdec294d8f964e73"
+    },
+    {
+      "frame_index": 350,
+      "simulation_time": 1750.0,
+      "video_start_seconds": 61.333333333333336,
+      "camera": "city",
+      "native_arrived": 1356,
+      "native_active": 84,
+      "screenshot_sha256": "649d72311a75e9655c0f36b4839297394753443602e4e535eb20a238474d4a44"
+    },
+    {
+      "frame_index": 351,
+      "simulation_time": 1755.0,
+      "video_start_seconds": 61.5,
+      "camera": "city",
+      "native_arrived": 1358,
+      "native_active": 82,
+      "screenshot_sha256": "fed911e788dc9590959440cbbe9e049fd2fbc7ff13cfa5a4727019a19b14221b"
+    },
+    {
+      "frame_index": 352,
+      "simulation_time": 1760.0,
+      "video_start_seconds": 61.666666666666664,
+      "camera": "city",
+      "native_arrived": 1360,
+      "native_active": 80,
+      "screenshot_sha256": "a65188d24220843dea76b0e047c2268cc63ca51e31a17b16a7e09dd3bf58d72d"
+    },
+    {
+      "frame_index": 353,
+      "simulation_time": 1765.0,
+      "video_start_seconds": 61.833333333333336,
+      "camera": "city",
+      "native_arrived": 1366,
+      "native_active": 74,
+      "screenshot_sha256": "ba7f0cd85f48e0c315cda9ba49f63f35e343a268bf78af7ea9046834004f2067"
+    },
+    {
+      "frame_index": 354,
+      "simulation_time": 1770.0,
+      "video_start_seconds": 62.0,
+      "camera": "city",
+      "native_arrived": 1368,
+      "native_active": 72,
+      "screenshot_sha256": "7ee4be5f8adca8b0360a8b208ba9351a98e0b7759e67645a1856b9ef3e77ee36"
+    },
+    {
+      "frame_index": 355,
+      "simulation_time": 1775.0,
+      "video_start_seconds": 62.166666666666664,
+      "camera": "city",
+      "native_arrived": 1371,
+      "native_active": 69,
+      "screenshot_sha256": "7a982505ca1e5740792aaa98c881a2f9ce1a22ff1fe792a80c7402116b951eb2"
+    },
+    {
+      "frame_index": 356,
+      "simulation_time": 1780.0,
+      "video_start_seconds": 62.333333333333336,
+      "camera": "city",
+      "native_arrived": 1373,
+      "native_active": 67,
+      "screenshot_sha256": "772ec1f199da58e85fee9c9d87fa6743a5857a884e85c1c7de4a63239c6dbf14"
+    },
+    {
+      "frame_index": 357,
+      "simulation_time": 1785.0,
+      "video_start_seconds": 62.5,
+      "camera": "city",
+      "native_arrived": 1377,
+      "native_active": 63,
+      "screenshot_sha256": "6dd29a33f6d14e2284229b439255543c62629d556b45a8eb1a0b9c26220751c5"
+    },
+    {
+      "frame_index": 358,
+      "simulation_time": 1790.0,
+      "video_start_seconds": 62.666666666666664,
+      "camera": "city",
+      "native_arrived": 1380,
+      "native_active": 60,
+      "screenshot_sha256": "18b66d15ab01f84340b1297004287ee82977676e8f284fa64f02c79947845faa"
+    },
+    {
+      "frame_index": 359,
+      "simulation_time": 1795.0,
+      "video_start_seconds": 62.833333333333336,
+      "camera": "city",
+      "native_arrived": 1386,
+      "native_active": 54,
+      "screenshot_sha256": "c8dd2c5932316f0f0ded8a56a30ecf645cf03750541d0af3441f360a90fe138f"
+    },
+    {
+      "frame_index": 360,
+      "simulation_time": 1800.0,
+      "video_start_seconds": 63.0,
+      "camera": "city",
+      "native_arrived": 1387,
+      "native_active": 53,
+      "screenshot_sha256": "ac386af672663ae827bd4be9af220fffd5db8a72e87f22814efd87d687cba907"
+    },
+    {
+      "frame_index": 361,
+      "simulation_time": 1805.0,
+      "video_start_seconds": 63.166666666666664,
+      "camera": "city",
+      "native_arrived": 1390,
+      "native_active": 50,
+      "screenshot_sha256": "caee606f3aa19d12d8848b71e664ce9baa321ecff3bf9a9febf287d8e0fd6661"
+    },
+    {
+      "frame_index": 362,
+      "simulation_time": 1810.0,
+      "video_start_seconds": 63.333333333333336,
+      "camera": "city",
+      "native_arrived": 1391,
+      "native_active": 49,
+      "screenshot_sha256": "290e2708ca85b7ecb7a1904588e0d40f5a215b91ae056bf58eb006110d06a319"
+    },
+    {
+      "frame_index": 363,
+      "simulation_time": 1815.0,
+      "video_start_seconds": 63.5,
+      "camera": "city",
+      "native_arrived": 1393,
+      "native_active": 47,
+      "screenshot_sha256": "b4cbe7304c4756fae8c18f3f3ef29aacfe5fe5ae9a111c9d697994a8c0e40cfe"
+    },
+    {
+      "frame_index": 364,
+      "simulation_time": 1820.0,
+      "video_start_seconds": 63.666666666666664,
+      "camera": "city",
+      "native_arrived": 1396,
+      "native_active": 44,
+      "screenshot_sha256": "a12929281e5f80b37713ab689768afea71621fa1806de83235ea0ba7ac41600b"
+    },
+    {
+      "frame_index": 365,
+      "simulation_time": 1825.0,
+      "video_start_seconds": 63.833333333333336,
+      "camera": "city",
+      "native_arrived": 1400,
+      "native_active": 40,
+      "screenshot_sha256": "24a51ae1971cf5bcc0ce047211ceeca51d6f434dca02f2db31a51d2e5e67f4fa"
+    },
+    {
+      "frame_index": 366,
+      "simulation_time": 1830.0,
+      "video_start_seconds": 64.0,
+      "camera": "city",
+      "native_arrived": 1404,
+      "native_active": 36,
+      "screenshot_sha256": "5c5caab8497a942127b0f27c4e2c466d27782022471f08eeff61af8568d95ab5"
+    },
+    {
+      "frame_index": 367,
+      "simulation_time": 1835.0,
+      "video_start_seconds": 64.16666666666667,
+      "camera": "city",
+      "native_arrived": 1407,
+      "native_active": 33,
+      "screenshot_sha256": "7eaa87da45f99ee770a1ab2cd3722f4efa73538742d504003938ee27c2e3480e"
+    },
+    {
+      "frame_index": 368,
+      "simulation_time": 1840.0,
+      "video_start_seconds": 64.33333333333333,
+      "camera": "city",
+      "native_arrived": 1409,
+      "native_active": 31,
+      "screenshot_sha256": "2d487ea00b4372052717e511dd538bfe986618af259b2d28e0e578b66f47cfd5"
+    },
+    {
+      "frame_index": 369,
+      "simulation_time": 1845.0,
+      "video_start_seconds": 64.5,
+      "camera": "city",
+      "native_arrived": 1412,
+      "native_active": 28,
+      "screenshot_sha256": "65bb0389ee48c8470edb6b5eed1ae5892e12c736ca26dbf1e00aa8dfb082f11c"
+    },
+    {
+      "frame_index": 370,
+      "simulation_time": 1850.0,
+      "video_start_seconds": 64.66666666666667,
+      "camera": "city",
+      "native_arrived": 1414,
+      "native_active": 26,
+      "screenshot_sha256": "5daf8bfcc5610f372c79136b806c8c26ee4246650faf53fd7445cf75ff652954"
+    },
+    {
+      "frame_index": 371,
+      "simulation_time": 1855.0,
+      "video_start_seconds": 64.83333333333333,
+      "camera": "city",
+      "native_arrived": 1417,
+      "native_active": 23,
+      "screenshot_sha256": "3764d5095d79483b2161b0c50ca079ba25a27ea461342d44d2900de1ab040936"
+    },
+    {
+      "frame_index": 372,
+      "simulation_time": 1860.0,
+      "video_start_seconds": 65.0,
+      "camera": "city",
+      "native_arrived": 1421,
+      "native_active": 19,
+      "screenshot_sha256": "9d9018ffecca2c524640a904470a4fac0dc2838b105e66234be14bc9cf1b00c0"
+    },
+    {
+      "frame_index": 373,
+      "simulation_time": 1865.0,
+      "video_start_seconds": 65.16666666666667,
+      "camera": "city",
+      "native_arrived": 1421,
+      "native_active": 19,
+      "screenshot_sha256": "8629d8ef4ad9a62af8d33e2f7f2e449e3d051c6d8365fca3a96ebf38f7ac1304"
+    },
+    {
+      "frame_index": 374,
+      "simulation_time": 1870.0,
+      "video_start_seconds": 65.33333333333333,
+      "camera": "city",
+      "native_arrived": 1423,
+      "native_active": 17,
+      "screenshot_sha256": "bbdba2dab7563cb2c077b481a0a486c28dc6765e6bdc45a7f1a4898560f66e53"
+    },
+    {
+      "frame_index": 375,
+      "simulation_time": 1875.0,
+      "video_start_seconds": 65.5,
+      "camera": "city",
+      "native_arrived": 1425,
+      "native_active": 15,
+      "screenshot_sha256": "c3e697bfcae6baebf18dd35728b2ddadabf7ebae457e5b9bb04d2e7ea7c1fce4"
+    },
+    {
+      "frame_index": 376,
+      "simulation_time": 1880.0,
+      "video_start_seconds": 65.66666666666667,
+      "camera": "city",
+      "native_arrived": 1429,
+      "native_active": 11,
+      "screenshot_sha256": "a4f249500ae588100200873880491687fb9482b9737c55664c1b3bccf270968e"
+    },
+    {
+      "frame_index": 377,
+      "simulation_time": 1885.0,
+      "video_start_seconds": 65.83333333333333,
+      "camera": "city",
+      "native_arrived": 1430,
+      "native_active": 10,
+      "screenshot_sha256": "e7343ec268df462398ab934d879b5f760477568f9bd1d698ee89bb4678e51403"
+    },
+    {
+      "frame_index": 378,
+      "simulation_time": 1890.0,
+      "video_start_seconds": 66.0,
+      "camera": "city",
+      "native_arrived": 1431,
+      "native_active": 9,
+      "screenshot_sha256": "2fe1c719d074e668e063d4dc809ffb55f974e2e2a9332230b5de5dfa0af5b568"
+    },
+    {
+      "frame_index": 379,
+      "simulation_time": 1895.0,
+      "video_start_seconds": 66.16666666666667,
+      "camera": "city",
+      "native_arrived": 1433,
+      "native_active": 7,
+      "screenshot_sha256": "6763571be98a4224ec16da70d1df0790edb97787d3c7d4b03cac38c9d8c03dd1"
+    },
+    {
+      "frame_index": 380,
+      "simulation_time": 1900.0,
+      "video_start_seconds": 66.33333333333333,
+      "camera": "city",
+      "native_arrived": 1435,
+      "native_active": 5,
+      "screenshot_sha256": "6d2f744bd717d3b53dd1c6bd9ded0e1b05895c8e9de88b24d79c53d868694fb7"
+    },
+    {
+      "frame_index": 381,
+      "simulation_time": 1905.0,
+      "video_start_seconds": 66.5,
+      "camera": "city",
+      "native_arrived": 1436,
+      "native_active": 4,
+      "screenshot_sha256": "6b89f49b13d395a6fb579ee91eac34f3ef40a3db196088f9163d07090e9f6e6d"
+    },
+    {
+      "frame_index": 382,
+      "simulation_time": 1910.0,
+      "video_start_seconds": 66.66666666666667,
+      "camera": "city",
+      "native_arrived": 1437,
+      "native_active": 3,
+      "screenshot_sha256": "cb3da24a1b6745acd9ced7da36d7708857e1ef5bc93de7ba281e0110f58ffd91"
+    },
+    {
+      "frame_index": 383,
+      "simulation_time": 1915.0,
+      "video_start_seconds": 66.83333333333333,
+      "camera": "city",
+      "native_arrived": 1437,
+      "native_active": 3,
+      "screenshot_sha256": "a6e00bb9494cce0e49a6bc1cb5a78ef2cde4bca80aeeae228ae1e09400912ee8"
+    },
+    {
+      "frame_index": 384,
+      "simulation_time": 1920.0,
+      "video_start_seconds": 67.0,
+      "camera": "city",
+      "native_arrived": 1438,
+      "native_active": 2,
+      "screenshot_sha256": "4298ab9744b124996b63a487ac9c708b209e1152e1ac455af2ae0a130f80258c"
+    },
+    {
+      "frame_index": 385,
+      "simulation_time": 1924.5,
+      "video_start_seconds": 67.16666666666667,
+      "camera": "city",
+      "native_arrived": 1440,
+      "native_active": 0,
+      "screenshot_sha256": "96c1f5cb892338ad333a4b8f9888e7f094a3c4b8681c3a344249ad1c45f5a995"
+    }
+  ],
+  "metric": {
+    "requested": 1440,
+    "cohort_completed": 1440,
+    "completed_mean_stop_seconds": 191.978,
+    "restricted_mean_elapsed_seconds": 808.678
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "old_source": "0d4035c852052c1f3db71f8a9be781e568f2e6db2f520bbbfc9443fc08ef48ff",
+  "new_source": "39f3a6f70492b8c9b93a8b2273347c99ad86a7467daf9c91f3b01e58bd73d792",
+  "calculation_fingerprint": "59051d4f3c5f523d054cb1c68b49fe2143edd0bb90bfc92b03abc170434b6913",
+  "sole_normalised_assignment": "services/cloud/app.py: max_body_bytes; old 2MB city plan / new16MB",
+  "all_other_calculation_files": "byte identical",
+  "old_completed_retained": 19,
+  "new_run": "20261207-125841-reservation-531200"
+}

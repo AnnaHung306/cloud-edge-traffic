@@ -1,0 +1,4 @@
+-r requirements.txt
+playwright==1.65.3
+ruff==0.17.6
+imageio-ffmpeg==0.6.0

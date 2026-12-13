@@ -1,0 +1,13 @@
+{
+  "run_id": "20261207-185402-fixed-983900",
+  "reference": "20261207-172724-fixed-850500",
+  "same_arrivals": true,
+  "normalized_decision_states_sha256": true,
+  "normalized_vehicle_commands_sha256": true,
+  "normalized_full_snapshots_sha256": true,
+  "raw_payload_hashes_equal": true,
+  "actual_endpoints": [
+    "http://127.0.0.1:8000/control/batch"
+  ],
+  "original_simulation_recomputed": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "source_hash": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "command": ".venv/Scripts/python.exe -B -m unittest discover -s tests -q",
+  "tests": 112,
+  "observed_elapsed_seconds": 18.223,
+  "observed_result": "OK",
+  "recorded_at_utc": "2026-12-08T03:18:46.532033+00:00",
+  "evidence_origin": "Full suite including two durable/idempotent cloud history index regressions; migration lives in deployment files and leaves traffic core source unchanged."
+}

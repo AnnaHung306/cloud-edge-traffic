@@ -1,0 +1,264 @@
+{
+  "kind": "planning-illustration-only",
+  "errors": [],
+  "cases": [
+    {
+      "state": {
+        "origin": "W1",
+        "destination": "E2",
+        "incident": "none",
+        "picking": "origin"
+      },
+      "routes": [
+        {
+          "ids": [
+            "W1",
+            "J07",
+            "J08",
+            "J14",
+            "J15",
+            "J16",
+            "J17",
+            "J18",
+            "E2"
+          ],
+          "seconds": 358.3815694744421
+        },
+        {
+          "ids": [
+            "W1",
+            "J07",
+            "J08",
+            "J09",
+            "J10",
+            "J11",
+            "J17",
+            "J18",
+            "E2"
+          ],
+          "seconds": 358.3815694744421
+        }
+      ],
+      "regions": [
+        "RA",
+        "RC",
+        "RD"
+      ]
+    },
+    {
+      "state": {
+        "origin": "W1",
+        "destination": "E1",
+        "incident": "boundary",
+        "picking": "origin"
+      },
+      "routes": [
+        {
+          "ids": [
+            "W1",
+            "J07",
+            "J08",
+            "J14",
+            "J15",
+            "J16",
+            "J17",
+            "J11",
+            "J12",
+            "E1"
+          ],
+          "seconds": 401.17926565874734
+        },
+        {
+          "ids": [
+            "W1",
+            "J07",
+            "J08",
+            "J14",
+            "J15",
+            "J16",
+            "J17",
+            "J18",
+            "J12",
+            "E1"
+          ],
+          "seconds": 412.38516983447806
+        }
+      ],
+      "regions": [
+        "RA",
+        "RC",
+        "RD",
+        "RB"
+      ]
+    },
+    {
+      "state": {
+        "origin": "J14",
+        "destination": "E2",
+        "incident": "south",
+        "picking": "origin"
+      },
+      "routes": [
+        {
+          "ids": [
+            "J14",
+            "J08",
+            "J09",
+            "J10",
+            "J11",
+            "J17",
+            "J18",
+            "E2"
+          ],
+          "seconds": 313.5838732901368
+        },
+        {
+          "ids": [
+            "J14",
+            "J08",
+            "J09",
+            "J10",
+            "J11",
+            "J12",
+            "J18",
+            "E2"
+          ],
+          "seconds": 324.78977746586753
+        }
+      ],
+      "regions": [
+        "RC",
+        "RA",
+        "RB",
+        "RD"
+      ]
+    },
+    {
+      "state": {
+        "origin": "N1",
+        "destination": "J23",
+        "incident": "none",
+        "picking": "origin"
+      },
+      "routes": [
+        {
+          "ids": [
+            "N1",
+            "J02",
+            "J08",
+            "J14",
+            "J15",
+            "J16",
+            "J17",
+            "J23"
+          ],
+          "seconds": 317.5838732901368
+        },
+        {
+          "ids": [
+            "N1",
+            "J02",
+            "J08",
+            "J09",
+            "J10",
+            "J11",
+            "J17",
+            "J23"
+          ],
+          "seconds": 317.5838732901368
+        }
+      ],
+      "regions": [
+        "RA",
+        "RC",
+        "RD"
+      ]
+    },
+    {
+      "state": {
+        "origin": "J01",
+        "destination": "J06",
+        "incident": "none",
+        "picking": "origin"
+      },
+      "routes": [
+        {
+          "ids": [
+            "J01",
+            "J02",
+            "J03",
+            "J04",
+            "J05",
+            "J06"
+          ],
+          "seconds": 300.01800180018
+        },
+        {
+          "ids": [
+            "J01",
+            "J07",
+            "J08",
+            "J09",
+            "J10",
+            "J11",
+            "J05",
+            "J06"
+          ],
+          "seconds": 353.9956816415983
+        }
+      ],
+      "regions": [
+        "RA",
+        "RB"
+      ]
+    },
+    {
+      "state": {
+        "origin": "W1",
+        "destination": "E2",
+        "incident": "none",
+        "picking": "origin"
+      },
+      "routes": [
+        {
+          "ids": [
+            "W1",
+            "J07",
+            "J08",
+            "J14",
+            "J15",
+            "J16",
+            "J17",
+            "J18",
+            "E2"
+          ],
+          "seconds": 358.3815694744421
+        },
+        {
+          "ids": [
+            "W1",
+            "J07",
+            "J08",
+            "J09",
+            "J10",
+            "J11",
+            "J17",
+            "J18",
+            "E2"
+          ],
+          "seconds": 358.3815694744421
+        }
+      ],
+      "regions": [
+        "RA",
+        "RC",
+        "RD"
+      ]
+    }
+  ],
+  "node_counts": true,
+  "desktop_and_mobile": true,
+  "keyboard_and_map_selection": true,
+  "light_and_dark": true,
+  "reduced_motion": true
+}

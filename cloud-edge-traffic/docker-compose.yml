@@ -1,0 +1,83 @@
+services:
+  cloud-control:
+    build: .
+    command: ["python", "-m", "services.cloud.app", "--port", "8000", "--database", "/data/cloud.db"]
+    environment:
+      BIND_HOST: 0.0.0.0
+      EMERGENCY_SECRET: ${EMERGENCY_SECRET:-research-only-secret}
+    ports:
+      - "8000:8000"
+    volumes:
+      - cloud-data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 2s
+      retries: 5
+
+  edge-north:
+    build: .
+    command: ["python", "-m", "services.edge.app", "--port", "8101", "--intersection-id", "J1", "--cloud-url", "http://cloud-control:8000"]
+    environment:
+      BIND_HOST: 0.0.0.0
+      EMERGENCY_SECRET: ${EMERGENCY_SECRET:-research-only-secret}
+      PUBLIC_EDGE_URL: http://edge-north:8101
+    ports:
+      - "8101:8101"
+    depends_on:
+      cloud-control:
+        condition: service_healthy
+
+  edge-south:
+    build: .
+    command: ["python", "-m", "services.edge.app", "--port", "8102", "--intersection-id", "J2", "--cloud-url", "http://cloud-control:8000"]
+    environment:
+      BIND_HOST: 0.0.0.0
+      EMERGENCY_SECRET: ${EMERGENCY_SECRET:-research-only-secret}
+      PUBLIC_EDGE_URL: http://edge-south:8102
+    ports:
+      - "8102:8102"
+    depends_on:
+      cloud-control:
+        condition: service_healthy
+
+  prometheus:
+    image: prom/prometheus:v3.1.0
+    command: ["--config.file=/etc/prometheus/prometheus.yml"]
+    volumes:
+      - ./observability/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "9090:9090"
+    depends_on:
+      - edge-north
+      - edge-south
+
+  edge-east:
+    build: .
+    command: ["python", "-m", "services.edge.app", "--port", "8103", "--intersection-id", "J3", "--cloud-url", "http://cloud-control:8000"]
+    environment:
+      BIND_HOST: 0.0.0.0
+      EMERGENCY_SECRET: ${EMERGENCY_SECRET:-research-only-secret}
+      PUBLIC_EDGE_URL: http://edge-east:8103
+    ports:
+      - "8103:8103"
+    depends_on:
+      cloud-control:
+        condition: service_healthy
+
+  edge-west:
+    build: .
+    command: ["python", "-m", "services.edge.app", "--port", "8104", "--intersection-id", "J4", "--cloud-url", "http://cloud-control:8000"]
+    environment:
+      BIND_HOST: 0.0.0.0
+      EMERGENCY_SECRET: ${EMERGENCY_SECRET:-research-only-secret}
+      PUBLIC_EDGE_URL: http://edge-west:8104
+    ports:
+      - "8104:8104"
+    depends_on:
+      cloud-control:
+        condition: service_healthy
+
+volumes:
+  cloud-data:
+

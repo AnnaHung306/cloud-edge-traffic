@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "normal_app_entry": "http://127.0.0.1:8080",
+  "all_native_frames_included": true,
+  "selection": "One source-matched run per scenario; population representativeness not estimated.",
+  "videos": [
+    {
+      "scenario": "commute",
+      "file": "mp4/01-commute.mp4",
+      "run_id": "20261209-150134-reservation-49700",
+      "duration_seconds": 46.833333,
+      "decoded_frames": 1405,
+      "native_frames": 239,
+      "codec": "H.264",
+      "width": 1440,
+      "height": 1080,
+      "bytes": 1137719,
+      "sha256": "5e21832827016f095f0b3af3299665f0b7703ae189b43ab7d482da9b64057006",
+      "playback_time_before": 0.2722,
+      "playback_time_after": 0.7869,
+      "screenshots": [
+        {
+          "file": "verification/01-commute-scene.png",
+          "video_second": 14.153333333333334,
+          "sha256": "b9989a4ac83f4ddfae13fd3e380f53c3b7fb2af25758addbd45e2522b5489c13"
+        },
+        {
+          "file": "verification/01-commute-summary.png",
+          "video_second": 45.833333,
+          "sha256": "d81fbe2236c21ab0d01e783c4c3df039ab5b9de6893bd7236f5d41f4a8bffe6e"
+        }
+      ],
+      "selection": "Exact frozen table run; all saved native frames; no cherry-picked alternative run.",
+      "seed": 74,
+      "full_decode_seconds": 46.83
+    },
+    {
+      "scenario": "offpeak",
+      "file": "mp4/02-offpeak.mp4",
+      "run_id": "20261209-145754-reservation-803800",
+      "duration_seconds": 44.166667,
+      "decoded_frames": 1325,
+      "native_frames": 223,
+      "codec": "H.264",
+      "width": 1440,
+      "height": 1080,
+      "bytes": 775559,
+      "sha256": "d7c496cee76c1a0e2bca3473c969158152487e2c39ac6784c1b80113d3e001e3",
+      "playback_time_before": 0.2645,
+      "playback_time_after": 0.7927,
+      "screenshots": [
+        {
+          "file": "verification/02-offpeak-scene.png",
+          "video_second": 13.406666666666666,
+          "sha256": "4e7075bc584a5b1be3941eeaa45097444817bdd9a6b955a4bf9b6eda2a90dd20"
+        },
+        {
+          "file": "verification/02-offpeak-summary.png",
+          "video_second": 43.166667,
+          "sha256": "b7e0a1f209a093a42f7dc2481a118ab301fbaf869892372a769b33ceb5424d01"
+        }
+      ],
+      "selection": "Exact frozen table run; all saved native frames; no cherry-picked alternative run.",
+      "seed": 74,
+      "full_decode_seconds": 44.16
+    },
+    {
+      "scenario": "surge",
+      "file": "mp4/03-surge.mp4",
+      "run_id": "20261209-144513-reservation-72200",
+      "duration_seconds": 71.333333,
+      "decoded_frames": 2140,
+      "native_frames": 386,
+      "codec": "H.264",
+      "width": 1440,
+      "height": 1080,
+      "bytes": 2801045,
+      "sha256": "1c6cad12548f262716225ea80553f8654e216881d7d9248ccdb49e9426da4a38",
+      "playback_time_before": 0.2756,
+      "playback_time_after": 0.7898,
+      "screenshots": [
+        {
+          "file": "verification/03-surge-scene.png",
+          "video_second": 21.013333333333335,
+          "sha256": "e59ecf8238ef4587f4355ab08a2d1c00d77c069b858ee15f5cbc259e3563814f"
+        },
+        {
+          "file": "verification/03-surge-summary.png",
+          "video_second": 70.333333,
+          "sha256": "5774ce401f5925a9a8aa873b6c64871b4be7209994d27533371a71d2aad96d45"
+        }
+      ],
+      "selection": "Exact frozen table run; all saved native frames; no cherry-picked alternative run.",
+      "seed": 74,
+      "full_decode_seconds": 71.33
+    },
+    {
+      "scenario": "random",
+      "file": "mp4/04-random-failure.mp4",
+      "run_id": "20261209-151103-reservation-218800",
+      "duration_seconds": 64.666667,
+      "decoded_frames": 1940,
+      "native_frames": 346,
+      "codec": "H.264",
+      "width": 1440,
+      "height": 1080,
+      "bytes": 1606242,
+      "sha256": "f059df2e062f3ddd6db37ba32edbabad0c83d68ae7afabbf48896af74191f655",
+      "playback_time_before": 0.2766,
+      "playback_time_after": 0.795,
+      "screenshots": [
+        {
+          "file": "verification/04-random-failure-scene.png",
+          "video_second": 10.333333333333334,
+          "sha256": "8e3e32f5ca51e68b42d4a13ef3fe0154a8880afd762379534fb348201557d4c3"
+        },
+        {
+          "file": "verification/04-random-failure-summary.png",
+          "video_second": 63.666667000000004,
+          "sha256": "37548e52ced9e665e5b45ea1a4aa4c89c14aebc84cba3c6af7cb142def8afa42"
+        }
+      ],
+      "selection": "Exact frozen table run; all saved native frames; no cherry-picked alternative run.",
+      "seed": 74,
+      "full_decode_seconds": 64.66
+    }
+  ],
+  "page_errors": []
+}

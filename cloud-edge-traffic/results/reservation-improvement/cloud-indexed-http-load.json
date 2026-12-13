@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "source_hash": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "vehicles_per_report": 766,
+  "requests": 5,
+  "report_http_ms": [
+    253.6044999724254,
+    221.7369000427425,
+    233.10670000500977,
+    219.22309999354184,
+    220.47830000519753
+  ],
+  "deadline_seconds": 1,
+  "response_sha256": "804e00a8dbccf44844a3f09a707ad37a529f18dd4dc55cca3d3f95359dec0045",
+  "native_history_unchanged": true,
+  "diagnostic_run_id": "local-cloud-index-probe-db820cfc987244298f229283d1acfc46",
+  "scope": "Additional authenticated localhost service using the actual indexed research database and archived native766-car input. No SUMO engine is started, no traffic outcomes are counted, and the normal application's in-memory planner is untouched."
+}

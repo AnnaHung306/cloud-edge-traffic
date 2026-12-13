@@ -1,0 +1,30 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "source_hash": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+  "page_errors": [],
+  "run_id": "20261208-200549-reservation-529100",
+  "reloaded_native_appointment": {
+    "time": 15.0,
+    "vehicle_id": "v000029",
+    "distance": 249.4,
+    "speed_ceiling_mps": 11.093,
+    "appointment": {
+      "ticket_id": "advance:20261208-200549-reservation-529100:J07:1:v000029",
+      "vehicle_id": "v000029",
+      "movement_id": "W1_J07_0>J07_M07x08_0",
+      "state": "planned",
+      "slot_start_ms": 38000,
+      "entry_target_ms": 38000,
+      "slot_end_ms": 45000,
+      "first_booked_at_ms": 15000,
+      "first_booking_distance_m": 249.4,
+      "first_booking_speed_mps": 10.800000000000002,
+      "reason": "rolling_appointment"
+    },
+    "action": "GUIDE"
+  },
+  "cloud_history_reloaded": true,
+  "mobile_width": 390,
+  "reduced_motion": true,
+  "status": "passed"
+}

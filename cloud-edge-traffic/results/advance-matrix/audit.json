@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "cells": 36,
+  "runs": 12,
+  "source_hash": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+  "paired_input_hashes": [
+    {
+      "run_id": "20261208-133444-reservation-585300",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "1a9d4d89d5f5ebe12f07447e7c4546cdb3800f9add85c549322a1309cefebb74",
+      "demand.rou.xml": "4cd7d20991b9d1b09532842a3e1e2aba92372cf005fe8797b112a4b8390a39d0",
+      "summary.json": "bc4dc6b94ee3100d5f9c6daf6c8e7e708738111266cc7b5e8d09a426d76a72b7",
+      "junction-episodes.ndjson": "225e41410a5ce148dd725b8ab33036fe29af6d3676dd971d67cd1dc18c02d2e3"
+    },
+    {
+      "run_id": "20261208-133531-local-819900",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "1a9d4d89d5f5ebe12f07447e7c4546cdb3800f9add85c549322a1309cefebb74",
+      "demand.rou.xml": "4cd7d20991b9d1b09532842a3e1e2aba92372cf005fe8797b112a4b8390a39d0",
+      "summary.json": "55ae8fa9f02749aba7057fda733983ab522849508be8a6bd6f33e152f01ef8d0",
+      "junction-episodes.ndjson": "5a33ae576e0a4817d4f81af1769e3309689aaebaad37dc5b0f3c49b08ee5cc7f"
+    },
+    {
+      "run_id": "20261208-133618-fixed-286100",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "1a9d4d89d5f5ebe12f07447e7c4546cdb3800f9add85c549322a1309cefebb74",
+      "demand.rou.xml": "4cd7d20991b9d1b09532842a3e1e2aba92372cf005fe8797b112a4b8390a39d0",
+      "summary.json": "1dd0b0ebaba790f9adce94fdd3e5394c775d223c04e79fb57a4af4edd5a2f40f",
+      "junction-episodes.ndjson": "fbe9bb3c6fb922862886d6fb1ffb2f1fe6d7e882b226f88c77045a15283edcac"
+    },
+    {
+      "run_id": "20261208-133732-reservation-757100",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "2f78dd3160be3a62da941dba7a2464a58fd386cced86111d2f1928e485c82f89",
+      "demand.rou.xml": "5e2d396bb8ab2382bb181d91e574947d6d338f9109e4e1d07b4e99f69c06c004",
+      "summary.json": "2cfbff86da00515ef74241d60fbe8e3efcf4637e40246917a28030055155c219",
+      "junction-episodes.ndjson": "c711b9dac2191d1852e5f976c77cf8f005863fadae4444c8ccf866d38de00a7a"
+    },
+    {
+      "run_id": "20261208-133908-local-392900",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "2f78dd3160be3a62da941dba7a2464a58fd386cced86111d2f1928e485c82f89",
+      "demand.rou.xml": "5e2d396bb8ab2382bb181d91e574947d6d338f9109e4e1d07b4e99f69c06c004",
+      "summary.json": "79824fc68f10333cbad10483a42b638eb944690c58698b9859835d3422adc387",
+      "junction-episodes.ndjson": "c25013b43e7cc52eefd677b5f72b6b23106314c4223987e554093b75922c58e5"
+    },
+    {
+      "run_id": "20261208-134030-fixed-675600",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "2f78dd3160be3a62da941dba7a2464a58fd386cced86111d2f1928e485c82f89",
+      "demand.rou.xml": "5e2d396bb8ab2382bb181d91e574947d6d338f9109e4e1d07b4e99f69c06c004",
+      "summary.json": "f2fe18a8082ac868f80a89b2dba6e5c0324fa4990bfd4a965858224e56144771",
+      "junction-episodes.ndjson": "b2a4c43bf14b2845baa56b903dad3beedeea4e8d3e7baf05f20e7b8df6f0bf18"
+    },
+    {
+      "run_id": "20261208-171125-reservation-707100",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "3af06f99cef0568fc952b0331eddd61b0af7c0c9da4ae8e70bae245bfbba008a",
+      "demand.rou.xml": "7d4e893d4b2f11f0e1ef2a860adc723dfc48ed867c9e5a94ef4f9de74f882233",
+      "summary.json": "219a50d951216799e1367c32b8850b956d31fcbddbea704e3449457303de227d",
+      "junction-episodes.ndjson": "c728e2a7ad697c967a0b6e4d6e6dea73250a4cdb1cc47c2907ed21a2b480d2e2"
+    },
+    {
+      "run_id": "20261208-171350-local-569900",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "3af06f99cef0568fc952b0331eddd61b0af7c0c9da4ae8e70bae245bfbba008a",
+      "demand.rou.xml": "7d4e893d4b2f11f0e1ef2a860adc723dfc48ed867c9e5a94ef4f9de74f882233",
+      "summary.json": "98ce63b73f048d271b8789ce8072ec87762c1a0d310dc9006b767d1cd942f484",
+      "junction-episodes.ndjson": "2fc89a91bddbc24c39a187d89ed09164664ee9a37430bef43e2352261c19a25f"
+    },
+    {
+      "run_id": "20261208-171542-fixed-708500",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "3af06f99cef0568fc952b0331eddd61b0af7c0c9da4ae8e70bae245bfbba008a",
+      "demand.rou.xml": "7d4e893d4b2f11f0e1ef2a860adc723dfc48ed867c9e5a94ef4f9de74f882233",
+      "summary.json": "5455aa05dbe563782b839a18bb914dac090268a9d0b8b6ffde7a8abc5e2ae26f",
+      "junction-episodes.ndjson": "8e383d59a8453ca1c18d9c3838315aa779d32d9f7a35d63ad0a2a23d7bba32c2"
+    },
+    {
+      "run_id": "20261208-131208-reservation-804500",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "3b0343ed53ec83701b7d87292b080df09c98c6dac898b5dea7b007403362a334",
+      "demand.rou.xml": "4d9306bc5021144dcc5a182f74e3f06f5dd31512b65d8459bd4c0d3e1f25a98e",
+      "summary.json": "0579688ac138fe539ac5b321ca935266d642fffa1d5ddfe48919bb4dde21e4c9",
+      "junction-episodes.ndjson": "6be723a3e6b5a01a4312d86bea493e6fc4351daf0be8a1e6093208abd8d2604e"
+    },
+    {
+      "run_id": "20261208-164748-local-131500",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "3b0343ed53ec83701b7d87292b080df09c98c6dac898b5dea7b007403362a334",
+      "demand.rou.xml": "4d9306bc5021144dcc5a182f74e3f06f5dd31512b65d8459bd4c0d3e1f25a98e",
+      "summary.json": "477a80994f59304ae23abed975cd3aee1aa48a3e7ba40348102b690eca6dc1e7",
+      "junction-episodes.ndjson": "6ba339c0339503610f2e2d8e82c40fb22fe6ecc7b06d331648e2bf16d9aead92"
+    },
+    {
+      "run_id": "20261208-171910-fixed-961300",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "od-requests.json": "3b0343ed53ec83701b7d87292b080df09c98c6dac898b5dea7b007403362a334",
+      "demand.rou.xml": "4d9306bc5021144dcc5a182f74e3f06f5dd31512b65d8459bd4c0d3e1f25a98e",
+      "summary.json": "0d0bcbe2b0b57108c9560b816582cb86be062fefbdaf9ad3abdb406b0dcb0390",
+      "junction-episodes.ndjson": "188c287d0e21de7c561e79af11423df153498066c030e3a7b3d4c92b383560b7"
+    }
+  ],
+  "all_safety_checks_zero": true,
+  "source_amendment": {
+    "status": "passed",
+    "baseline_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+    "baseline_sources": [
+      "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "9818a08d8f73e2a734ddd7ac1c8c365f751abdb4888ea4cb3068dcafb7189dbc"
+    ],
+    "updated_source": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+    "changed_files_by_baseline": {
+      "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5": [
+        "simulation/city/signal_adapter.py",
+        "simulation/incidents.py",
+        "simulation/rescue_access.py",
+        "simulation/reservation_adapter.py"
+      ],
+      "9818a08d8f73e2a734ddd7ac1c8c365f751abdb4888ea4cb3068dcafb7189dbc": [
+        "simulation/incidents.py"
+      ]
+    },
+    "retention_rule": "Only incident_mode=off and zero incident items: modified diversion/rescue branches unreachable, old/new blocked-edge inputs empty. All other source bytes identical.",
+    "rerun_required": "All three random-incident controls, including current-lane queue staging and measured crew walking.",
+    "scope": "Traffic semantics. Original HTTP, CPU and wall-time measurements remain source-specific observations.",
+    "native_sources_preserved": true
+  },
+  "retained_source_equivalence": [
+    {
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "recorded_source": "9818a08d8f73e2a734ddd7ac1c8c365f751abdb4888ea4cb3068dcafb7189dbc",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    }
+  ]
+}

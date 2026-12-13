@@ -1,0 +1,5044 @@
+{
+  "status": "interrupted",
+  "protocol": "peak31-v2",
+  "cases": [
+    {
+      "case_id": "01-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "fixed",
+        "seed": 71,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "02-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "local",
+        "seed": 71,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "03-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 71,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "04-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "local",
+        "seed": 72,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "05-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 72,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "06-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "fixed",
+        "seed": 72,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "07-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 73,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "08-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "fixed",
+        "seed": 73,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "09-commute",
+      "group": "commute",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "local",
+        "seed": 73,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "10-eco",
+      "group": "eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 71,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "11-eco",
+      "group": "eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "always",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 71,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "12-eco",
+      "group": "eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "always",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 72,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "13-eco",
+      "group": "eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 72,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "14-eco",
+      "group": "eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 73,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "15-eco",
+      "group": "eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "always",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 73,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "16-offpeak-signals",
+      "group": "offpeak-signals",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "fixed",
+        "seed": 71,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "17-offpeak-signals",
+      "group": "offpeak-signals",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "local",
+        "seed": 71,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "18-capacity",
+      "group": "capacity",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 74,
+        "vehicles": 240,
+        "demand_seconds": 600,
+        "demand_profile": "spillback"
+      }
+    },
+    {
+      "case_id": "19-capacity",
+      "group": "capacity",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 74,
+        "vehicles": 720,
+        "demand_seconds": 600,
+        "demand_profile": "spillback"
+      }
+    },
+    {
+      "case_id": "20-capacity",
+      "group": "capacity",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 74,
+        "vehicles": 1440,
+        "demand_seconds": 600,
+        "demand_profile": "spillback"
+      }
+    },
+    {
+      "case_id": "21-capacity-signals",
+      "group": "capacity-signals",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "fixed",
+        "seed": 74,
+        "vehicles": 1440,
+        "demand_seconds": 600,
+        "demand_profile": "spillback"
+      },
+      "run_id": "20261207-135146-fixed-335500",
+      "status": "complete",
+      "effective_config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "demand_profile": "spillback",
+        "scheduling": "demand_aware",
+        "control_location": "edge",
+        "cloud_url": "http://127.0.0.1:8000",
+        "planner_location": "host",
+        "cloud_delay_seconds": 0.0,
+        "cloud_delay_model": "configured",
+        "mode": "fixed",
+        "vehicles": 1440,
+        "seed": 74,
+        "demand_seconds": 600,
+        "max_seconds": 3600,
+        "pace": 0.0,
+        "outage": false,
+        "incident_mode": "off",
+        "breakdown_rate": 1e-06,
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "flow_case": "mixed",
+        "incident_seed_source": "specified"
+      },
+      "summary": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "demand_profile": "spillback",
+        "scheduling": "demand_aware",
+        "control_location": "edge",
+        "cloud_url": "http://127.0.0.1:8000",
+        "planner_location": "host",
+        "cloud_delay_seconds": 0.0,
+        "cloud_delay_model": "configured",
+        "mode": "fixed",
+        "vehicles": 1440,
+        "seed": 74,
+        "demand_seconds": 600,
+        "max_seconds": 3600,
+        "pace": 0.0,
+        "outage": false,
+        "incident_mode": "off",
+        "breakdown_rate": 1e-06,
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "flow_case": "mixed",
+        "incident_seed_source": "specified",
+        "run_id": "20261207-135146-fixed-335500",
+        "engine": "Eclipse SUMO 1.29.0",
+        "scenario_schema": "city24-signals-v1",
+        "implementation_hash": "7624ca113c4a043030548435b5cccf295bc283a6e46a9b1bc7585b560060112b",
+        "junctions": 24,
+        "signal_lights": 24,
+        "demand_total": 1440,
+        "departed": 966,
+        "completed": 788,
+        "unfinished": 178,
+        "not_inserted": 474,
+        "peak_active": 497,
+        "simulation_seconds": 3600.0,
+        "wall_seconds": 920.943,
+        "setup_seconds": 1.895975,
+        "total_wall_seconds": 922.838557,
+        "stage_profile": {
+          "wall_seconds": {
+            "sumo_step": 150.435163,
+            "observations": 15.027917,
+            "incidents": 0.027921,
+            "city_update": 484.124884,
+            "physical_checks": 28.192599,
+            "region_control": 63.988456
+          },
+          "calls": {
+            "sumo_step": 7200,
+            "observations": 7200,
+            "incidents": 7200,
+            "city_update": 7200,
+            "physical_checks": 7200,
+            "region_control": 7200
+          },
+          "other_wall_seconds": 179.146061,
+          "scope": "non-overlapping simulation-loop stages; setup reported separately"
+        },
+        "simulation_speed_ratio": 3.909,
+        "mean_wait_seconds": 785.766,
+        "p95_wait_seconds": 1229.5,
+        "mean_depart_delay_seconds": 1003.77,
+        "api_requests": 29651,
+        "api_p50_ms": 4.341,
+        "api_p95_ms": 146.864,
+        "api_p99_ms": 382.957,
+        "decision_sources": {
+          "fixed-cycle": 129079,
+          "idle-energy-saving": 43721
+        },
+        "guidance_counts": {},
+        "colliding_vehicle_events": 0,
+        "body_overlap_events": 0,
+        "teleports": 0,
+        "acceleration_violations": 0,
+        "unauthorized_entries": 0,
+        "junction_entries": {
+          "J20": 161,
+          "J02": 175,
+          "J07": 575,
+          "J13": 165,
+          "J21": 168,
+          "J03": 106,
+          "J08": 589,
+          "J14": 324,
+          "J15": 366,
+          "J16": 357,
+          "J04": 97,
+          "J22": 180,
+          "J09": 372,
+          "J19": 9,
+          "J17": 469,
+          "J10": 284,
+          "J05": 85,
+          "J23": 188,
+          "J01": 6,
+          "J18": 789,
+          "J11": 297,
+          "J24": 159,
+          "J06": 38,
+          "J12": 198
+        },
+        "turn_counts": {
+          "s": 3859,
+          "r": 1157,
+          "l": 1141
+        },
+        "restart_samples": [
+          {
+            "vehicle_id": "v000004",
+            "time": 2.0,
+            "before": 0.0,
+            "after": 0.891,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001168",
+            "time": 2.0,
+            "before": 0.0,
+            "after": 0.874,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000831",
+            "time": 3.0,
+            "before": 0.0,
+            "after": 0.863,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000156",
+            "time": 5.0,
+            "before": 0.0,
+            "after": 0.875,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001021",
+            "time": 5.0,
+            "before": 0.0,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001277",
+            "time": 5.0,
+            "before": 0.0,
+            "after": 0.886,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000618",
+            "time": 5.5,
+            "before": 0.0,
+            "after": 0.859,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000133",
+            "time": 8.0,
+            "before": 0.0,
+            "after": 0.871,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000441",
+            "time": 8.0,
+            "before": 0.0,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000451",
+            "time": 8.0,
+            "before": 0.0,
+            "after": 0.861,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001132",
+            "time": 8.0,
+            "before": 0.0,
+            "after": 0.867,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 10.0,
+            "before": 0.0,
+            "after": 0.871,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000298",
+            "time": 10.5,
+            "before": 0.0,
+            "after": 0.86,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000804",
+            "time": 11.0,
+            "before": 0.0,
+            "after": 0.894,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001398",
+            "time": 11.0,
+            "before": 0.0,
+            "after": 0.857,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000252",
+            "time": 11.5,
+            "before": 0.0,
+            "after": 0.893,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 14.0,
+            "before": 0.0,
+            "after": 0.874,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000797",
+            "time": 14.0,
+            "before": 0.0,
+            "after": 0.898,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001201",
+            "time": 14.0,
+            "before": 0.0,
+            "after": 0.864,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 16.0,
+            "before": 0.0,
+            "after": 0.873,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001221",
+            "time": 17.0,
+            "before": 0.0,
+            "after": 0.891,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001330",
+            "time": 17.0,
+            "before": 0.0,
+            "after": 0.876,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000646",
+            "time": 18.0,
+            "before": 0.0,
+            "after": 0.863,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000373",
+            "time": 19.0,
+            "before": 0.0,
+            "after": 0.883,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000402",
+            "time": 20.0,
+            "before": 0.0,
+            "after": 0.864,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000647",
+            "time": 20.0,
+            "before": 0.0,
+            "after": 0.893,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001159",
+            "time": 21.5,
+            "before": 0.0,
+            "after": 0.898,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001112",
+            "time": 22.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000036",
+            "time": 23.0,
+            "before": 0.0,
+            "after": 0.893,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 23.0,
+            "before": 0.0,
+            "after": 0.858,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000727",
+            "time": 23.0,
+            "before": 0.0,
+            "after": 0.885,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001243",
+            "time": 24.5,
+            "before": 0.0,
+            "after": 0.887,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 25.0,
+            "before": 0.0,
+            "after": 0.886,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000577",
+            "time": 26.0,
+            "before": 0.0,
+            "after": 0.874,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000782",
+            "time": 26.0,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001184",
+            "time": 26.0,
+            "before": 0.0,
+            "after": 0.872,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001287",
+            "time": 26.0,
+            "before": 0.0,
+            "after": 0.877,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000254",
+            "time": 28.0,
+            "before": 0.0,
+            "after": 0.868,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000236",
+            "time": 29.0,
+            "before": 0.0,
+            "after": 0.894,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000707",
+            "time": 29.0,
+            "before": 0.0,
+            "after": 0.888,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000808",
+            "time": 29.0,
+            "before": 0.0,
+            "after": 0.882,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000434",
+            "time": 30.5,
+            "before": 0.0,
+            "after": 0.895,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 31.0,
+            "before": 0.0,
+            "after": 0.865,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000900",
+            "time": 32.0,
+            "before": 0.0,
+            "after": 0.86,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001190",
+            "time": 32.0,
+            "before": 0.0,
+            "after": 0.877,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001344",
+            "time": 32.0,
+            "before": 0.0,
+            "after": 0.87,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000109",
+            "time": 34.0,
+            "before": 0.0,
+            "after": 0.88,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000072",
+            "time": 35.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000611",
+            "time": 35.0,
+            "before": 0.0,
+            "after": 0.879,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000783",
+            "time": 35.0,
+            "before": 0.0,
+            "after": 0.863,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001411",
+            "time": 35.0,
+            "before": 0.0,
+            "after": 0.882,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001084",
+            "time": 37.0,
+            "before": 0.0,
+            "after": 0.883,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000217",
+            "time": 38.0,
+            "before": 0.0,
+            "after": 0.856,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001070",
+            "time": 38.0,
+            "before": 0.0,
+            "after": 0.889,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001345",
+            "time": 38.0,
+            "before": 0.0,
+            "after": 0.899,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000535",
+            "time": 38.5,
+            "before": 0.0,
+            "after": 0.875,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000960",
+            "time": 39.5,
+            "before": 0.0,
+            "after": 0.9,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001328",
+            "time": 40.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000167",
+            "time": 41.0,
+            "before": 0.0,
+            "after": 0.867,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000429",
+            "time": 41.0,
+            "before": 0.0,
+            "after": 0.871,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000494",
+            "time": 41.0,
+            "before": 0.0,
+            "after": 0.861,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000069",
+            "time": 43.0,
+            "before": 0.0,
+            "after": 0.9,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000040",
+            "time": 44.0,
+            "before": 0.0,
+            "after": 0.879,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000726",
+            "time": 44.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000861",
+            "time": 44.0,
+            "before": 0.0,
+            "after": 0.861,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000033",
+            "time": 46.0,
+            "before": 0.0,
+            "after": 0.886,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000259",
+            "time": 46.5,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001314",
+            "time": 47.0,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001431",
+            "time": 47.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001436",
+            "time": 47.0,
+            "before": 0.0,
+            "after": 0.877,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000107",
+            "time": 48.5,
+            "before": 0.0,
+            "after": 0.861,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000675",
+            "time": 49.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000073",
+            "time": 50.0,
+            "before": 0.0,
+            "after": 0.858,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000522",
+            "time": 50.0,
+            "before": 0.0,
+            "after": 0.865,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000546",
+            "time": 50.0,
+            "before": 0.0,
+            "after": 0.867,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000193",
+            "time": 52.5,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000576",
+            "time": 53.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000636",
+            "time": 53.0,
+            "before": 0.0,
+            "after": 0.889,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001079",
+            "time": 53.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000890",
+            "time": 54.0,
+            "before": 0.0,
+            "after": 0.892,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000436",
+            "time": 55.0,
+            "before": 0.0,
+            "after": 0.898,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000610",
+            "time": 56.0,
+            "before": 0.0,
+            "after": 0.892,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000640",
+            "time": 56.0,
+            "before": 0.0,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001326",
+            "time": 56.0,
+            "before": 0.0,
+            "after": 0.892,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001426",
+            "time": 57.0,
+            "before": 0.0,
+            "after": 0.899,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000583",
+            "time": 58.0,
+            "before": 0.0,
+            "after": 0.894,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000518",
+            "time": 58.5,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000857",
+            "time": 59.0,
+            "before": 0.0,
+            "after": 0.899,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000952",
+            "time": 59.0,
+            "before": 0.0,
+            "after": 0.864,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001312",
+            "time": 59.0,
+            "before": 0.0,
+            "after": 0.886,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 60.0,
+            "before": 0.001,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001349",
+            "time": 60.5,
+            "before": 0.0,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000254",
+            "time": 61.0,
+            "before": 0.0,
+            "after": 0.523,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000906",
+            "time": 61.0,
+            "before": 0.0,
+            "after": 0.865,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000112",
+            "time": 62.0,
+            "before": 0.0,
+            "after": 0.887,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000257",
+            "time": 62.0,
+            "before": 0.0,
+            "after": 0.888,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001091",
+            "time": 62.0,
+            "before": 0.0,
+            "after": 0.871,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001184",
+            "time": 64.0,
+            "before": 0.0,
+            "after": 0.895,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001208",
+            "time": 64.0,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000803",
+            "time": 64.5,
+            "before": 0.0,
+            "after": 0.878,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000216",
+            "time": 65.0,
+            "before": 0.0,
+            "after": 0.889,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000236",
+            "time": 65.0,
+            "before": 0.0,
+            "after": 0.531,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000342",
+            "time": 65.0,
+            "before": 0.0,
+            "after": 0.88,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001396",
+            "time": 65.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001190",
+            "time": 65.5,
+            "before": 0.002,
+            "after": 0.218,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000072",
+            "time": 66.0,
+            "before": 0.033,
+            "after": 0.109,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000032",
+            "time": 68.0,
+            "before": 0.0,
+            "after": 0.866,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000633",
+            "time": 68.0,
+            "before": 0.0,
+            "after": 0.869,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001409",
+            "time": 68.0,
+            "before": 0.0,
+            "after": 0.866,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001428",
+            "time": 68.0,
+            "before": 0.0,
+            "after": 0.892,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000831",
+            "time": 68.5,
+            "before": 0.0,
+            "after": 0.855,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001132",
+            "time": 69.0,
+            "before": 0.0,
+            "after": 0.344,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000646",
+            "time": 69.5,
+            "before": 0.0,
+            "after": 0.137,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000779",
+            "time": 70.5,
+            "before": 0.0,
+            "after": 0.877,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000227",
+            "time": 71.0,
+            "before": 0.0,
+            "after": 0.86,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001018",
+            "time": 71.0,
+            "before": 0.0,
+            "after": 0.858,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001034",
+            "time": 71.0,
+            "before": 0.0,
+            "after": 0.9,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001375",
+            "time": 73.5,
+            "before": 0.0,
+            "after": 0.867,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000044",
+            "time": 74.0,
+            "before": 0.0,
+            "after": 0.858,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000732",
+            "time": 74.0,
+            "before": 0.0,
+            "after": 0.9,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000922",
+            "time": 74.0,
+            "before": 0.0,
+            "after": 0.861,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000536",
+            "time": 77.0,
+            "before": 0.0,
+            "after": 0.872,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000897",
+            "time": 77.0,
+            "before": 0.0,
+            "after": 0.872,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001095",
+            "time": 77.0,
+            "before": 0.0,
+            "after": 0.869,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000589",
+            "time": 79.0,
+            "before": 0.0,
+            "after": 0.87,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001110",
+            "time": 80.0,
+            "before": 0.0,
+            "after": 0.888,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001213",
+            "time": 80.0,
+            "before": 0.0,
+            "after": 0.893,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001416",
+            "time": 80.0,
+            "before": 0.0,
+            "after": 0.861,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001152",
+            "time": 81.5,
+            "before": 0.0,
+            "after": 0.894,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000221",
+            "time": 82.5,
+            "before": 0.0,
+            "after": 0.86,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000784",
+            "time": 82.5,
+            "before": 0.0,
+            "after": 0.866,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000011",
+            "time": 83.0,
+            "before": 0.0,
+            "after": 0.873,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001181",
+            "time": 83.0,
+            "before": 0.0,
+            "after": 0.885,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001218",
+            "time": 83.0,
+            "before": 0.0,
+            "after": 0.878,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000465",
+            "time": 86.0,
+            "before": 0.0,
+            "after": 0.894,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000655",
+            "time": 86.0,
+            "before": 0.0,
+            "after": 0.889,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000963",
+            "time": 86.0,
+            "before": 0.0,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000906",
+            "time": 87.0,
+            "before": 0.0,
+            "after": 0.24,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000510",
+            "time": 89.0,
+            "before": 0.0,
+            "after": 0.875,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001135",
+            "time": 89.0,
+            "before": 0.0,
+            "after": 0.87,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001225",
+            "time": 89.0,
+            "before": 0.0,
+            "after": 0.879,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001288",
+            "time": 89.0,
+            "before": 0.0,
+            "after": 0.869,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001276",
+            "time": 90.5,
+            "before": 0.0,
+            "after": 0.893,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000159",
+            "time": 92.0,
+            "before": 0.0,
+            "after": 0.892,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001001",
+            "time": 92.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001339",
+            "time": 92.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000740",
+            "time": 93.0,
+            "before": 0.0,
+            "after": 0.857,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001369",
+            "time": 94.0,
+            "before": 0.0,
+            "after": 0.882,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000186",
+            "time": 95.0,
+            "before": 0.0,
+            "after": 0.857,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000243",
+            "time": 95.0,
+            "before": 0.0,
+            "after": 0.865,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000597",
+            "time": 95.0,
+            "before": 0.0,
+            "after": 0.886,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000187",
+            "time": 97.0,
+            "before": 0.0,
+            "after": 0.888,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000013",
+            "time": 98.0,
+            "before": 0.0,
+            "after": 0.865,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000941",
+            "time": 98.0,
+            "before": 0.0,
+            "after": 0.895,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001384",
+            "time": 98.0,
+            "before": 0.0,
+            "after": 0.859,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001100",
+            "time": 100.0,
+            "before": 0.0,
+            "after": 0.88,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000607",
+            "time": 101.0,
+            "before": 0.0,
+            "after": 0.886,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000878",
+            "time": 101.0,
+            "before": 0.0,
+            "after": 0.87,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001238",
+            "time": 101.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 102.5,
+            "before": 0.0,
+            "after": 0.861,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000771",
+            "time": 103.0,
+            "before": 0.0,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001112",
+            "time": 103.0,
+            "before": 0.0,
+            "after": 0.357,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 103.5,
+            "before": 0.007,
+            "after": 0.905,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 103.5,
+            "before": 0.0,
+            "after": 0.143,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000174",
+            "time": 104.0,
+            "before": 0.0,
+            "after": 0.866,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000682",
+            "time": 104.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001366",
+            "time": 104.0,
+            "before": 0.0,
+            "after": 0.897,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000254",
+            "time": 104.5,
+            "before": 0.047,
+            "after": 0.183,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001084",
+            "time": 104.5,
+            "before": 0.058,
+            "after": 0.219,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000109",
+            "time": 105.0,
+            "before": 0.024,
+            "after": 0.101,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 105.5,
+            "before": 0.085,
+            "after": 0.156,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000069",
+            "time": 106.0,
+            "before": 0.047,
+            "after": 0.144,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000373",
+            "time": 106.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000857",
+            "time": 106.0,
+            "before": 0.01,
+            "after": 0.902,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001273",
+            "time": 106.0,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000254",
+            "time": 106.5,
+            "before": 0.083,
+            "after": 0.417,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001328",
+            "time": 106.5,
+            "before": 0.087,
+            "after": 0.111,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000257",
+            "time": 107.0,
+            "before": 0.045,
+            "after": 0.58,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000501",
+            "time": 107.0,
+            "before": 0.0,
+            "after": 0.896,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000507",
+            "time": 107.0,
+            "before": 0.0,
+            "after": 0.866,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000906",
+            "time": 107.0,
+            "before": 0.072,
+            "after": 0.177,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000964",
+            "time": 107.0,
+            "before": 0.0,
+            "after": 0.897,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001346",
+            "time": 107.0,
+            "before": 0.0,
+            "after": 0.9,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001396",
+            "time": 107.5,
+            "before": 0.099,
+            "after": 0.295,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000033",
+            "time": 108.0,
+            "before": 0.091,
+            "after": 0.124,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000803",
+            "time": 108.0,
+            "before": 0.094,
+            "after": 0.207,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000462",
+            "time": 108.5,
+            "before": 0.0,
+            "after": 0.893,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000779",
+            "time": 108.5,
+            "before": 0.048,
+            "after": 0.113,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000675",
+            "time": 109.0,
+            "before": 0.087,
+            "after": 0.139,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000003",
+            "time": 109.5,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000191",
+            "time": 110.0,
+            "before": 0.0,
+            "after": 0.813,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000311",
+            "time": 110.0,
+            "before": 0.0,
+            "after": 0.884,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000436",
+            "time": 110.0,
+            "before": 0.091,
+            "after": 0.148,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000579",
+            "time": 110.0,
+            "before": 0.0,
+            "after": 0.889,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000583",
+            "time": 111.0,
+            "before": 0.098,
+            "after": 0.156,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000101",
+            "time": 112.0,
+            "before": 0.0,
+            "after": 0.892,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001375",
+            "time": 112.0,
+            "before": 0.099,
+            "after": 0.175,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001152",
+            "time": 112.5,
+            "before": 0.065,
+            "after": 0.108,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001374",
+            "time": 112.5,
+            "before": 0.0,
+            "after": 0.868,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000175",
+            "time": 113.0,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000211",
+            "time": 113.0,
+            "before": 0.0,
+            "after": 0.857,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000516",
+            "time": 115.5,
+            "before": 0.0,
+            "after": 0.898,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000215",
+            "time": 116.0,
+            "before": 0.0,
+            "after": 0.597,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000325",
+            "time": 116.0,
+            "before": 0.0,
+            "after": 0.88,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000768",
+            "time": 116.5,
+            "before": 0.0,
+            "after": 0.869,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000235",
+            "time": 118.5,
+            "before": 0.0,
+            "after": 0.868,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000354",
+            "time": 119.0,
+            "before": 0.0,
+            "after": 0.886,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000419",
+            "time": 119.0,
+            "before": 0.0,
+            "after": 0.867,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001278",
+            "time": 119.5,
+            "before": 0.0,
+            "after": 0.864,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000372",
+            "time": 121.5,
+            "before": 0.0,
+            "after": 0.883,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000054",
+            "time": 122.0,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001054",
+            "time": 122.0,
+            "before": 0.0,
+            "after": 0.883,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000706",
+            "time": 125.0,
+            "before": 0.0,
+            "after": 0.86,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001304",
+            "time": 127.0,
+            "before": 0.0,
+            "after": 0.863,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000084",
+            "time": 128.0,
+            "before": 0.0,
+            "after": 0.87,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000957",
+            "time": 130.5,
+            "before": 0.0,
+            "after": 0.876,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000625",
+            "time": 132.5,
+            "before": 0.0,
+            "after": 0.879,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001310",
+            "time": 132.5,
+            "before": 0.0,
+            "after": 0.876,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000033",
+            "time": 134.5,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000461",
+            "time": 135.5,
+            "before": 0.0,
+            "after": 0.885,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001170",
+            "time": 135.5,
+            "before": 0.0,
+            "after": 0.881,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000004",
+            "time": 136.5,
+            "before": 0.0,
+            "after": 0.895,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000618",
+            "time": 136.5,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001132",
+            "time": 136.5,
+            "before": 0.0,
+            "after": 0.87,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001168",
+            "time": 136.5,
+            "before": 0.0,
+            "after": 0.863,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001277",
+            "time": 136.5,
+            "before": 0.0,
+            "after": 0.862,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000156",
+            "time": 137.0,
+            "before": 0.0,
+            "after": 0.367,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000298",
+            "time": 137.0,
+            "before": 0.0,
+            "after": 0.36,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000441",
+            "time": 137.0,
+            "before": 0.0,
+            "after": 0.358,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000646",
+            "time": 137.0,
+            "before": 0.0,
+            "after": 0.357,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001021",
+            "time": 137.0,
+            "before": 0.0,
+            "after": 0.357,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 137.5,
+            "before": 0.0,
+            "after": 0.15,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000079",
+            "time": 137.5,
+            "before": 0.0,
+            "after": 0.877,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000133",
+            "time": 137.5,
+            "before": 0.0,
+            "after": 0.148,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000252",
+            "time": 137.5,
+            "before": 0.0,
+            "after": 0.145,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000451",
+            "time": 137.5,
+            "before": 0.0,
+            "after": 0.153,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001190",
+            "time": 137.5,
+            "before": 0.0,
+            "after": 0.147,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000072",
+            "time": 138.5,
+            "before": 0.061,
+            "after": 0.224,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000370",
+            "time": 138.5,
+            "before": 0.0,
+            "after": 0.894,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000804",
+            "time": 138.5,
+            "before": 0.06,
+            "after": 0.214,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000825",
+            "time": 138.5,
+            "before": 0.0,
+            "after": 0.856,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001159",
+            "time": 138.5,
+            "before": 0.06,
+            "after": 0.221,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001243",
+            "time": 138.5,
+            "before": 0.06,
+            "after": 0.225,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001398",
+            "time": 138.5,
+            "before": 0.063,
+            "after": 0.222,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000217",
+            "time": 139.0,
+            "before": 0.025,
+            "after": 0.106,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 139.0,
+            "before": 0.024,
+            "after": 0.106,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000797",
+            "time": 139.0,
+            "before": 0.025,
+            "after": 0.104,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001201",
+            "time": 139.0,
+            "before": 0.024,
+            "after": 0.1,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001287",
+            "time": 139.0,
+            "before": 0.025,
+            "after": 0.101,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000040",
+            "time": 140.0,
+            "before": 0.049,
+            "after": 0.141,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000434",
+            "time": 140.0,
+            "before": 0.047,
+            "after": 0.145,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000783",
+            "time": 140.0,
+            "before": 0.048,
+            "after": 0.139,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001221",
+            "time": 140.0,
+            "before": 0.049,
+            "after": 0.141,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001330",
+            "time": 140.0,
+            "before": 0.048,
+            "after": 0.138,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000535",
+            "time": 141.0,
+            "before": 0.071,
+            "after": 0.18,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000647",
+            "time": 141.0,
+            "before": 0.07,
+            "after": 0.178,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000727",
+            "time": 141.0,
+            "before": 0.069,
+            "after": 0.167,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000950",
+            "time": 141.0,
+            "before": 0.0,
+            "after": 0.89,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000960",
+            "time": 141.0,
+            "before": 0.068,
+            "after": 0.171,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001314",
+            "time": 141.0,
+            "before": 0.069,
+            "after": 0.171,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000107",
+            "time": 142.0,
+            "before": 0.089,
+            "after": 0.195,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000259",
+            "time": 142.0,
+            "before": 0.094,
+            "after": 0.202,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000402",
+            "time": 142.0,
+            "before": 0.094,
+            "after": 0.211,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000546",
+            "time": 142.0,
+            "before": 0.093,
+            "after": 0.194,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000782",
+            "time": 142.0,
+            "before": 0.089,
+            "after": 0.199,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000036",
+            "time": 142.5,
+            "before": 0.049,
+            "after": 0.115,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000193",
+            "time": 142.5,
+            "before": 0.046,
+            "after": 0.106,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000576",
+            "time": 142.5,
+            "before": 0.053,
+            "after": 0.113,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000602",
+            "time": 142.5,
+            "before": 0.0,
+            "after": 0.898,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000808",
+            "time": 142.5,
+            "before": 0.045,
+            "after": 0.11,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000890",
+            "time": 142.5,
+            "before": 0.048,
+            "after": 0.11,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000518",
+            "time": 143.5,
+            "before": 0.059,
+            "after": 0.133,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000577",
+            "time": 143.5,
+            "before": 0.062,
+            "after": 0.132,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001344",
+            "time": 143.5,
+            "before": 0.058,
+            "after": 0.122,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001426",
+            "time": 143.5,
+            "before": 0.057,
+            "after": 0.126,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000648",
+            "time": 144.0,
+            "before": 0.0,
+            "after": 0.895,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000611",
+            "time": 144.5,
+            "before": 0.069,
+            "after": 0.13,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000633",
+            "time": 144.5,
+            "before": 0.07,
+            "after": 0.141,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000707",
+            "time": 144.5,
+            "before": 0.071,
+            "after": 0.137,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001349",
+            "time": 144.5,
+            "before": 0.072,
+            "after": 0.142,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000784",
+            "time": 145.5,
+            "before": 0.081,
+            "after": 0.157,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000900",
+            "time": 145.5,
+            "before": 0.078,
+            "after": 0.151,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001070",
+            "time": 145.5,
+            "before": 0.074,
+            "after": 0.141,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001208",
+            "time": 145.5,
+            "before": 0.08,
+            "after": 0.151,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000221",
+            "time": 146.5,
+            "before": 0.089,
+            "after": 0.157,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000589",
+            "time": 146.5,
+            "before": 0.087,
+            "after": 0.158,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001345",
+            "time": 146.5,
+            "before": 0.084,
+            "after": 0.149,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001410",
+            "time": 146.5,
+            "before": 0.0,
+            "after": 0.855,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001411",
+            "time": 146.5,
+            "before": 0.087,
+            "after": 0.15,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000167",
+            "time": 147.5,
+            "before": 0.091,
+            "after": 0.148,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000494",
+            "time": 147.5,
+            "before": 0.077,
+            "after": 0.563,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000740",
+            "time": 147.5,
+            "before": 0.095,
+            "after": 0.156,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000894",
+            "time": 147.5,
+            "before": 0.0,
+            "after": 0.869,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001135",
+            "time": 147.5,
+            "before": 0.092,
+            "after": 0.17,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v001273",
+            "time": 147.5,
+            "before": 0.025,
+            "after": 0.923,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000726",
+            "time": 148.0,
+            "before": 0.046,
+            "after": 0.253,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000964",
+            "time": 148.0,
+            "before": 0.054,
+            "after": 0.101,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000073",
+            "time": 148.5,
+            "before": 0.027,
+            "after": 0.12,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000462",
+            "time": 148.5,
+            "before": 0.095,
+            "after": 0.165,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          },
+          {
+            "vehicle_id": "v000768",
+            "time": 148.5,
+            "before": 0.093,
+            "after": 0.629,
+            "dt_seconds": 0.5,
+            "accel_limit": 1.8
+          }
+        ],
+        "lateral_samples": [
+          {
+            "vehicle_id": "v000319",
+            "time": 15.5,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 16.0,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 16.5,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 17.0,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 17.5,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 21.5,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 22.0,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 22.5,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 23.0,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 23.5,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 23.5,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 24.0,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 24.5,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 25.0,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 25.5,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001112",
+            "time": 27.5,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001112",
+            "time": 28.0,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001112",
+            "time": 28.5,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001112",
+            "time": 29.0,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001112",
+            "time": 29.5,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001287",
+            "time": 32.0,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000402",
+            "time": 32.5,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001287",
+            "time": 32.5,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000402",
+            "time": 33.0,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001287",
+            "time": 33.0,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000402",
+            "time": 33.5,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001287",
+            "time": 33.5,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000402",
+            "time": 34.0,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001287",
+            "time": 34.0,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000402",
+            "time": 34.5,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 35.5,
+            "lateral_position": 0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 36.0,
+            "lateral_position": 1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 36.0,
+            "lateral_position": 0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 36.5,
+            "lateral_position": -1.6,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 36.5,
+            "lateral_position": 1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 36.5,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 37.0,
+            "lateral_position": -1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 37.0,
+            "lateral_position": -1.6,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 37.0,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000034",
+            "time": 37.5,
+            "lateral_position": -0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 37.5,
+            "lateral_position": -1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 37.5,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 38.0,
+            "lateral_position": -0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 38.0,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 38.5,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 39.0,
+            "lateral_position": 0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 39.5,
+            "lateral_position": 1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 40.0,
+            "lateral_position": -1.6,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 40.5,
+            "lateral_position": -1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001040",
+            "time": 41.0,
+            "lateral_position": -0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 45.0,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 45.5,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 46.0,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 46.5,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001243",
+            "time": 46.5,
+            "lateral_position": 0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 47.0,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001243",
+            "time": 47.0,
+            "lateral_position": 1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 47.5,
+            "lateral_position": -0.5,
+            "lateral_speed": -1.0
+          },
+          {
+            "vehicle_id": "v001243",
+            "time": 47.5,
+            "lateral_position": -1.6,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 48.0,
+            "lateral_position": -1.0,
+            "lateral_speed": -1.0
+          },
+          {
+            "vehicle_id": "v001084",
+            "time": 48.0,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001243",
+            "time": 48.0,
+            "lateral_position": -1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000069",
+            "time": 48.5,
+            "lateral_position": -0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 48.5,
+            "lateral_position": -1.5,
+            "lateral_speed": -1.0
+          },
+          {
+            "vehicle_id": "v001084",
+            "time": 48.5,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001243",
+            "time": 48.5,
+            "lateral_position": -0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000069",
+            "time": 49.0,
+            "lateral_position": -1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 49.0,
+            "lateral_position": 1.2,
+            "lateral_speed": -1.0
+          },
+          {
+            "vehicle_id": "v001084",
+            "time": 49.0,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000069",
+            "time": 49.5,
+            "lateral_position": 1.6,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 49.5,
+            "lateral_position": 0.7,
+            "lateral_speed": -1.0
+          },
+          {
+            "vehicle_id": "v001084",
+            "time": 49.5,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000069",
+            "time": 50.0,
+            "lateral_position": 1.067,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000319",
+            "time": 50.0,
+            "lateral_position": 0.2,
+            "lateral_speed": -1.0
+          },
+          {
+            "vehicle_id": "v001084",
+            "time": 50.0,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000069",
+            "time": 50.5,
+            "lateral_position": 0.533,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 53.5,
+            "lateral_position": 0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 54.0,
+            "lateral_position": 1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 54.5,
+            "lateral_position": -1.6,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 55.0,
+            "lateral_position": -1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 55.0,
+            "lateral_position": 0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000716",
+            "time": 55.5,
+            "lateral_position": -0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 55.5,
+            "lateral_position": 1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 56.0,
+            "lateral_position": -1.6,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 56.5,
+            "lateral_position": -1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v000948",
+            "time": 57.0,
+            "lateral_position": -0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 57.5,
+            "lateral_position": -0.504,
+            "lateral_speed": -1.008
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 58.0,
+            "lateral_position": -1.006,
+            "lateral_speed": -1.004
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 58.5,
+            "lateral_position": -1.507,
+            "lateral_speed": -1.003
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 59.0,
+            "lateral_position": 1.192,
+            "lateral_speed": -1.002
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 59.5,
+            "lateral_position": 0.691,
+            "lateral_speed": -1.001
+          },
+          {
+            "vehicle_id": "v001345",
+            "time": 59.5,
+            "lateral_position": 0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001259",
+            "time": 60.0,
+            "lateral_position": 0.158,
+            "lateral_speed": -1.067
+          },
+          {
+            "vehicle_id": "v001345",
+            "time": 60.0,
+            "lateral_position": 1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001345",
+            "time": 60.5,
+            "lateral_position": -1.6,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001345",
+            "time": 61.0,
+            "lateral_position": -1.067,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001184",
+            "time": 61.5,
+            "lateral_position": 0.5,
+            "lateral_speed": 1.0
+          },
+          {
+            "vehicle_id": "v001345",
+            "time": 61.5,
+            "lateral_position": -0.533,
+            "lateral_speed": 1.067
+          },
+          {
+            "vehicle_id": "v001184",
+            "time": 62.0,
+            "lateral_position": 1.0,
+            "lateral_speed": 1.0
+          },
+          {
+            "vehicle_id": "v001184",
+            "time": 62.5,
+            "lateral_position": 1.5,
+            "lateral_speed": 1.0
+          }
+        ],
+        "incident_summary": {
+          "incident_seed": 777,
+          "incident_seed_source": "specified",
+          "max_incidents": 3,
+          "breakdown_rate": 1e-06,
+          "incident_mode": "off",
+          "incidents": [],
+          "breakdowns": 0,
+          "cleared": 0,
+          "detoured_vehicles": 0,
+          "merge_requests": 0,
+          "merged_vehicles": 0,
+          "probability_unit": "eligible vehicle per simulated second",
+          "random_trials": 0,
+          "event_cooldown_seconds": 30,
+          "regional_notice_receivers": 0
+        },
+        "reservation_metrics": {
+          "J01": {},
+          "J02": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 2,
+                "oldest_wait": 73.5,
+                "downstream": [
+                  {
+                    "junction": "J03",
+                    "edge": "M02x03_J03"
+                  }
+                ],
+                "score": 9.350000000000001
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J03": {},
+          "J04": {},
+          "J05": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 3,
+                "oldest_wait": 22.0,
+                "downstream": [
+                  {
+                    "junction": "J06",
+                    "edge": "M05x06_J06"
+                  },
+                  {
+                    "junction": "J11",
+                    "edge": "M05x11_J11"
+                  }
+                ],
+                "score": 5.2
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J06": {},
+          "J07": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 35.0,
+                "oldest_wait": 23.5,
+                "downstream": [
+                  {
+                    "junction": "J08",
+                    "edge": "M07x08_J08"
+                  },
+                  {
+                    "junction": "J13",
+                    "edge": "M07x13_J13"
+                  }
+                ],
+                "score": 37.35
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J08": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 8.25,
+                "oldest_wait": 9.5,
+                "downstream": [
+                  {
+                    "junction": "J09",
+                    "edge": "M08x09_J09"
+                  },
+                  {
+                    "junction": "J14",
+                    "edge": "M08x14_J14"
+                  }
+                ],
+                "score": 9.2
+              },
+              {
+                "phase": 1,
+                "demand": 0.25,
+                "oldest_wait": 0,
+                "downstream": [
+                  {
+                    "junction": "J02",
+                    "edge": "M02x08_J02"
+                  }
+                ],
+                "score": 0.25
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J09": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 2.75,
+                "oldest_wait": 4.0,
+                "downstream": [
+                  {
+                    "junction": "J15",
+                    "edge": "M09x15_J15"
+                  },
+                  {
+                    "junction": "J10",
+                    "edge": "M09x10_J10"
+                  }
+                ],
+                "score": 3.15
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 1,
+                "oldest_wait": 19.0,
+                "downstream": [
+                  {
+                    "junction": "J10",
+                    "edge": "M09x10_J10"
+                  }
+                ],
+                "score": 2.9000000000000004
+              }
+            ]
+          },
+          "J10": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 5.5,
+                "oldest_wait": 17.0,
+                "downstream": [
+                  {
+                    "junction": "J11",
+                    "edge": "M10x11_J11"
+                  },
+                  {
+                    "junction": "J16",
+                    "edge": "M10x16_J16"
+                  }
+                ],
+                "score": 7.2
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 1,
+                "oldest_wait": 11.0,
+                "downstream": [
+                  {
+                    "junction": "J11",
+                    "edge": "M10x11_J11"
+                  }
+                ],
+                "score": 2.1
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J11": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 5,
+                "oldest_wait": 26.0,
+                "downstream": [
+                  {
+                    "junction": "J12",
+                    "edge": "M11x12_J12"
+                  }
+                ],
+                "score": 7.6
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 3,
+                "oldest_wait": 24.0,
+                "downstream": [
+                  {
+                    "junction": "J17",
+                    "edge": "M11x17_J17"
+                  }
+                ],
+                "score": 5.4
+              },
+              {
+                "phase": 3,
+                "demand": 2,
+                "oldest_wait": 30.5,
+                "downstream": [
+                  {
+                    "junction": "J12",
+                    "edge": "M11x12_J12"
+                  }
+                ],
+                "score": 5.050000000000001
+              }
+            ]
+          },
+          "J12": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 4,
+                "oldest_wait": 25.0,
+                "downstream": [
+                  {
+                    "junction": "J18",
+                    "edge": "M12x18_J18"
+                  }
+                ],
+                "score": 6.5
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J13": {},
+          "J14": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0.75,
+                "oldest_wait": 0,
+                "downstream": [
+                  {
+                    "junction": "J20",
+                    "edge": "M14x20_J20"
+                  }
+                ],
+                "score": 0.75
+              },
+              {
+                "phase": 3,
+                "demand": 3.5,
+                "oldest_wait": 10.5,
+                "downstream": [
+                  {
+                    "junction": "J15",
+                    "edge": "M14x15_J15"
+                  }
+                ],
+                "score": 4.55
+              }
+            ]
+          },
+          "J15": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 1,
+                "oldest_wait": 17.0,
+                "downstream": [
+                  {
+                    "junction": "J21",
+                    "edge": "M15x21_J21"
+                  }
+                ],
+                "score": 2.7
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 4,
+                "oldest_wait": 18.5,
+                "downstream": [
+                  {
+                    "junction": "J16",
+                    "edge": "M15x16_J16"
+                  }
+                ],
+                "score": 5.85
+              }
+            ]
+          },
+          "J16": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 7.25,
+                "oldest_wait": 17.0,
+                "downstream": [
+                  {
+                    "junction": "J17",
+                    "edge": "M16x17_J17"
+                  },
+                  {
+                    "junction": "J22",
+                    "edge": "M16x22_J22"
+                  }
+                ],
+                "score": 8.95
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 1,
+                "oldest_wait": 12.5,
+                "downstream": [
+                  {
+                    "junction": "J10",
+                    "edge": "M10x16_J10"
+                  }
+                ],
+                "score": 2.25
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J17": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 1,
+                "demand": 1,
+                "oldest_wait": 6.5,
+                "downstream": [
+                  {
+                    "junction": "J11",
+                    "edge": "M11x17_J11"
+                  }
+                ],
+                "score": 1.65
+              },
+              {
+                "phase": 2,
+                "demand": 3,
+                "oldest_wait": 23.5,
+                "downstream": [
+                  {
+                    "junction": "J18",
+                    "edge": "M17x18_J18"
+                  },
+                  {
+                    "junction": "J11",
+                    "edge": "M11x17_J11"
+                  }
+                ],
+                "score": 5.35
+              },
+              {
+                "phase": 3,
+                "demand": 4,
+                "oldest_wait": 30.5,
+                "downstream": [
+                  {
+                    "junction": "J18",
+                    "edge": "M17x18_J18"
+                  }
+                ],
+                "score": 7.050000000000001
+              }
+            ]
+          },
+          "J18": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 3.75,
+                "oldest_wait": 17.0,
+                "downstream": [],
+                "score": 5.45
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 2,
+                "oldest_wait": 15.5,
+                "downstream": [],
+                "score": 3.55
+              },
+              {
+                "phase": 3,
+                "demand": 4,
+                "oldest_wait": 26.5,
+                "downstream": [],
+                "score": 6.65
+              }
+            ]
+          },
+          "J19": {},
+          "J20": {},
+          "J21": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 1,
+                "oldest_wait": 10.0,
+                "downstream": [
+                  {
+                    "junction": "J22",
+                    "edge": "M21x22_J22"
+                  }
+                ],
+                "score": 2.0
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 1,
+                "oldest_wait": 45.5,
+                "downstream": [
+                  {
+                    "junction": "J22",
+                    "edge": "M21x22_J22"
+                  }
+                ],
+                "score": 5.55
+              }
+            ]
+          },
+          "J22": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 1.5,
+                "oldest_wait": 3.5,
+                "downstream": [
+                  {
+                    "junction": "J23",
+                    "edge": "M22x23_J23"
+                  }
+                ],
+                "score": 1.85
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J23": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 1,
+                "oldest_wait": 19.5,
+                "downstream": [
+                  {
+                    "junction": "J24",
+                    "edge": "M23x24_J24"
+                  }
+                ],
+                "score": 2.95
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          },
+          "J24": {
+            "phase_scores": [
+              {
+                "phase": 0,
+                "demand": 2.25,
+                "oldest_wait": 4.5,
+                "downstream": [
+                  {
+                    "junction": "J18",
+                    "edge": "M18x24_J18"
+                  }
+                ],
+                "score": 2.7
+              },
+              {
+                "phase": 1,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 2,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              },
+              {
+                "phase": 3,
+                "demand": 0,
+                "oldest_wait": 0,
+                "downstream": [],
+                "score": 0.0
+              }
+            ]
+          }
+        },
+        "resources_start": {
+          "cloud": {
+            "pid": 34412,
+            "cpu_seconds": 1.5781,
+            "rss_mb": 48.54
+          },
+          "J1": {
+            "pid": 19012,
+            "cpu_seconds": 0.2656,
+            "rss_mb": 36.11
+          },
+          "J2": {
+            "pid": 26300,
+            "cpu_seconds": 0.25,
+            "rss_mb": 36.39
+          },
+          "J3": {
+            "pid": 48088,
+            "cpu_seconds": 0.25,
+            "rss_mb": 36.18
+          },
+          "J4": {
+            "pid": 45592,
+            "cpu_seconds": 0.25,
+            "rss_mb": 35.92
+          },
+          "RA": {
+            "pid": 33660,
+            "cpu_seconds": 0.1094,
+            "rss_mb": 33.78
+          },
+          "RB": {
+            "pid": 9880,
+            "cpu_seconds": 0.1406,
+            "rss_mb": 33.76
+          },
+          "RC": {
+            "pid": 32704,
+            "cpu_seconds": 0.2031,
+            "rss_mb": 33.96
+          },
+          "RD": {
+            "pid": 27480,
+            "cpu_seconds": 0.1562,
+            "rss_mb": 34.02
+          },
+          "runner": {
+            "cpu_seconds": 1.9531,
+            "rss_mb": 66.43
+          },
+          "sumo": {
+            "cpu_seconds": 0.1406,
+            "rss_mb": 32.7
+          }
+        },
+        "resources_end": {
+          "cloud": {
+            "pid": 34412,
+            "cpu_seconds": 350.1094,
+            "rss_mb": 49.7
+          },
+          "J1": {
+            "pid": 19012,
+            "cpu_seconds": 1.1094,
+            "rss_mb": 36.27
+          },
+          "J2": {
+            "pid": 26300,
+            "cpu_seconds": 0.8438,
+            "rss_mb": 36.54
+          },
+          "J3": {
+            "pid": 48088,
+            "cpu_seconds": 0.8594,
+            "rss_mb": 36.32
+          },
+          "J4": {
+            "pid": 45592,
+            "cpu_seconds": 1.0781,
+            "rss_mb": 36.06
+          },
+          "RA": {
+            "pid": 33660,
+            "cpu_seconds": 9.1719,
+            "rss_mb": 35.11
+          },
+          "RB": {
+            "pid": 9880,
+            "cpu_seconds": 7.3594,
+            "rss_mb": 34.76
+          },
+          "RC": {
+            "pid": 32704,
+            "cpu_seconds": 7.1719,
+            "rss_mb": 34.95
+          },
+          "RD": {
+            "pid": 27480,
+            "cpu_seconds": 8.4062,
+            "rss_mb": 35.06
+          },
+          "runner": {
+            "cpu_seconds": 381.5156,
+            "rss_mb": 68.35
+          },
+          "sumo": {
+            "cpu_seconds": 88.1562,
+            "rss_mb": 47.41
+          }
+        },
+        "peak_rss_mb": {
+          "cloud": 50.25,
+          "J1": 36.32,
+          "J2": 36.62,
+          "J3": 36.39,
+          "J4": 36.14,
+          "RA": 35.11,
+          "RB": 34.8,
+          "RC": 34.95,
+          "RD": 35.06,
+          "runner": 69.79,
+          "sumo": 48.91
+        },
+        "scope": "native protected traffic signals",
+        "cloud_requests": 1662,
+        "cloud_request_bytes": 157117699,
+        "cloud_failures": 0,
+        "region_requests": 27989,
+        "region_request_bytes": 1616476401,
+        "region_failures": 0,
+        "global_updates": 1661,
+        "applied_cloud_plans": 1661,
+        "control_requests": 27985,
+        "control_request_bytes": 1616095577,
+        "control_failures": 0,
+        "controller_batches": 27985,
+        "controller_cpu_microseconds": 1281250,
+        "controller_wall_microseconds": 2381452,
+        "regional_hold_samples": 0,
+        "idle_control_skips": 43721,
+        "global_reroutes": 8059,
+        "arrival_metrics": {
+          "requested_trips": 1440,
+          "completed_trips": 788,
+          "comparable_cohorts": 43,
+          "incomplete_multi_vehicle_cohorts": 11,
+          "within_60_cohorts": 1,
+          "within_60_rate": 0.0233,
+          "arrival_spread_p95_seconds": 1005.5,
+          "original_eta_absolute_error_p95_seconds": 2719.546
+        },
+        "actual_cloud_cpu_samples": [
+          {
+            "pid": 34412,
+            "started_at": 1796622589.4381633,
+            "process_cpu_seconds": 1.5625,
+            "platform": "nt",
+            "sampled_wall_time": 1796622708.1305654
+          },
+          {
+            "pid": 34412,
+            "started_at": 1796622589.4381633,
+            "process_cpu_seconds": 350.078125,
+            "platform": "nt",
+            "sampled_wall_time": 1796623628.8405654
+          }
+        ],
+        "actual_cloud_cpu_delta_seconds": 348.515625,
+        "cloud_cpu_window_restarted": false,
+        "control_api_p50_ms": 4.198,
+        "control_api_p95_ms": 9.04,
+        "control_api_p99_ms": 16.299,
+        "regional_service_count": 4,
+        "taper_connections": 56,
+        "mean_applied_plan_age_seconds": 0.0,
+        "incident_responses": {},
+        "physical_metrics": {
+          "all_road_body_overlaps": 0,
+          "braking_limit_violations": 0,
+          "hard_braking_steps": 0,
+          "lateral_clearance_holds": 30700,
+          "merge_passages": 1892,
+          "expansion_passages": 1934,
+          "body_pair_checks": 9449206,
+          "speed_step_checks": 2233794,
+          "entry_lane_change_restricted_steps": 154142
+        },
+        "flow_metrics": {
+          "definition": "physical stopped seconds includes artificial reservation stops; future demand excluded from insertion backlog",
+          "physical_stopped_vehicle_seconds": 684029.5,
+          "completed_mean_physical_stop_seconds": 786.266,
+          "completed_p95_physical_stop_seconds": 1230.0,
+          "completed_mean_requested_trip_seconds": 1878.039,
+          "restricted_mean_requested_elapsed_seconds": 2531.73,
+          "stop_episodes": 9666,
+          "peak_stopped": 437,
+          "spillback_seconds": 0.0,
+          "spillback_corridor_seconds": {},
+          "spillback_examples": [],
+          "mode_seconds": {
+            "normal": 251.0,
+            "eco": 16.0,
+            "peak": 3333.0
+          },
+          "modeled_fuel_g": 873710.01,
+          "modeled_co2_g": 2739144.518,
+          "emission_model": "HBEFA3/PC_G_EU4; native tripinfo device totals, including unfinished inserted vehicles",
+          "sampled_fuel_g": 873825.419,
+          "sampled_co2_g": 2739506.29,
+          "controller_cpu_seconds": 1.28125,
+          "periods": [
+            {
+              "name": "surge",
+              "start": 0,
+              "end": 390.0,
+              "relative_rate": 8,
+              "represented_clock": "集中幹道壓力"
+            },
+            {
+              "name": "recovery",
+              "start": 390.0,
+              "end": 600,
+              "relative_rate": 0.2,
+              "represented_clock": "需求退潮"
+            }
+          ],
+          "observed_final": {
+            "time": 3600.0,
+            "requested": 1440,
+            "departed": 966,
+            "arrived": 788,
+            "active": 178,
+            "due_not_inserted": 474,
+            "future_demand": 0,
+            "stopped": 96,
+            "physical_stopped_vehicle_seconds": 684029.5,
+            "spillback_corridors": [],
+            "max_stopped_tail_span_m": 31.44,
+            "operating_mode": "peak",
+            "controller_batches": 27981,
+            "idle_control_skips": 43714,
+            "controller_cpu_seconds": 1.28125,
+            "fuel_g": 873825.4191,
+            "co2_g": 2739506.2899
+          },
+          "service_cpu_seconds": {
+            "cloud": 348.515625,
+            "RA": 9.0625,
+            "RB": 7.2188,
+            "RC": 6.9688,
+            "RD": 8.25
+          },
+          "all_control_services_cpu_seconds": 380.0157,
+          "measurement_note": "Service CPU is start/end process CPU; per-call CPU uses OS clock granularity. Energy in joules is not measured."
+        }
+      },
+      "demand_sha256": "02279693670703fc35c809ff0d40c3489832de3bd3d0bdf7025c6a4004f6f8ea",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "calculation_fingerprint": "77a8ff865b4aa7b73132a5d52a962dbbc1ee47e4dbfb2ee5cd0fd4f87e4a78ed"
+    },
+    {
+      "case_id": "22-capacity-signals",
+      "group": "capacity-signals",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "local",
+        "seed": 74,
+        "vehicles": 1440,
+        "demand_seconds": 600,
+        "demand_profile": "spillback"
+      },
+      "run_id": "20261207-140709-local-379400",
+      "status": "running",
+      "effective_config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "demand_profile": "spillback",
+        "scheduling": "demand_aware",
+        "control_location": "edge",
+        "cloud_url": "http://127.0.0.1:8000",
+        "planner_location": "host",
+        "cloud_delay_seconds": 0.0,
+        "cloud_delay_model": "configured",
+        "mode": "local",
+        "vehicles": 1440,
+        "seed": 74,
+        "demand_seconds": 600,
+        "max_seconds": 3600,
+        "pace": 0.0,
+        "outage": false,
+        "incident_mode": "off",
+        "breakdown_rate": 1e-06,
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "flow_case": "mixed",
+        "incident_seed_source": "specified"
+      },
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\HP\\OneDrive\\附件\\文件\\ChatGPT\\嵌入式\\cloud-edge-traffic\\runtime\\app.py\", line 141, in job\n    execute(\n    ~~~~~~~^\n        RESULTS / self.run_id,\n        ^^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n        self.cluster.resources,\n        ^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\HP\\OneDrive\\附件\\文件\\ChatGPT\\嵌入式\\cloud-edge-traffic\\simulation\\autonomous_runner.py\", line 198, in run\n    physical.update(now, obs)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\HP\\OneDrive\\附件\\文件\\ChatGPT\\嵌入式\\cloud-edge-traffic\\simulation\\city\\physical.py\", line 156, in update\n    raise RuntimeError(\n        f\"Physical overlap on city road: {vid}, {other}, {now}\"\n    )\nRuntimeError: Physical overlap on city road: v001150, v000001, 475.5\n"
+    },
+    {
+      "case_id": "23-placement",
+      "group": "placement",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "cloud",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "fixed",
+        "seed": 71,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "24-placement",
+      "group": "placement",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "cloud",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "local",
+        "seed": 71,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "25-placement",
+      "group": "placement",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "cloud",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 71,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "26-container",
+      "group": "container",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "container",
+        "control_location": "cloud",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 71,
+        "vehicles": 480,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    },
+    {
+      "case_id": "27-cloud-eco",
+      "group": "cloud-eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "cloud",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 71,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "28-cloud-eco",
+      "group": "cloud-eco",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "cloud",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "always",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 71,
+        "vehicles": 48,
+        "demand_seconds": 900,
+        "demand_profile": "offpeak"
+      }
+    },
+    {
+      "case_id": "29-spillback-coordination",
+      "group": "spillback-coordination",
+      "config": {
+        "network": "city24",
+        "coordination": "local",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 74,
+        "vehicles": 1440,
+        "demand_seconds": 600,
+        "demand_profile": "spillback"
+      }
+    },
+    {
+      "case_id": "30-spillback-coordination",
+      "group": "spillback-coordination",
+      "config": {
+        "network": "city24",
+        "coordination": "regional",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "off",
+        "incident_seed": 777,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 74,
+        "vehicles": 1440,
+        "demand_seconds": 600,
+        "demand_profile": "spillback"
+      }
+    },
+    {
+      "case_id": "31-random-incident",
+      "group": "random-incident",
+      "config": {
+        "network": "city24",
+        "coordination": "global",
+        "origin": "W1",
+        "destination": "E2",
+        "traffic_pattern": "mixed",
+        "planner_location": "host",
+        "control_location": "edge",
+        "cloud_delay_seconds": 0,
+        "cloud_delay_model": "configured",
+        "scheduling": "demand_aware",
+        "pace": 0,
+        "incident_mode": "random",
+        "incident_seed": 91573,
+        "max_incidents": 3,
+        "outage": false,
+        "max_seconds": 3600,
+        "mode": "reservation",
+        "seed": 74,
+        "vehicles": 720,
+        "demand_seconds": 900,
+        "demand_profile": "commute_day"
+      }
+    }
+  ],
+  "previous_study": "results\\peak\\development\\study-before-entry-buffer-fix.json",
+  "amendment": "All31 rerun with30m straight insertion buffer; native1440 safety cases executed first; old20 completed runs retained as historical observations",
+  "execution_order": [
+    "21-capacity-signals",
+    "22-capacity-signals",
+    "31-random-incident",
+    "29-spillback-coordination",
+    "30-spillback-coordination",
+    "01-commute",
+    "02-commute",
+    "03-commute",
+    "04-commute",
+    "05-commute",
+    "06-commute",
+    "07-commute",
+    "08-commute",
+    "09-commute",
+    "10-eco",
+    "11-eco",
+    "12-eco",
+    "13-eco",
+    "14-eco",
+    "15-eco",
+    "16-offpeak-signals",
+    "17-offpeak-signals",
+    "18-capacity",
+    "19-capacity",
+    "20-capacity",
+    "23-placement",
+    "24-placement",
+    "25-placement",
+    "26-container",
+    "27-cloud-eco",
+    "28-cloud-eco"
+  ]
+}

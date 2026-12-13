@@ -1,0 +1,24 @@
+{
+  "status": "reproduced-and-corrected",
+  "original_source_hash": "40557152124f75b0d6a7a16d2411c6f8db11eedbed59443779767442df613677",
+  "affected_example": "20261209-110959-local-968300",
+  "vehicle_id": "v000248",
+  "observed_before_fix": {
+    "time": 440.0,
+    "edge": "M15x16_J15",
+    "lane": "M15x16_J15_0",
+    "native_stop_position": 79.60000000000001,
+    "native_stop_duration": 1000000,
+    "controller_gate": null,
+    "controller_upstream_gate": null,
+    "alignment_owner": "v000354"
+  },
+  "observed_after_fix": {
+    "retained_through_lane_change_at": 441.0,
+    "released_at": 460.5,
+    "native_stops_after_release": []
+  },
+  "cause": "Filtered candidates were incorrectly used as the native-stop lifecycle presence set.",
+  "trace": "../../diagnostic-owned-stops-v9/stop-trace.ndjson",
+  "formal_scope": "V9 records retained as development data; all formal cells rerun on V10."
+}

@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: cloud-control
+    static_configs:
+      - targets: ["cloud-control:8000"]
+  - job_name: edge-intersections
+    static_configs:
+      - targets: ["edge-north:8101", "edge-south:8102", "edge-east:8103", "edge-west:8104"]
+

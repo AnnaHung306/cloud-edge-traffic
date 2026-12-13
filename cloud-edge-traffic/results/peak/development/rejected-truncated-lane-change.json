@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "historical_run": "20261207-135146-fixed-335500",
+  "rejected_reason": "AssertionError('A continuous lane change was truncated')",
+  "interruption_persisted": true,
+  "formal_v3_study_untouched": true
+}

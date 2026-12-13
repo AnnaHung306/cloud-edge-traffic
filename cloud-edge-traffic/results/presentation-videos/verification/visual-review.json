@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "scope": "Native browser playback plus decoded frames inspected; headings, numeric subtitles, incident marker and final results legible without player controls.",
+  "files": {
+    "verification/01-commute-summary-decoded.jpg": "79a3631ff68f47a381028a5d7c9dea7f1118a66434b4bd35b791729165a27179",
+    "verification/02-offpeak-summary-decoded.jpg": "c61bfe235234273165d71387054cd6cb1d8009a295247ea24e1b2e9b5cbc0371",
+    "verification/03-surge-summary-decoded.jpg": "7a4ccc6fbbf40b7f738c17460b347175e26231bd521566b749b67a22d6758430",
+    "verification/04-random-failure-scene-decoded.jpg": "81738a98834b8761b9780c24f7479e9e7ce7de6062790a8cac6ea470e384f350",
+    "verification/04-random-failure-summary-decoded.jpg": "f1a24861cc843d456e401d697fd5ecd1712c9b38bcdd22aed561515b26a2d2b2"
+  }
+}

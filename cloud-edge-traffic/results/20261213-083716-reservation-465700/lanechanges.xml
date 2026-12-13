@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-13T08:37:18.596058+08:00 by Eclipse SUMO sumo 1.29.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\results\20261213-083716-reservation-465700\network.net.xml"/>
+        <route-files value="C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\results\20261213-083716-reservation-465700\demand.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\results\20261213-083716-reservation-465700\tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <lanechange-output value="C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\results\20261213-083716-reservation-465700\lanechanges.xml"/>
+    </output>
+
+    <time>
+        <step-length value=".5"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <time-to-teleport value="-1"/>
+        <lanechange.duration value="3"/>
+    </processing>
+
+    <report>
+        <log value="C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\results\20261213-083716-reservation-465700\sumo.log"/>
+        <duration-log.disable value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <emissions>
+        <device.emissions.probability value="1"/>
+    </emissions>
+
+    <traci_server>
+        <remote-port value="62690"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="77"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<lanechanges>
+    <change id="v000004" type="car" time="80.50" from="J12_M11x12_1" to="J12_M11x12_0" dir="-1" speed="10.20" pos="47.40" reason="keepRight" leaderGap="None" leaderSecureGap="None" leaderSpeed="None" followerGap="None" followerSecureGap="None" followerSpeed="None" origLeaderGap="None" origLeaderSecureGap="None" origLeaderSpeed="None"/>
+    <change id="v000022" type="car" time="119.00" from="J18_M17x18_1" to="J18_M17x18_0" dir="-1" speed="11.84" pos="50.18" reason="keepRight" leaderGap="40.01" leaderSecureGap="12.21" leaderSpeed="11.19" followerGap="None" followerSecureGap="None" followerSpeed="None" origLeaderGap="None" origLeaderSecureGap="None" origLeaderSpeed="None"/>
+    <change id="v000008" type="car" time="123.00" from="J12_M11x12_1" to="J12_M11x12_0" dir="-1" speed="11.23" pos="49.83" reason="keepRight" leaderGap="47.78" leaderSecureGap="11.17" leaderSpeed="11.73" followerGap="None" followerSecureGap="None" followerSpeed="None" origLeaderGap="None" origLeaderSecureGap="None" origLeaderSpeed="None"/>
+    <change id="v000011" type="car" time="133.00" from="J18_M17x18_1" to="J18_M17x18_0" dir="-1" speed="8.58" pos="46.33" reason="keepRight" leaderGap="23.77" leaderSecureGap="11.22" leaderSpeed="11.22" followerGap="None" followerSecureGap="None" followerSpeed="None" origLeaderGap="None" origLeaderSecureGap="None" origLeaderSpeed="None"/>
+    <change id="v000019" type="car" time="147.50" from="J13_M13x14_1" to="J13_M13x14_0" dir="-1" speed="10.22" pos="47.82" reason="keepRight" leaderGap="None" leaderSecureGap="None" leaderSpeed="None" followerGap="43.61" followerSecureGap="0.00" followerSpeed="4.91" origLeaderGap="None" origLeaderSecureGap="None" origLeaderSpeed="None"/>
+    <change id="v000009" type="car" time="147.50" from="J07_M07x08_1" to="J07_M07x08_0" dir="-1" speed="9.07" pos="46.10" reason="keepRight" leaderGap="96.74" leaderSecureGap="7.45" leaderSpeed="10.62" followerGap="None" followerSecureGap="None" followerSpeed="None" origLeaderGap="129.21" origLeaderSecureGap="8.22" origLeaderSpeed="10.31"/>
+    <change id="v000019" type="car" time="364.00" from="J18_E2_0" to="J18_E2_1" dir="1" speed="5.98" pos="95.10" reason="speedGain" leaderGap="None" leaderSecureGap="None" leaderSpeed="None" followerGap="None" followerSecureGap="None" followerSpeed="None" origLeaderGap="15.87" origLeaderSecureGap="13.53" origLeaderSpeed="8.97"/>
+</lanechanges>

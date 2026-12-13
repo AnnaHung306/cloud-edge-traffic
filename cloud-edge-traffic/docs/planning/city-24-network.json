@@ -1,0 +1,576 @@
+{
+  "nodes": [
+    {
+      "id": "J01",
+      "r": 0,
+      "c": 0,
+      "lanes": 1,
+      "region": "RA",
+      "name": "住宅入口"
+    },
+    {
+      "id": "J02",
+      "r": 0,
+      "c": 1,
+      "lanes": 2,
+      "region": "RA",
+      "name": ""
+    },
+    {
+      "id": "J03",
+      "r": 0,
+      "c": 2,
+      "lanes": 1,
+      "region": "RA",
+      "name": ""
+    },
+    {
+      "id": "J04",
+      "r": 0,
+      "c": 3,
+      "lanes": 1,
+      "region": "RB",
+      "name": ""
+    },
+    {
+      "id": "J05",
+      "r": 0,
+      "c": 4,
+      "lanes": 2,
+      "region": "RB",
+      "name": ""
+    },
+    {
+      "id": "J06",
+      "r": 0,
+      "c": 5,
+      "lanes": 1,
+      "region": "RB",
+      "name": "醫療園區"
+    },
+    {
+      "id": "J07",
+      "r": 1,
+      "c": 0,
+      "lanes": 2,
+      "region": "RA",
+      "name": ""
+    },
+    {
+      "id": "J08",
+      "r": 1,
+      "c": 1,
+      "lanes": 3,
+      "region": "RA",
+      "name": ""
+    },
+    {
+      "id": "J09",
+      "r": 1,
+      "c": 2,
+      "lanes": 2,
+      "region": "RA",
+      "name": ""
+    },
+    {
+      "id": "J10",
+      "r": 1,
+      "c": 3,
+      "lanes": 2,
+      "region": "RB",
+      "name": ""
+    },
+    {
+      "id": "J11",
+      "r": 1,
+      "c": 4,
+      "lanes": 3,
+      "region": "RB",
+      "name": ""
+    },
+    {
+      "id": "J12",
+      "r": 1,
+      "c": 5,
+      "lanes": 2,
+      "region": "RB",
+      "name": ""
+    },
+    {
+      "id": "J13",
+      "r": 2,
+      "c": 0,
+      "lanes": 2,
+      "region": "RC",
+      "name": ""
+    },
+    {
+      "id": "J14",
+      "r": 2,
+      "c": 1,
+      "lanes": 3,
+      "region": "RC",
+      "name": "工業園區"
+    },
+    {
+      "id": "J15",
+      "r": 2,
+      "c": 2,
+      "lanes": 2,
+      "region": "RC",
+      "name": ""
+    },
+    {
+      "id": "J16",
+      "r": 2,
+      "c": 3,
+      "lanes": 2,
+      "region": "RD",
+      "name": ""
+    },
+    {
+      "id": "J17",
+      "r": 2,
+      "c": 4,
+      "lanes": 3,
+      "region": "RD",
+      "name": ""
+    },
+    {
+      "id": "J18",
+      "r": 2,
+      "c": 5,
+      "lanes": 2,
+      "region": "RD",
+      "name": ""
+    },
+    {
+      "id": "J19",
+      "r": 3,
+      "c": 0,
+      "lanes": 1,
+      "region": "RC",
+      "name": ""
+    },
+    {
+      "id": "J20",
+      "r": 3,
+      "c": 1,
+      "lanes": 2,
+      "region": "RC",
+      "name": ""
+    },
+    {
+      "id": "J21",
+      "r": 3,
+      "c": 2,
+      "lanes": 1,
+      "region": "RC",
+      "name": ""
+    },
+    {
+      "id": "J22",
+      "r": 3,
+      "c": 3,
+      "lanes": 1,
+      "region": "RD",
+      "name": ""
+    },
+    {
+      "id": "J23",
+      "r": 3,
+      "c": 4,
+      "lanes": 2,
+      "region": "RD",
+      "name": "轉運站"
+    },
+    {
+      "id": "J24",
+      "r": 3,
+      "c": 5,
+      "lanes": 1,
+      "region": "RD",
+      "name": ""
+    },
+    {
+      "id": "N1",
+      "gate": true,
+      "attachment": "J02",
+      "region": "RA"
+    },
+    {
+      "id": "N2",
+      "gate": true,
+      "attachment": "J05",
+      "region": "RB"
+    },
+    {
+      "id": "S1",
+      "gate": true,
+      "attachment": "J20",
+      "region": "RC"
+    },
+    {
+      "id": "S2",
+      "gate": true,
+      "attachment": "J23",
+      "region": "RD"
+    },
+    {
+      "id": "W1",
+      "gate": true,
+      "attachment": "J07",
+      "region": "RA"
+    },
+    {
+      "id": "W2",
+      "gate": true,
+      "attachment": "J13",
+      "region": "RC"
+    },
+    {
+      "id": "E1",
+      "gate": true,
+      "attachment": "J12",
+      "region": "RB"
+    },
+    {
+      "id": "E2",
+      "gate": true,
+      "attachment": "J18",
+      "region": "RD"
+    }
+  ],
+  "edges": [
+    {
+      "a": "J01",
+      "b": "J02",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J01",
+      "b": "J07",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J02",
+      "b": "J03",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J02",
+      "b": "J08",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J03",
+      "b": "J04",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J03",
+      "b": "J09",
+      "kind": "street",
+      "length": 400,
+      "time": 72.01920768307323
+    },
+    {
+      "a": "J04",
+      "b": "J05",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J04",
+      "b": "J10",
+      "kind": "street",
+      "length": 400,
+      "time": 72.01920768307323
+    },
+    {
+      "a": "J05",
+      "b": "J06",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J05",
+      "b": "J11",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J06",
+      "b": "J12",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J07",
+      "b": "J08",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J07",
+      "b": "J13",
+      "kind": "collector",
+      "length": 400,
+      "time": 54.003600360036
+    },
+    {
+      "a": "J08",
+      "b": "J09",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J08",
+      "b": "J14",
+      "kind": "arterial",
+      "length": 400,
+      "time": 42.79769618430525
+    },
+    {
+      "a": "J09",
+      "b": "J10",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J09",
+      "b": "J15",
+      "kind": "street",
+      "length": 400,
+      "time": 66.01920768307323
+    },
+    {
+      "a": "J10",
+      "b": "J11",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J10",
+      "b": "J16",
+      "kind": "street",
+      "length": 400,
+      "time": 66.01920768307323
+    },
+    {
+      "a": "J11",
+      "b": "J12",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J11",
+      "b": "J17",
+      "kind": "arterial",
+      "length": 400,
+      "time": 42.79769618430525
+    },
+    {
+      "a": "J12",
+      "b": "J18",
+      "kind": "collector",
+      "length": 400,
+      "time": 54.003600360036
+    },
+    {
+      "a": "J13",
+      "b": "J14",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J13",
+      "b": "J19",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J14",
+      "b": "J15",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J14",
+      "b": "J20",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J15",
+      "b": "J16",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J15",
+      "b": "J21",
+      "kind": "street",
+      "length": 400,
+      "time": 72.01920768307323
+    },
+    {
+      "a": "J16",
+      "b": "J17",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J16",
+      "b": "J22",
+      "kind": "street",
+      "length": 400,
+      "time": 72.01920768307323
+    },
+    {
+      "a": "J17",
+      "b": "J18",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J17",
+      "b": "J23",
+      "kind": "arterial",
+      "length": 400,
+      "time": 46.79769618430525
+    },
+    {
+      "a": "J18",
+      "b": "J24",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J19",
+      "b": "J20",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J20",
+      "b": "J21",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J21",
+      "b": "J22",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J22",
+      "b": "J23",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "J23",
+      "b": "J24",
+      "kind": "collector",
+      "length": 400,
+      "time": 60.003600360036
+    },
+    {
+      "a": "N1",
+      "b": "J02",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    },
+    {
+      "a": "N2",
+      "b": "J05",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    },
+    {
+      "a": "S1",
+      "b": "J20",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    },
+    {
+      "a": "S2",
+      "b": "J23",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    },
+    {
+      "a": "W1",
+      "b": "J07",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    },
+    {
+      "a": "W2",
+      "b": "J13",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    },
+    {
+      "a": "E1",
+      "b": "J12",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    },
+    {
+      "a": "E2",
+      "b": "J18",
+      "kind": "gateway",
+      "length": 400,
+      "time": 40.79769618430525
+    }
+  ],
+  "regionNames": {
+    "RA": "RA 西北・住宅",
+    "RB": "RB 東北・醫療商業",
+    "RC": "RC 西南・工業",
+    "RD": "RD 東南・轉運"
+  },
+  "kind": "schematic-planning-only",
+  "segment_length_m": 400
+}

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="car" vClass="passenger" accel="1.8" decel="4.0" emergencyDecel="8.0" sigma="0.1" length="5" minGap="2.5" tau="1.2" maxSpeed="13.89" lcStrategic="2" lcCooperative="1" lcSpeedGain="1" emissionClass="HBEFA3/PC_G_EU4" />
+  <vType id="tow" vClass="delivery" accel="1.2" decel="3.0" length="7" minGap="2.5" tau="1.5" maxSpeed="11.11" />
+  <vehicle id="v000020" type="car" depart="22.5" departLane="best" departSpeed="0">
+    <route edges="E1_J12 J12_M11x12 M11x12_J11 J11_M10x11 M10x11_J10 J10_M09x10 M09x10_J09 J09_M08x09 M08x09_J08 J08_M07x08 M07x08_J07 J07_W1" />
+  </vehicle>
+  <vehicle id="v000016" type="car" depart="29.0" departLane="best" departSpeed="0">
+    <route edges="E2_J18 J18_M17x18 M17x18_J17 J17_M16x17 M16x17_J16 J16_M15x16 M15x16_J15 J15_M14x15 M14x15_J14 J14_M13x14 M13x14_J13 J13_W2" />
+  </vehicle>
+  <vehicle id="v000023" type="car" depart="34.0" departLane="best" departSpeed="0">
+    <route edges="W2_J13 J13_M13x14 M13x14_J14 J14_M14x15 M14x15_J15 J15_M15x16 M15x16_J16 J16_M16x17 M16x17_J17 J17_M17x18 M17x18_J18 J18_E2" />
+  </vehicle>
+  <vehicle id="v000003" type="car" depart="35.0" departLane="best" departSpeed="0" departPos="15" arrivalPos="177.8">
+    <route edges="J05_M04x05 M04x05_J04 J04_M03x04 M03x04_J03" />
+  </vehicle>
+  <vehicle id="v000004" type="car" depart="39.0" departLane="best" departSpeed="0">
+    <route edges="E1_J12 J12_M11x12 M11x12_J11 J11_M10x11 M10x11_J10 J10_M09x10 M09x10_J09 J09_M08x09 M08x09_J08 J08_M07x08 M07x08_J07 J07_W1" />
+  </vehicle>
+  <vehicle id="v000000" type="car" depart="47.5" departLane="best" departSpeed="0" departPos="15" arrivalPos="177.8">
+    <route edges="J02_M02x03 M02x03_J03 J03_M03x04 M03x04_J04" />
+  </vehicle>
+  <vehicle id="v000010" type="car" depart="75.0" departLane="best" departSpeed="0">
+    <route edges="W1_J07 J07_M07x08 M07x08_J08 J08_M08x09 M08x09_J09 J09_M09x10 M09x10_J10 J10_M10x11 M10x11_J11 J11_M11x12 M11x12_J12 J12_E1" />
+  </vehicle>
+  <vehicle id="v000005" type="car" depart="75.5" departLane="best" departSpeed="0">
+    <route edges="E2_J18 J18_M17x18 M17x18_J17 J17_M16x17 M16x17_J16 J16_M15x16 M15x16_J15 J15_M14x15 M14x15_J14 J14_M13x14 M13x14_J13 J13_W2" />
+  </vehicle>
+  <vehicle id="v000014" type="car" depart="78.5" departLane="best" departSpeed="0">
+    <route edges="W2_J13 J13_M13x14 M13x14_J14 J14_M14x15 M14x15_J15 J15_M15x16 M15x16_J16 J16_M16x17 M16x17_J17 J17_M17x18 M17x18_J18 J18_E2" />
+  </vehicle>
+  <vehicle id="v000021" type="car" depart="79.0" departLane="best" departSpeed="0">
+    <route edges="E1_J12 J12_M11x12 M11x12_J11 J11_M10x11 M10x11_J10 J10_M09x10 M09x10_J09 J09_M08x09 M08x09_J08 J08_M07x08 M07x08_J07 J07_W1" />
+  </vehicle>
+  <vehicle id="v000022" type="car" depart="79.5" departLane="best" departSpeed="0">
+    <route edges="E2_J18 J18_M17x18 M17x18_J17 J17_M16x17 M16x17_J16 J16_M15x16 M15x16_J15 J15_M14x15 M14x15_J14 J14_M13x14 M13x14_J13 J13_W2" />
+  </vehicle>
+  <vehicle id="v000008" type="car" depart="83.5" departLane="best" departSpeed="0">
+    <route edges="E1_J12 J12_M11x12 M11x12_J11 J11_M10x11 M10x11_J10 J10_M09x10 M09x10_J09 J09_M08x09 M08x09_J08 J08_M07x08 M07x08_J07 J07_W1" />
+  </vehicle>
+  <vehicle id="v000015" type="car" depart="90.0" departLane="best" departSpeed="0">
+    <route edges="W1_J07 J07_M07x08 M07x08_J08 J08_M08x09 M08x09_J09 J09_M09x10 M09x10_J10 J10_M10x11 M10x11_J11 J11_M11x12 M11x12_J12 J12_E1" />
+  </vehicle>
+  <vehicle id="v000013" type="car" depart="91.0" departLane="best" departSpeed="0">
+    <route edges="E2_J18 J18_M17x18 M17x18_J17 J17_M16x17 M16x17_J16 J16_M15x16 M15x16_J15 J15_M14x15 M14x15_J14 J14_M13x14 M13x14_J13 J13_W2" />
+  </vehicle>
+  <vehicle id="v000012" type="car" depart="92.0" departLane="best" departSpeed="0">
+    <route edges="W1_J07 J07_M07x08 M07x08_J08 J08_M08x09 M08x09_J09 J09_M09x10 M09x10_J10 J10_M10x11 M10x11_J11 J11_M11x12 M11x12_J12 J12_E1" />
+  </vehicle>
+  <vehicle id="v000011" type="car" depart="92.5" departLane="best" departSpeed="0">
+    <route edges="E2_J18 J18_M17x18 M17x18_J17 J17_M16x17 M16x17_J16 J16_M15x16 M15x16_J15 J15_M14x15 M14x15_J14 J14_M13x14 M13x14_J13 J13_W2" />
+  </vehicle>
+  <vehicle id="v000007" type="car" depart="93.5" departLane="best" departSpeed="0">
+    <route edges="W1_J07 J07_M07x08 M07x08_J08 J08_M08x09 M08x09_J09 J09_M09x10 M09x10_J10 J10_M10x11 M10x11_J11 J11_M11x12 M11x12_J12 J12_E1" />
+  </vehicle>
+  <vehicle id="v000001" type="car" depart="95.5" departLane="best" departSpeed="0" departPos="15" arrivalPos="170.6">
+    <route edges="J04_M03x04 M03x04_J03 J03_M02x03 M02x03_J02" />
+  </vehicle>
+  <vehicle id="v000006" type="car" depart="97.5" departLane="best" departSpeed="0">
+    <route edges="W1_J07 J07_M07x08 M07x08_J08 J08_M08x09 M08x09_J09 J09_M09x10 M09x10_J10 J10_M10x11 M10x11_J11 J11_M11x12 M11x12_J12 J12_E1" />
+  </vehicle>
+  <vehicle id="v000009" type="car" depart="102.0" departLane="best" departSpeed="0">
+    <route edges="W1_J07 J07_M07x08 M07x08_J08 J08_M08x09 M08x09_J09 J09_M09x10 M09x10_J10 J10_M10x11 M10x11_J11 J11_M11x12 M11x12_J12 J12_E1" />
+  </vehicle>
+  <vehicle id="v000017" type="car" depart="102.5" departLane="best" departSpeed="0">
+    <route edges="E1_J12 J12_M11x12 M11x12_J11 J11_M10x11 M10x11_J10 J10_M09x10 M09x10_J09 J09_M08x09 M08x09_J08 J08_M07x08 M07x08_J07 J07_W1" />
+  </vehicle>
+  <vehicle id="v000002" type="car" depart="104.0" departLane="best" departSpeed="0" departPos="15" arrivalPos="170.6">
+    <route edges="J03_M03x04 M03x04_J04 J04_M04x05 M04x05_J05" />
+  </vehicle>
+  <vehicle id="v000019" type="car" depart="106.0" departLane="best" departSpeed="0">
+    <route edges="W2_J13 J13_M13x14 M13x14_J14 J14_M14x15 M14x15_J15 J15_M15x16 M15x16_J16 J16_M16x17 M16x17_J17 J17_M17x18 M17x18_J18 J18_E2" />
+  </vehicle>
+  <vehicle id="v000018" type="car" depart="115.0" departLane="best" departSpeed="0">
+    <route edges="W2_J13 J13_M13x14 M13x14_J14 J14_M14x15 M14x15_J15 J15_M15x16 M15x16_J16 J16_M16x17 M16x17_J17 J17_M17x18 M17x18_J18 J18_E2" />
+  </vehicle>
+</routes>

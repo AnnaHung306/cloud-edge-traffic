@@ -1,0 +1,6 @@
+# Publish the current project while preserving older local proposal files.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/cloud-edge-traffic/

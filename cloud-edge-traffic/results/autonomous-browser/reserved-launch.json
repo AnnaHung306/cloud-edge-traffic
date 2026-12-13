@@ -1,0 +1,429 @@
+{
+  "run_id": "20261206-182019-reservation-331400",
+  "vehicle_id": "v000006",
+  "release": 83.0,
+  "entry_target": 86.0,
+  "actual_entry": 86.0,
+  "motion": [
+    {
+      "time": 78.0,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 78.5,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 79.0,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 79.5,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 80.0,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 80.5,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 81.0,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 81.5,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 82.0,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 82.5,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 83.0,
+      "vehicle_id": "v000006",
+      "speed": 0.0,
+      "acceleration": 0.0,
+      "lane": "W1_J1_2",
+      "position": [
+        281.3999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 83.5,
+      "vehicle_id": "v000006",
+      "speed": 0.9,
+      "acceleration": 1.8,
+      "lane": "W1_J1_2",
+      "position": [
+        281.8499999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 84.0,
+      "vehicle_id": "v000006",
+      "speed": 1.8,
+      "acceleration": 1.8,
+      "lane": "W1_J1_2",
+      "position": [
+        282.7499999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 84.5,
+      "vehicle_id": "v000006",
+      "speed": 1.855,
+      "acceleration": 0.10999999999999988,
+      "lane": "W1_J1_2",
+      "position": [
+        283.6774999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 85.0,
+      "vehicle_id": "v000006",
+      "speed": 1.845,
+      "acceleration": -0.020000000000000018,
+      "lane": "W1_J1_2",
+      "position": [
+        284.5999999999999,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 85.5,
+      "vehicle_id": "v000006",
+      "speed": 1.83,
+      "acceleration": -0.029999999999999805,
+      "lane": "W1_J1_2",
+      "position": [
+        285.51499999999993,
+        298.4
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 86.0,
+      "vehicle_id": "v000006",
+      "speed": 2.73,
+      "acceleration": 1.7999999999999998,
+      "lane": ":J1_15_0",
+      "position": [
+        286.8791671488495,
+        298.42853973613836
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 86.5,
+      "vehicle_id": "v000006",
+      "speed": 3.63,
+      "acceleration": 1.7999999999999998,
+      "lane": ":J1_15_0",
+      "position": [
+        288.69101793043694,
+        298.5364556134116
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 87.0,
+      "vehicle_id": "v000006",
+      "speed": 4.53,
+      "acceleration": 1.8000000000000007,
+      "lane": ":J1_15_0",
+      "position": [
+        290.9281869440504,
+        298.8566849425865
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 87.5,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.9399999999999995,
+      "lane": ":J1_15_0",
+      "position": [
+        293.33252258433885,
+        299.50925050380266
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 88.0,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": ":J1_15_0",
+      "position": [
+        295.58749896397194,
+        300.56305489990496
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 88.5,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": ":J1_15_0",
+      "position": [
+        297.5711459838297,
+        302.06114598382965
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 89.0,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": ":J1_15_0",
+      "position": [
+        299.1588600786753,
+        303.9730842464563
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 89.5,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": ":J1_15_0",
+      "position": [
+        300.3038075213253,
+        306.18222377875924
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 90.0,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": ":J1_15_0",
+      "position": [
+        301.0416802431097,
+        308.5618240770323
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 90.5,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": ":J1_15_0",
+      "position": [
+        301.44659891825626,
+        311.02447657493354
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 91.0,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": ":J1_15_0",
+      "position": [
+        301.5952433773103,
+        313.5201388085251
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 91.5,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": "J1_M13_2",
+      "position": [
+        301.6,
+        316.02
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 92.0,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": "J1_M13_2",
+      "position": [
+        301.6,
+        318.52
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 92.5,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": "J1_M13_2",
+      "position": [
+        301.6,
+        321.02
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 93.0,
+      "vehicle_id": "v000006",
+      "speed": 5.0,
+      "acceleration": 0.0,
+      "lane": "J1_M13_2",
+      "position": [
+        301.6,
+        323.52
+      ],
+      "lateral_position": 0.0
+    },
+    {
+      "time": 93.5,
+      "vehicle_id": "v000006",
+      "speed": 5.837980578362476,
+      "acceleration": 1.6759611567249522,
+      "lane": "J1_M13_2",
+      "position": [
+        302.1333333333334,
+        326.4389902891812
+      ],
+      "lateral_position": -0.5333333333333333
+    },
+    {
+      "time": 94.0,
+      "vehicle_id": "v000006",
+      "speed": 6.66504784423858,
+      "acceleration": 1.6541345317522076,
+      "lane": "J1_M13_2",
+      "position": [
+        302.6666666666667,
+        329.7715142113005
+      ],
+      "lateral_position": -1.0666666666666667
+    },
+    {
+      "time": 94.5,
+      "vehicle_id": "v000006",
+      "speed": 7.4887063439027415,
+      "acceleration": 1.6473169993283232,
+      "lane": "J1_M13_1",
+      "position": [
+        303.2,
+        333.5158673832519
+      ],
+      "lateral_position": 1.6
+    },
+    {
+      "time": 95.0,
+      "vehicle_id": "v000006",
+      "speed": 8.380974673219026,
+      "acceleration": 1.7845366586325682,
+      "lane": "J1_M13_1",
+      "position": [
+        303.73333333333335,
+        337.7063547198614
+      ],
+      "lateral_position": 1.0666666666666669
+    }
+  ]
+}

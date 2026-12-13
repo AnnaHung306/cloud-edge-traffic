@@ -1,0 +1,640 @@
+{
+  "status": "complete",
+  "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+  "source_hashes": [
+    "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c"
+  ],
+  "calculation_fingerprint": "b986dce399c9aac699d8b08bb0a514bf28cc5fbeb598fb04c7170a7eeb87d247",
+  "runs": 31,
+  "supplementary_runs": 2,
+  "capacity_boundary": {
+    "protocol": "capacity-boundary-v1",
+    "status": "complete",
+    "registration": {
+      "registered_at_utc": "2026-12-07T10:06:46.989253+00:00",
+      "registered_before_case": "18-capacity",
+      "condition": "240 requested trips incomplete at the same3600-second horizon",
+      "first_supplement_loads": [
+        60,
+        120
+      ],
+      "if_neither_completes_add": [
+        15,
+        30
+      ],
+      "unchanged": [
+        "seed74",
+        "600-second spillback demand",
+        "global reservation",
+        "source and geometry",
+        "max3600 seconds"
+      ],
+      "main_31_cases_unchanged": true
+    },
+    "main_reference": "20261207-180914-reservation-503200",
+    "highest_tested_fully_completed": 120,
+    "lowest_tested_with_residual": 240,
+    "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+    "interpretation": "Observed demand steps under one seed and fixed horizon; not a universal city capacity"
+  },
+  "worker_plan_evidence": {
+    "run_id": "20261207-191001-reservation-519900",
+    "endpoint": "http://127.0.0.1:8300/compute/job",
+    "job_id": "city-plan:20261207-191001-reservation-519900",
+    "status": "completed",
+    "worker_id": "07f6c038af64:1",
+    "metrics": {
+      "compute_seconds": 0.010530120998737402,
+      "cpu_seconds": 0.010423237000011909,
+      "peak_rss_mb": 28.1015625,
+      "cpu_quota_vcpu": 1.0,
+      "platform": "linux-container",
+      "worker_id": "07f6c038af64:1"
+    },
+    "created": 1796641802.0426564,
+    "started": 1796641802.0962343,
+    "finished": 1796641802.161268,
+    "job_elapsed_seconds": 0.11861157417297363,
+    "input_digest": "2a1fa9dca4314a63611202b3f444e700ea9c0059513a33a160cf0cff066f7807",
+    "initial_plan_sha256": "c9e9944f455d2ebbfcf538aae3bde5d1d0370515a73b58a5729ffaa70ed3338d",
+    "native_route_map_sha256": "84dcb339b48400ddd86fd18daab3904db27b58f42902901fabb4ce96b9221e9d",
+    "native_routes_verified": 480,
+    "worker_output_equals_native_input": true,
+    "scope": "Initial route allocation only; continuing city updates and simulation-loop CPU are measured separately"
+  },
+  "answers": [
+    {
+      "title": "一・能處理的壅塞範圍",
+      "lines": [
+        "容量補測・600秒幹道集中需求60筆：完成60、仍在路上0、未插入0；實際在路尖峰58輛，回堵0.0秒。",
+        "容量補測・600秒幹道集中需求120筆：完成120、仍在路上0、未插入0；實際在路尖峰113輛，回堵0.0秒。",
+        "主實驗・600秒幹道集中需求240筆：完成200、仍在路上40、未插入0；實際在路尖峰150輛，回堵0.0秒。",
+        "主實驗・600秒幹道集中需求720筆：完成205、仍在路上259、未插入256；實際在路尖峰273輛，回堵0.0秒。",
+        "主實驗・600秒幹道集中需求1440筆：完成208、仍在路上343、未插入889；實際在路尖峰422輛，回堵0.0秒。",
+        "本矩陣在3,600秒內全部疏通的集中需求階梯：[60, 120]。容量界線以本場景量測，不由累計需求筆數直接推論同時在路容量。",
+        "低負載補測條件在240輛主組執行前登記，沿用相同種子、道路、控制與3,600秒截止；單一種子的需求階梯作為下一輪加密測試的起點。"
+      ]
+    },
+    {
+      "title": "二・尖離峰需求與路線",
+      "lines": [
+        "合成通勤日分夜間、早尖峰、日間、晚尖峰及退潮；早尖峰住宅往工作區，晚尖峰反向，幹道進出城與服務道路保留不同需求。",
+        "種子71的480筆需求：夜間3筆、早尖峰194筆、日間23筆、晚尖峰250筆、退潮10筆；住宅往工作區133筆、服務道路需求66筆、工作區返住宅142筆、幹道穿越139筆。",
+        "起終點及出發時間依種子抽樣；路線由合法候選路徑、流量預測及壅塞成本計算。"
+      ]
+    },
+    {
+      "title": "三・節能策略的量測",
+      "lines": [
+        "三組離峰配對中，平均控制HTTP由10538.7到9118.0次，變化-13.5%；控制服務CPU由9.187到7.677秒，變化-16.4%。",
+        "加上研究主程式與原生SUMO後，已觀測程序合計CPU由61.922到60.089秒，變化-3.0%。取樣範圍為模擬迴圈，初始規劃另計；這是CPU工作量，硬體耗電需另接功率量測。",
+        "模型燃油平均：固定頻率13743.2g、需求感知13744.3g。計算量、通訊與車輛油耗分別呈現。",
+        "相同離峰需求的平均實際停等：固定頻率5.53秒、需求感知5.81秒；將運算節省與交通變化一起判讀。",
+        "空路口降低重算頻率，新車與占用事件立即喚醒；尖峰全域更新加密為2秒。車端安全與物理檢查保持0.5秒。"
+      ]
+    },
+    {
+      "title": "四・同圖傳統／感應／逐車控制",
+      "lines": [
+        "固定號誌三種子共完成1369/1440輛；三種子平均實際停等176.65秒；全需求受限平均經過時間508.75秒。",
+        "需求感應號誌三種子共完成1440/1440輛；三種子平均實際停等20.67秒；全需求受限平均經過時間210.31秒。",
+        "逐車預約三種子共完成1424/1440輛；三種子平均實際停等179.50秒；全需求受限平均經過時間512.72秒。",
+        "相同離峰48筆、種子71：固定號誌平均實際停等352.23秒、需求感應號誌平均實際停等7.24秒、逐車預約平均實際停等7.06秒。離峰與通勤日的需求分布不同，各自在相同需求內比較。",
+        "1,440筆相同幹道壓力需求・固定號誌：完成310、在路269、未插入861；全需求受限平均經過2909.80秒。",
+        "1,440筆相同幹道壓力需求・需求感應號誌：完成314、在路228、未插入898；全需求受限平均經過2785.56秒。",
+        "1,440筆相同幹道壓力需求・逐車預約：完成208、在路343、未插入889；全需求受限平均經過3171.35秒。"
+      ]
+    },
+    {
+      "title": "五・末端與城市雲運算",
+      "lines": [
+        "固定號誌控制HTTP P95：路側6.51ms、城市雲8.05ms。",
+        "需求感應號誌控制HTTP P95：路側6.29ms、城市雲9.58ms。",
+        "逐車預約控制HTTP P95：路側6.70ms、城市雲10.90ms。",
+        "控制位置對照移動的是同一個路口控制器計算，另有Linux容器組。部署仍在本機，實際WAN與遠端費用另行量測。",
+        "控制容器上限1 vCPU與512MiB；主機程序共用本機CPU，未設配額。作業系統、資源配置與部署流程一起記錄，精確同資源遠端比較另設對照。",
+        "控制位置對照共有6組，6組在排除場次編號後，決策狀態、已保存指令、完整快照及實際抵達相符；其餘組的逾時與差異逐筆列於核對紀錄。",
+        "Linux容器城市雲的逐車控制P95 15.55ms，控制服務CPU 66.949秒；實際CPU樣本來自該容器程序。",
+        "初始規劃工作city-plan:20261207-191001-reservation-519900由worker 07f6c038af64:1實際完成，純分配CPU 0.0104秒；480條輸出路線與SUMO原生需求檔逐車一致。這筆數字對應初始分配，持續全域更新另計；CSV分列啟動與模擬迴圈耗時。",
+        "全31場控制請求中超過500ms者共0筆；同步步進的交通結果與實際回覆時間分開解讀。",
+        "1,440筆逐車組的城市雲實際CPU 474.36秒、四區CPU 54.13秒；SUMO步進耗時177.06秒。全域更新同時包含本機整理、HTTP及資料保存，與伺服器CPU分開量測。"
+      ]
+    },
+    {
+      "title": "六・回堵協調與隨機事件",
+      "lines": [
+        "協調範圍local：1,440筆需求完成170，回堵2158.5秒，區域接收保留0筆車輛檢查。同OD與30秒出發桶的完整批次中，抵達差P95為928.0秒，60秒內0/18組；未完成批次另有36組。",
+        "協調範圍regional：1,440筆需求完成170，回堵0.0秒，區域接收保留890970筆車輛檢查。同OD與30秒出發桶的完整批次中，抵達差P95為871.0秒，60秒內0/15組；未完成批次另有39組。",
+        "協調範圍global：1,440筆需求完成208，回堵0.0秒，區域接收保留1038738筆車輛檢查。同OD與30秒出發桶的完整批次中，抵達差P95為1810.0秒，60秒內0/12組；未完成批次另有42組。",
+        "超載組的完整批次達成60秒內抵達差比例皆為0；到達同步與容量預測列為下一階段優先改善。各組完整批次的車輛組合不同，P95搭配未完成批次分母判讀。",
+        "高負載隨機事件組抽到3件故障，完成清障3件，實際併道5輛；事件種子與發生位置、時間均保存。",
+        "事故回應包含72筆路口通知接收紀錄、0筆區域事故節流檢查，以及3次實際避開事故路段的全域改道。區域壅塞限流另以1,440筆配對壓力組量測。",
+        "其中1件採單車道隊尾停靠、人員步行進場的替代救援流程；維修車實際行駛與停靠由SUMO模擬，人員步行使用距離／1.4m/s的時間模型，抵達後再計20秒處理時間。其餘救援採直接停靠，逐件狀態列於原始紀錄。"
+      ]
+    }
+  ],
+  "remote_cloud_measured": false,
+  "placement_agreement": [
+    {
+      "run_id": "20261207-185402-fixed-983900",
+      "reference": "20261207-172724-fixed-850500",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": true,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-190229-local-300900",
+      "reference": "20261207-173147-local-263100",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": true,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-190416-reservation-993500",
+      "reference": "20261207-173314-reservation-964500",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-191001-reservation-519900",
+      "reference": "20261207-173314-reservation-964500",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-191609-reservation-195500",
+      "reference": "20261207-175906-reservation-44800",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-191716-reservation-337100",
+      "reference": "20261207-180006-reservation-112800",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    }
+  ],
+  "terminal_diagnostics": {
+    "01-commute": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1732.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1867.5,
+      "last_frame_wrong_lane_stopped_heads": [
+        {
+          "junction": "J10",
+          "lane": "M10x11_J10_0",
+          "vehicle_id": "v000066",
+          "distance_m": 0.0,
+          "outgoing": "J10_M10x16"
+        }
+      ]
+    },
+    "02-commute": {
+      "last_frame_time": 1229.5,
+      "last_recorded_arrival_time": 1229.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "03-commute": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1863.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1736.5,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "04-commute": {
+      "last_frame_time": 1182.0,
+      "last_recorded_arrival_time": 1182.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "05-commute": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1768.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1831.5,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "06-commute": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1668.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1932.0,
+      "last_frame_wrong_lane_stopped_heads": [
+        {
+          "junction": "J09",
+          "lane": "M08x09_J09_1",
+          "vehicle_id": "v000003",
+          "distance_m": 0.0,
+          "outgoing": "J09_M09x15"
+        },
+        {
+          "junction": "J09",
+          "lane": "M09x10_J09_1",
+          "vehicle_id": "v000127",
+          "distance_m": 0.0,
+          "outgoing": "J09_M03x09"
+        },
+        {
+          "junction": "J16",
+          "lane": "M16x17_J16_1",
+          "vehicle_id": "v000248",
+          "distance_m": 0.0,
+          "outgoing": "J16_M10x16"
+        },
+        {
+          "junction": "J18",
+          "lane": "M17x18_J18_0",
+          "vehicle_id": "v000180",
+          "distance_m": 0.0,
+          "outgoing": "J18_M12x18"
+        }
+      ]
+    },
+    "07-commute": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1835.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1765.0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "08-commute": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1702.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1897.5,
+      "last_frame_wrong_lane_stopped_heads": [
+        {
+          "junction": "J09",
+          "lane": "M09x10_J09_1",
+          "vehicle_id": "v000429",
+          "distance_m": 0.0,
+          "outgoing": "J09_M03x09"
+        },
+        {
+          "junction": "J15",
+          "lane": "M15x16_J15_0",
+          "vehicle_id": "v000224",
+          "distance_m": 0.0,
+          "outgoing": "J15_M15x21"
+        },
+        {
+          "junction": "J16",
+          "lane": "M15x16_J16_1",
+          "vehicle_id": "v000320",
+          "distance_m": 0.0,
+          "outgoing": "J16_M16x22"
+        }
+      ]
+    },
+    "09-commute": {
+      "last_frame_time": 1180.5,
+      "last_recorded_arrival_time": 1180.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "10-eco": {
+      "last_frame_time": 1292.0,
+      "last_recorded_arrival_time": 1292.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "11-eco": {
+      "last_frame_time": 1291.5,
+      "last_recorded_arrival_time": 1291.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "12-eco": {
+      "last_frame_time": 1343.0,
+      "last_recorded_arrival_time": 1343.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "13-eco": {
+      "last_frame_time": 1347.5,
+      "last_recorded_arrival_time": 1347.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "14-eco": {
+      "last_frame_time": 1354.5,
+      "last_recorded_arrival_time": 1354.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "15-eco": {
+      "last_frame_time": 1317.5,
+      "last_recorded_arrival_time": 1317.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "16-offpeak-signals": {
+      "last_frame_time": 1668.5,
+      "last_recorded_arrival_time": 1668.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "17-offpeak-signals": {
+      "last_frame_time": 1160.0,
+      "last_recorded_arrival_time": 1160.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "18-capacity": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 3599.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1.0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "19-capacity": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 3596.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 4.0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "20-capacity": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 3593.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 6.5,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "21-capacity-signals": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 2208.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1391.5,
+      "last_frame_wrong_lane_stopped_heads": [
+        {
+          "junction": "J08",
+          "lane": "M02x08_J08_0",
+          "vehicle_id": "v001112",
+          "distance_m": 0.0,
+          "outgoing": "J08_M08x09"
+        },
+        {
+          "junction": "J08",
+          "lane": "M02x08_J08_1",
+          "vehicle_id": "v000069",
+          "distance_m": 0.0,
+          "outgoing": "J08_M08x09"
+        },
+        {
+          "junction": "J08",
+          "lane": "M07x08_J08_0",
+          "vehicle_id": "v001409",
+          "distance_m": 0.0,
+          "outgoing": "J08_M02x08"
+        },
+        {
+          "junction": "J08",
+          "lane": "M07x08_J08_1",
+          "vehicle_id": "v000536",
+          "distance_m": 0.0,
+          "outgoing": "J08_M02x08"
+        },
+        {
+          "junction": "J09",
+          "lane": "M08x09_J09_1",
+          "vehicle_id": "v001312",
+          "distance_m": 0.0,
+          "outgoing": "J09_M09x15"
+        },
+        {
+          "junction": "J12",
+          "lane": "M11x12_J12_1",
+          "vehicle_id": "v001431",
+          "distance_m": 0.0,
+          "outgoing": "J12_M12x18"
+        },
+        {
+          "junction": "J14",
+          "lane": "M13x14_J14_1",
+          "vehicle_id": "v000229",
+          "distance_m": 0.0,
+          "outgoing": "J14_M14x20"
+        },
+        {
+          "junction": "J15",
+          "lane": "M14x15_J15_1",
+          "vehicle_id": "v000890",
+          "distance_m": 0.0,
+          "outgoing": "J15_M15x21"
+        }
+      ]
+    },
+    "22-capacity-signals": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1316.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 2284.0,
+      "last_frame_wrong_lane_stopped_heads": [
+        {
+          "junction": "J08",
+          "lane": "M02x08_J08_0",
+          "vehicle_id": "v000948",
+          "distance_m": 0.0,
+          "outgoing": "J08_M08x09"
+        },
+        {
+          "junction": "J08",
+          "lane": "M02x08_J08_1",
+          "vehicle_id": "v000355",
+          "distance_m": 0.0,
+          "outgoing": "J08_M08x09"
+        },
+        {
+          "junction": "J08",
+          "lane": "M07x08_J08_0",
+          "vehicle_id": "v000900",
+          "distance_m": 0.0,
+          "outgoing": "J08_M02x08"
+        },
+        {
+          "junction": "J08",
+          "lane": "M07x08_J08_1",
+          "vehicle_id": "v000782",
+          "distance_m": 0.0,
+          "outgoing": "J08_M08x14"
+        },
+        {
+          "junction": "J14",
+          "lane": "M13x14_J14_1",
+          "vehicle_id": "v000932",
+          "distance_m": 0.0,
+          "outgoing": "J14_M14x20"
+        }
+      ]
+    },
+    "23-placement": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1732.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1867.5,
+      "last_frame_wrong_lane_stopped_heads": [
+        {
+          "junction": "J10",
+          "lane": "M10x11_J10_0",
+          "vehicle_id": "v000066",
+          "distance_m": 0.0,
+          "outgoing": "J10_M10x16"
+        }
+      ]
+    },
+    "24-placement": {
+      "last_frame_time": 1229.5,
+      "last_recorded_arrival_time": 1229.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "25-placement": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1863.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1736.5,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "26-container": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 1863.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1736.5,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "27-cloud-eco": {
+      "last_frame_time": 1292.0,
+      "last_recorded_arrival_time": 1292.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "28-cloud-eco": {
+      "last_frame_time": 1291.5,
+      "last_recorded_arrival_time": 1291.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "29-spillback-coordination": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 3593.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 7.0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "30-spillback-coordination": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 3588.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 11.5,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "31-random-incident": {
+      "last_frame_time": 3600.0,
+      "last_recorded_arrival_time": 2532.0,
+      "terminal_no_arrival_seconds_with_active_vehicles": 1068.0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "B01-capacity-boundary": {
+      "last_frame_time": 1412.5,
+      "last_recorded_arrival_time": 1412.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    },
+    "B02-capacity-boundary": {
+      "last_frame_time": 2351.5,
+      "last_recorded_arrival_time": 2351.5,
+      "terminal_no_arrival_seconds_with_active_vehicles": 0,
+      "last_frame_wrong_lane_stopped_heads": []
+    }
+  },
+  "period_counts": {
+    "am_peak": 194,
+    "pm_peak": 250,
+    "recovery": 10,
+    "interpeak": 23,
+    "night": 3
+  },
+  "trip_types": {
+    "residential_to_work": 133,
+    "local_service": 66,
+    "work_to_residential": 142,
+    "arterial_through": 139
+  },
+  "native_road_occupancy_by_period": {
+    "night": {
+      "1": 0.0,
+      "2": 0.7727272727272727,
+      "3": 0.0
+    },
+    "am_peak": {
+      "1": 18.953488372093023,
+      "2": 55.27906976744186,
+      "3": 12.348837209302326
+    },
+    "interpeak": {
+      "1": 10.285714285714286,
+      "2": 98.42857142857143,
+      "3": 45.31428571428572
+    },
+    "pm_peak": {
+      "1": 17.65909090909091,
+      "2": 133.1818181818182,
+      "3": 75.8409090909091
+    },
+    "recovery": {
+      "1": 33.75,
+      "2": 168.58333333333334,
+      "3": 66.80555555555556
+    }
+  },
+  "road_class_lane_km": {
+    "1": 14.6112,
+    "2": 39.1552,
+    "3": 17.6064
+  },
+  "native_road_density_by_period": {
+    "night": {
+      "1": 0.0,
+      "2": 0.019734984694938926,
+      "3": 0.0
+    },
+    "am_peak": {
+      "1": 1.2971890311605496,
+      "2": 1.4117938298729635,
+      "3": 0.7013834292815297
+    },
+    "interpeak": {
+      "1": 0.7039609536324386,
+      "2": 2.5138058655956663,
+      "3": 2.5737394194318948
+    },
+    "pm_peak": {
+      "1": 1.2085996296738741,
+      "2": 3.4013826562453566,
+      "3": 4.30757617064869
+    },
+    "recovery": {
+      "1": 2.309871879106439,
+      "2": 4.30551582761251,
+      "3": 3.794390423684317
+    }
+  },
+  "eco_cpu_delta_percent": -16.438758739292435,
+  "eco_observed_process_cpu_delta_percent": -2.960668154205026,
+  "eco_request_delta_percent": -13.480516194331981
+}

@@ -1,0 +1,274 @@
+{
+  "status": "complete",
+  "source_hash": "367055e2826ee9dd9ae1359f92a4d44fe86434dacf5b0e92d8c962c9e79a6255",
+  "environment": "one laptop + Docker Desktop Linux VM; not remote cloud",
+  "remote_cloud_measured": false,
+  "answers": [
+    {
+      "title": "一・全域資訊的交通效果",
+      "lines": [
+        "三組配對種子、每場160筆需求：全域平均停等63.513秒，單口獨立74.049秒，相對變化-14.23%。",
+        "同批次抵達差P95的跨種子平均：單口286.333秒、區域287.667秒、全域318.000秒。等待與抵達一致性分開判讀。",
+        "全域模式完整可比較批次中，抵達差60秒內為1/20組；目前仍需加入抵達一致性的控制條件。"
+      ]
+    },
+    {
+      "title": "二・部署位置與延遲",
+      "lines": [
+        "真實高車量摘要重播P50：核心43.34ms，本機HTTP與保存65.56ms，容器HTTP與保存72.04ms。",
+        "容器與Windows程序位於同一台電腦。這組量到部署流程及檔案系統等整體差異，遠端網路與雲端硬體另行驗證。",
+        "設定延遲與實測HTTP延遲已納入模擬時間，過期及已不適用的路線指示分開計數。"
+      ]
+    },
+    {
+      "title": "三・worker與CPU資源擴展",
+      "lines": [
+        "每個worker上限1vCPU時，4副本整批平均3.023秒，相對1副本速度比1.14倍。",
+        "總worker上限固定1vCPU時，4副本速度比1.18倍。控制服務另固定上限1vCPU，副本數與總資源分開比較。",
+        "工作內容是獨立的初始路線規劃；每個工作2000筆旅程，與SUMO同時在路車數分開統計。",
+        "4副本增加資源組實際使用4至4個worker，提交工作占整批時間平均77.6%。"
+      ]
+    }
+  ],
+  "policy_means": {
+    "local": {
+      "wait": 74.049,
+      "spread": 286.3333333333333
+    },
+    "regional": {
+      "wait": 73.629,
+      "spread": 287.6666666666667
+    },
+    "global": {
+      "wait": 63.513333333333335,
+      "spread": 318.0
+    }
+  },
+  "paired_deltas": [
+    {
+      "seed": 57,
+      "wait_seconds": -4.819000000000003,
+      "spread_p95_seconds": -37.5
+    },
+    {
+      "seed": 58,
+      "wait_seconds": 1.5189999999999912,
+      "spread_p95_seconds": 247.0
+    },
+    {
+      "seed": 59,
+      "wait_seconds": -28.306999999999995,
+      "spread_p95_seconds": -114.5
+    }
+  ],
+  "component_stats": {
+    "direct:200": {
+      "p50_ms": 4.629500006558374,
+      "p95_ms": 6.049099989468232
+    },
+    "direct:500": {
+      "p50_ms": 10.426299995742738,
+      "p95_ms": 11.35060001979582
+    },
+    "direct:1000": {
+      "p50_ms": 21.193299995502457,
+      "p95_ms": 27.484599995659664
+    },
+    "direct:2000": {
+      "p50_ms": 41.541699989466,
+      "p95_ms": 53.19370000506751
+    },
+    "host-http:200": {
+      "p50_ms": 30.812199984211475,
+      "p95_ms": 32.292200019583106
+    },
+    "host-http:500": {
+      "p50_ms": 40.68370000459254,
+      "p95_ms": 54.26770000485703
+    },
+    "host-http:1000": {
+      "p50_ms": 74.4946000049822,
+      "p95_ms": 89.74160000798292
+    },
+    "host-http:2000": {
+      "p50_ms": 136.52640001964755,
+      "p95_ms": 172.28780000004917
+    },
+    "container-worker:200": {
+      "p50_ms": 144.13250001962297,
+      "p95_ms": 198.6685000010766
+    },
+    "container-worker:500": {
+      "p50_ms": 176.83409998426214,
+      "p95_ms": 199.54309999593534
+    },
+    "container-worker:1000": {
+      "p50_ms": 291.0942000162322,
+      "p95_ms": 334.38610000303015
+    },
+    "container-worker:2000": {
+      "p50_ms": 456.26450001145713,
+      "p95_ms": 491.7245999968145
+    }
+  },
+  "update_replay_stats": {
+    "direct-update": {
+      "p50_ms": 43.34179998841137,
+      "p95_ms": 51.75680000684224
+    },
+    "host-http-update": {
+      "p50_ms": 65.55860000662506,
+      "p95_ms": 113.73240000102669
+    },
+    "container-http-update": {
+      "p50_ms": 72.03650000155903,
+      "p95_ms": 197.03320000553504
+    }
+  },
+  "scaling_stats": [
+    {
+      "family": "more-worker-cpu",
+      "replicas": 1,
+      "mean_batch_seconds": 3.4423095666764616,
+      "mean_jobs_per_second": 3.4995624978764703,
+      "speedup": 1.0,
+      "worker_cpu_limit": 1,
+      "control_cpu_limit": 1,
+      "mean_submission_fraction": 0.46799567203249526,
+      "mean_worker_cpu_vcpu": 0.20057420522749808,
+      "min_used_workers": 1,
+      "max_used_workers": 1
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 2,
+      "mean_batch_seconds": 2.724411699998503,
+      "mean_jobs_per_second": 4.4539218803817215,
+      "speedup": 1.2635056466239494,
+      "worker_cpu_limit": 2,
+      "control_cpu_limit": 1,
+      "mean_submission_fraction": 0.7248242173854809,
+      "mean_worker_cpu_vcpu": 0.2589267696754587,
+      "min_used_workers": 2,
+      "max_used_workers": 2
+    },
+    {
+      "family": "more-worker-cpu",
+      "replicas": 4,
+      "mean_batch_seconds": 3.022628299998663,
+      "mean_jobs_per_second": 3.9797734622536796,
+      "speedup": 1.1388464690408624,
+      "worker_cpu_limit": 4,
+      "control_cpu_limit": 1,
+      "mean_submission_fraction": 0.7762475833829517,
+      "mean_worker_cpu_vcpu": 0.2283915723849069,
+      "min_used_workers": 4,
+      "max_used_workers": 4
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 1,
+      "mean_batch_seconds": 3.4423095666764616,
+      "mean_jobs_per_second": 3.4995624978764703,
+      "speedup": 1.0,
+      "worker_cpu_limit": 1,
+      "control_cpu_limit": 1,
+      "mean_submission_fraction": 0.46799567203249526,
+      "mean_worker_cpu_vcpu": 0.20057420522749808,
+      "min_used_workers": 1,
+      "max_used_workers": 1
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 2,
+      "mean_batch_seconds": 2.857628333333802,
+      "mean_jobs_per_second": 4.218153418498498,
+      "speedup": 1.2046036660969663,
+      "worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "mean_submission_fraction": 0.7032694214677132,
+      "mean_worker_cpu_vcpu": 0.24665747665573107,
+      "min_used_workers": 2,
+      "max_used_workers": 2
+    },
+    {
+      "family": "fixed-total-worker-cpu",
+      "replicas": 4,
+      "mean_batch_seconds": 2.9153638333373237,
+      "mean_jobs_per_second": 4.1369404675110255,
+      "speedup": 1.1807478460538916,
+      "worker_cpu_limit": 1.0,
+      "control_cpu_limit": 1,
+      "mean_submission_fraction": 0.7696182893029055,
+      "mean_worker_cpu_vcpu": 0.2343062434216467,
+      "min_used_workers": 4,
+      "max_used_workers": 4
+    }
+  ],
+  "native_run_ids": [
+    "20261207-003438-reservation-461200",
+    "20261207-003552-reservation-409400",
+    "20261207-003709-reservation-378000",
+    "20261207-003825-reservation-530000",
+    "20261207-003933-reservation-967600",
+    "20261207-004044-reservation-46600",
+    "20261207-004153-reservation-188000",
+    "20261207-004300-reservation-994300",
+    "20261207-004409-reservation-358000",
+    "20261207-004520-reservation-256500",
+    "20261207-004625-reservation-176900",
+    "20261207-004727-reservation-715100",
+    "20261207-004838-reservation-268400"
+  ],
+  "storage_diagnostic": {
+    "source_run": "20261206-235317-reservation-365600",
+    "repeats": 3,
+    "reports_per_repeat": 5,
+    "methods": {
+      "legacy_transactions": {
+        "samples_ms": [
+          791.4904000062961,
+          764.8056000180077,
+          797.4401999963447,
+          965.2522999967914,
+          737.465100013651,
+          879.7439999761991,
+          881.3813000160735,
+          889.9948000034783,
+          782.571799994912,
+          1197.4739000143018,
+          827.0555000053719,
+          787.927800003672,
+          879.589499993017,
+          804.2069000075571,
+          820.0080000096932
+        ],
+        "mean_ms": 853.7604733370245,
+        "max_ms": 1197.4739000143018
+      },
+      "batched_transaction": {
+        "samples_ms": [
+          63.41719999909401,
+          68.60209998558275,
+          60.0356999784708,
+          69.00540000060573,
+          69.63899999391288,
+          61.71889998950064,
+          63.076999998884276,
+          381.85859998338856,
+          59.42530001630075,
+          79.66819999273866,
+          69.49699998949654,
+          56.93109999992885,
+          65.45600001118146,
+          52.42799999541603,
+          59.32470000698231
+        ],
+        "mean_ms": 85.33894666276562,
+        "max_ms": 381.85859998338856
+      }
+    }
+  },
+  "native_completed": 2080,
+  "native_cloud_failures": 0
+}

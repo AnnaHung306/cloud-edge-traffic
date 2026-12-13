@@ -1,0 +1,163 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "page_errors": [],
+  "random_rescue_frame": {
+    "time": 185.0,
+    "incident": {
+      "incident_id": "breakdown-001",
+      "event_type": "vehicle_breakdown",
+      "trigger": "random_probability",
+      "incident_seed": 91573,
+      "local_merge_requests": 0,
+      "local_merged_vehicles": 0,
+      "vehicle_id": "v000554",
+      "edge": "J16_M15x16",
+      "lane": "J16_M15x16_0",
+      "position": 58.26,
+      "intersection_id": "J16",
+      "lane_index": 0,
+      "road_lanes": 2,
+      "status": "dispatched",
+      "created_at": 179.0,
+      "tow_id": "tow-breakdown-001",
+      "reported_at": 183.0,
+      "x": 1431.341566248963,
+      "y": 704.8,
+      "dispatched_at": 183.0,
+      "tow_stop_position": 46.26,
+      "tow_target_lane": 1,
+      "rescue_access": "direct_stop"
+    }
+  },
+  "native_adaptive_platoon": {
+    "time": 95.0,
+    "run_id": "20261209-144513-reservation-72200",
+    "junction": "J07",
+    "adaptive": {
+      "strategy": "platoon",
+      "group": 0,
+      "pending_group": null,
+      "stage": "serving",
+      "selector": "demand-actuated",
+      "entry_radius_m": 10,
+      "queued": 3,
+      "oldest_wait_seconds": 7.0,
+      "switches": 1,
+      "minimum_service_seconds": 10.0,
+      "measured_clearance_seconds": 5.0
+    },
+    "command": {
+      "command_id": "J07:95000:v000402",
+      "vehicle_id": "v000402",
+      "intersection_id": "J07",
+      "issued_at": 95.0,
+      "valid_until": 97.0,
+      "action": "ENTER",
+      "reason": "same_path_safe_following_lease",
+      "permission": "reserved_entry",
+      "target_lane": 1,
+      "allowed_lanes": [
+        0,
+        1
+      ],
+      "next_edge": "J07_M07x08",
+      "turn": "s",
+      "distance": 2.3,
+      "head_wait_seconds": 0,
+      "speed_ceiling_mps": 5.0,
+      "accel_limit_mps2": 1.8,
+      "crossing_speed_mps": 5.0,
+      "reservation": {
+        "ticket_id": "20261209-144513-reservation-72200:J07:24:v000402",
+        "vehicle_id": "v000402",
+        "movement_id": "W1_J07_1>J07_M07x08_1",
+        "slot_start_ms": 93500,
+        "release_at_ms": 93500,
+        "entry_target_ms": 96000,
+        "slot_end_ms": 105500,
+        "crossing_speed_mps": 5.0,
+        "state": "committed",
+        "original_end_ms": 105500,
+        "committed_at_ms": 93500,
+        "front_progress_m": -2.3000000000000114,
+        "speed": 2.7,
+        "length": 5.0,
+        "parallel_ready": true,
+        "parallel_pose": {
+          "yaw_error_deg": 0.0,
+          "lateral_position": 0.0,
+          "lateral_speed": 0.0
+        },
+        "width": 1.8,
+        "physical_state": "released"
+      },
+      "physical_gate_reason": "same_path_safe_following_lease",
+      "control_strategy": "platoon"
+    }
+  },
+  "native_stopped_hold": {
+    "time": 100.0,
+    "command": {
+      "command_id": "J07:100000:v001031",
+      "vehicle_id": "v001031",
+      "intersection_id": "J07",
+      "issued_at": 100.0,
+      "valid_until": 102.0,
+      "action": "HOLD",
+      "reason": "exit_has_no_physical_space",
+      "permission": "hold_before_conflict_zone",
+      "target_lane": 0,
+      "allowed_lanes": [
+        0,
+        1
+      ],
+      "next_edge": "J07_M07x08",
+      "turn": "s",
+      "distance": 5.0,
+      "head_wait_seconds": 0,
+      "speed_ceiling_mps": 5.0,
+      "accel_limit_mps2": 1.8,
+      "crossing_speed_mps": 5.0,
+      "reservation": null,
+      "physical_gate_reason": "exit_has_no_physical_space",
+      "control_strategy": "platoon"
+    },
+    "observed_car": {
+      "id": "v001031",
+      "x": 284.6,
+      "y": 1095.2,
+      "angle": 90.0,
+      "speed": 0.0,
+      "lane": "W1_J07_0",
+      "type": "car",
+      "acceleration": 0.0,
+      "route": [
+        "W1_J07",
+        "J07_M07x08",
+        "M07x08_J08",
+        "J08_M08x09",
+        "M08x09_J09",
+        "J09_M09x10",
+        "M09x10_J10",
+        "J10_M10x11",
+        "M10x11_J11",
+        "J11_M11x12",
+        "M11x12_J12",
+        "J12_E1"
+      ]
+    },
+    "run_id": "20261209-144513-reservation-72200"
+  },
+  "busy_native_replay": {
+    "run_id": "20261209-150134-reservation-49700",
+    "time": 450.0,
+    "active": 126,
+    "focused_junction": "J11"
+  },
+  "verified_cells": 36,
+  "filter_each_scenario": 9,
+  "mobile_width": 390,
+  "reduced_motion": true,
+  "status": "passed"
+}

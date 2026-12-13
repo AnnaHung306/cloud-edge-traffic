@@ -1,0 +1,23 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "page_errors": [],
+  "starts_new_runs": false,
+  "status": "passed",
+  "rendered_answer_sections": 6,
+  "supplementary_runs": 2,
+  "mobile_no_overflow": true,
+  "reduced_motion": true,
+  "comparison_sha256": "657e524acd5ef468d2bd052d191ffe1f504fcccbb746ee4844a2c30d6d8be63c",
+  "figure_sha256": {
+    "arrival-coordination.png": "912788b317eb1ba340d5bbedaa44328bf4e9271621823d66e6f1641254bbcef0",
+    "capacity-and-spillback.png": "98350242ec02754d7a03d7715fa74bb15bc5ec5c119c83cea212053695057044",
+    "cloud-work-profile.png": "0a5fa97e3ea2cdd57bddffacc8b770031303b3a39b526826134c819bd9ea905f",
+    "commute-timeline.png": "c6c45b82b1f74c0cd9beb4c89717a54d011dbb9c065537d38612fadb78006fd2",
+    "edge-cloud-control.png": "0cdd91fd53364ef243001dfb2665106c7f0f363cc4fe629e3c16d9c39a94521c",
+    "offpeak-controls.png": "e8cb50cb11ea38e8f21bb584a39b01e905746a2ac730da97b43f2054b5c1ad8a",
+    "offpeak-energy.png": "b9b147b8ff619f01e0a11e661cbbff1897b6f5c56375d3f502ebf510d057ab48",
+    "peak-three-controls.png": "1b2160ba6dcd48f893c9fda200c526493fd663049a7ad0f864bcd781546ad698",
+    "road-class-demand.png": "b9cd0d3b624b90246e63e00bfb45f9a969403c7a6a1b4b5ad2f6d462e7e7bed3",
+    "same-map-controls.png": "454b854e2d8d1a1d34b71dfe8a7f96c8764d3599a9796dc5bfac1597ecfb7ec3"
+  }
+}

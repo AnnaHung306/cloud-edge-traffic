@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "completed_job_count_before": 210,
+  "completed_job_count_after": 210,
+  "volume_retained_across_control_container_recreation": true,
+  "current_workers": [
+    {
+      "worker_id": "b20417512ada:1",
+      "seen": 1796621269.9742436,
+      "metadata": {
+        "cpu_quota_vcpu": 1.0,
+        "platform": "linux-container",
+        "worker_id": "b20417512ada:1"
+      }
+    }
+  ],
+  "scope": "Count persistence; prior job result hashes independently verified in results/research/audit.json"
+}

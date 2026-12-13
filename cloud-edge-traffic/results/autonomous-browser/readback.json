@@ -1,0 +1,52 @@
+{
+  "run_id": "20261206-182019-reservation-331400",
+  "errors": [],
+  "persisted_rescue": [
+    {
+      "incident_id": "breakdown-001",
+      "vehicle_id": "v000105",
+      "edge": "J1_M12",
+      "lane": "J1_M12_0",
+      "position": 139.67,
+      "intersection_id": "J1",
+      "lane_index": 0,
+      "road_lanes": 3,
+      "status": "cleared",
+      "created_at": 335.0,
+      "tow_id": "tow-breakdown-001",
+      "reported_at": 339.5,
+      "x": 453.2728541123488,
+      "y": 292.0,
+      "dispatched_at": 339.5,
+      "on_scene_at": 440.5,
+      "cleared_at": 460.5
+    }
+  ],
+  "desktop": {
+    "normal_navigation_replay": true,
+    "vehicle_ticket_id_visible": true,
+    "no_overflow": true,
+    "actual_command_text": "依已核准預約完成路口通行｜資源時窗 197.0–214.0 s｜進入目標 200.0 s｜inside｜預約編號 20261206-182019-reservation-331400:J1:853:v000063"
+  },
+  "cloud_outage_replay": {
+    "simulation_time": 150,
+    "degraded_nodes": 4,
+    "individual_tickets_visible": true
+  },
+  "mobile": {
+    "normal_navigation_replay": true,
+    "vehicle_ticket_id_visible": true,
+    "no_overflow": true,
+    "actual_command_text": "依已核准預約完成路口通行｜資源時窗 197.0–214.0 s｜進入目標 200.0 s｜inside｜預約編號 20261206-182019-reservation-331400:J1:853:v000063"
+  },
+  "frontend_sha256": {
+    "web/app.js": "03c1cff5aa472bb240650e5f66407eb92a038ad404469643ad8c5976d7bd960e",
+    "web/index.html": "2352a368d43082e58f733e50c6d4131170abe4765677b92080548ce1f0d60f81",
+    "web/map.js": "5878af65ae30eae8086a6e87642efcf439b20a8b4fa5d8047324fe11c2036bd8",
+    "web/reservation-view.js": "752b2f987a81e56800a49351a7cfc2b63795edbd7a1b4d59a17ca135e4b60108",
+    "web/style.css": "b6cb29a049b9672130b5df80a457556fc9c2d2cbba654fb3f5eed4a027f57636",
+    "web/vendor/glass-refraction.css": "751e19dba8496ac924d78cb8b2aabcb4416f23e45d4171378f973f9ca40b961f",
+    "web/vendor/glass-refraction.mjs": "0e7db25a1b14468b21cfa854bc276e94aa45656e76f0f032923e5afc6c34803b",
+    "web/vendor/LICENSE": "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4"
+  }
+}

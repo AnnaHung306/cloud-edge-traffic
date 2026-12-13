@@ -1,0 +1,15 @@
+{
+  "release_sha256": "85b415343e829c32dc0360e08e4881ba75a9c80059deecb6f524c49522a4bc7c",
+  "members_verified": 37,
+  "compose": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "gateway": {
+    "exit_code": 0,
+    "output": "Valid configuration\n{\"level\":\"info\",\"ts\":1796576200.8018987,\"msg\":\"using config from file\",\"file\":\"/etc/caddy/Caddyfile\"}\n{\"level\":\"info\",\"ts\":1796576200.8027005,\"msg\":\"adapted config to JSON\",\"adapter\":\"caddyfile\"}\n{\"level\":\"info\",\"ts\":1796576200.8030632,\"logger\":\"http.auto_https\",\"msg\":\"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS\",\"server_name\":\"srv0\",\"https_port\":443}\n{\"level\":\"info\",\"ts\":1796576200.8030937,\"logger\":\"http.auto_https\",\"msg\":\"enabling automatic HTTP->HTTPS redirects\",\"server_name\":\"srv0\"}\n{\"level\":\"info\",\"ts\":1796576200.8031485,\"logger\":\"tls.cache.maintenance\",\"msg\":\"started background certificate maintenance\",\"cache\":\"0x1e88991e0780\"}\n{\"level\":\"info\",\"ts\":1796576200.803221,\"logger\":\"http\",\"msg\":\"servers shutting down with eternal grace period\"}\n{\"level\":\"info\",\"ts\":1796576200.8032794,\"logger\":\"tls.cache.maintenance\",\"msg\":\"stopped background certificate maintenance\",\"cache\":\"0x1e88991e0780\"}\n"
+  },
+  "remote_cloud_deployed": false,
+  "public_dns_and_tls_verified": false,
+  "scope": "local release hashes, Compose schema and offline Caddy configuration"
+}

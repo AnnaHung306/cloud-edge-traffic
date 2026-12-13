@@ -1,0 +1,74 @@
+[
+  {
+    "asset": "city.png",
+    "source": "results/hybrid-matrix/browser/native-commute-city.png",
+    "sha256": "bcc213ee7e0481a97f160f851fa09f9fc5976bde91ed752bd3816cdfe09c725d",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "junction-large.png",
+    "source": "results/hybrid-matrix/browser/native-commute-junction.png",
+    "sha256": "28c46648f0937c7c8e1d3719048c7884494579a9e7718d843f35d11eb3f23acf",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "junction-medium.png",
+    "source": "results/hybrid-matrix/browser/adaptive-platoon.png",
+    "sha256": "59eb9ffe6a58b214a7a2f9919c718094f17b6a3ef181bfc532cb991ab3ece1be",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "appointment.png",
+    "source": "results/hybrid-matrix/browser/advance-calendar.png",
+    "sha256": "4dc05158a37bf4734fda1addf90dc6c56ea8d453c5273c6446503b07b62bdc53",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "command.png",
+    "source": "results/speed-unit/browser/advance-command.png",
+    "sha256": "b1767e51d996ec87090441f8aef0df74abcb8dc4292fd92db173da46ece842dd",
+    "kind": "正常網頁實際回放截圖；速度以 km/hr 顯示"
+  },
+  {
+    "asset": "container-city.png",
+    "source": "results/hybrid-matrix/browser/container-native-city.png",
+    "sha256": "83ccecc6b850f018b0b4f72947f18e61b385fa12fb281f21ce037a29d5de4194",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "form.png",
+    "source": "results/hybrid-matrix/browser/normal-form.png",
+    "sha256": "3580aebbac9c10948edad8c0c832a1185d90d7e07cd69c54ccd58acb454f262e",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "surge.png",
+    "source": "results/presentation-videos/verification/03-surge-scene.png",
+    "sha256": "e59ecf8238ef4587f4355ab08a2d1c00d77c069b858ee15f5cbc259e3563814f",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "fault.jpg",
+    "source": "results/presentation-videos/verification/04-random-failure-scene-decoded.jpg",
+    "sha256": "81738a98834b8761b9780c24f7479e9e7ce7de6062790a8cac6ea470e384f350",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "commute-video.png",
+    "source": "results/presentation-videos/verification/01-commute-scene.png",
+    "sha256": "b9989a4ac83f4ddfae13fd3e380f53c3b7fb2af25758addbd45e2522b5489c13",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "offpeak-video.png",
+    "source": "results/presentation-videos/verification/02-offpeak-scene.png",
+    "sha256": "4e7075bc584a5b1be3941eeaa45097444817bdd9a6b955a4bf9b6eda2a90dd20",
+    "kind": "實際網頁回放截圖"
+  },
+  {
+    "asset": "surge-end.jpg",
+    "source": "results/presentation-videos/verification/03-surge-summary-decoded.jpg",
+    "sha256": "7a4ccc6fbbf40b7f738c17460b347175e26231bd521566b749b67a22d6758430",
+    "kind": "實際網頁回放截圖"
+  }
+]

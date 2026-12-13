@@ -1,0 +1,31 @@
+{
+  "scope": "Local Docker only; no remote deployment",
+  "source_hash": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+  "services": {
+    "control": {
+      "image_id": "sha256:c23200f238301308053564f1c23b4893b7a9f62fdb70fb6362f00c16ee5f32a8",
+      "cpus": 1000000000,
+      "memory_bytes": 536870912,
+      "running": true,
+      "code_sha256": {
+        "services/edge/reservation_advance.py": "4a26f571b71d861207900905ca598319f44f27f9454561b990c135a0d2ee5f83",
+        "services/edge/advance_trajectory.py": "065f002d857d138721095ab27613e3bc216d411a83bf922b870ec0bb05d73fba",
+        "services/edge/reservation_following.py": "d8dae870db74fcf29a35d4e7a0f5b310350df84bd35cd13e2ae72016c4f9f6a5",
+        "services/cloud/city.py": "97f76e0c798544fcaf1216ce41c0b1a18583acb45fefbb7cbb4f4ab371f13c94"
+      }
+    },
+    "worker": {
+      "image_id": "sha256:d7b83462dfd26f3de4ffa4f161673cacc5003f7b81b98d5ddf489baf6335114f",
+      "cpus": 1000000000,
+      "memory_bytes": 268435456,
+      "running": true,
+      "code_sha256": {
+        "services/edge/reservation_advance.py": "4a26f571b71d861207900905ca598319f44f27f9454561b990c135a0d2ee5f83",
+        "services/edge/advance_trajectory.py": "065f002d857d138721095ab27613e3bc216d411a83bf922b870ec0bb05d73fba",
+        "services/edge/reservation_following.py": "d8dae870db74fcf29a35d4e7a0f5b310350df84bd35cd13e2ae72016c4f9f6a5",
+        "services/cloud/city.py": "97f76e0c798544fcaf1216ce41c0b1a18583acb45fefbb7cbb4f4ab371f13c94"
+      }
+    }
+  },
+  "status": "passed"
+}

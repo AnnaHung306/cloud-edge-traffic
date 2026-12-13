@@ -1,0 +1,80 @@
+{
+  "run_id": "20261208-131208-reservation-804500",
+  "time": 3600.0,
+  "stationary_vehicles_by_actual_road_lanes": {
+    "2": 339,
+    "3": 222,
+    "1": 64,
+    "internal_connector": 10
+  },
+  "J18_committed_slots": 0,
+  "J18_heads": [
+    {
+      "vehicle_id": "v001193",
+      "distance": 5.0,
+      "lane_ready": true,
+      "receiving_space": true,
+      "local_clearance_ready": true,
+      "lane": "M18x24_J18_0"
+    },
+    {
+      "vehicle_id": "v001069",
+      "distance": 5.0,
+      "lane_ready": true,
+      "receiving_space": true,
+      "local_clearance_ready": true,
+      "lane": "M17x18_J18_0"
+    },
+    {
+      "vehicle_id": "v001237",
+      "distance": 5.0,
+      "lane_ready": true,
+      "receiving_space": true,
+      "local_clearance_ready": true,
+      "lane": "M17x18_J18_1"
+    },
+    {
+      "vehicle_id": "v001109",
+      "distance": 5.0,
+      "lane_ready": false,
+      "receiving_space": true,
+      "local_clearance_ready": true,
+      "lane": "M12x18_J18_0"
+    },
+    {
+      "vehicle_id": "v000023",
+      "distance": 5.0,
+      "lane_ready": true,
+      "receiving_space": true,
+      "local_clearance_ready": true,
+      "lane": "M12x18_J18_1"
+    }
+  ],
+  "J18_forecasts": [
+    {
+      "vehicle_id": "v001193",
+      "entry_target_ms": 3610000,
+      "reason": "pace_to_advance_appointment; physical_gate_retained"
+    },
+    {
+      "vehicle_id": "v001069",
+      "entry_target_ms": 3679000,
+      "reason": "pace_to_advance_appointment; physical_gate_retained"
+    },
+    {
+      "vehicle_id": "v001237",
+      "entry_target_ms": 3679000,
+      "reason": "pace_to_advance_appointment; physical_gate_retained"
+    },
+    {
+      "vehicle_id": "v001109",
+      "entry_target_ms": 3603500,
+      "reason": "align_with_reserved_movement"
+    },
+    {
+      "vehicle_id": "v000023",
+      "entry_target_ms": 3629000,
+      "reason": "pace_to_advance_appointment; physical_gate_retained"
+    }
+  ]
+}

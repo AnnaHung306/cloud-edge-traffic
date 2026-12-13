@@ -1,0 +1,66 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "page_errors": [],
+  "runs": [
+    {
+      "run_id": "20261208-111943-reservation-544000",
+      "mode": "reservation",
+      "policy": "convoy",
+      "receiving": "physical",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "outage": true
+    },
+    {
+      "run_id": "20261208-112017-reservation-794600",
+      "mode": "reservation",
+      "policy": "legacy",
+      "receiving": "quota",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "outage": false
+    },
+    {
+      "run_id": "20261208-112054-reservation-160100",
+      "mode": "reservation",
+      "policy": "cruise",
+      "receiving": "quota",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "outage": false
+    },
+    {
+      "run_id": "20261208-112124-local-680400",
+      "mode": "local",
+      "policy": "convoy",
+      "receiving": "physical",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "outage": false
+    }
+  ],
+  "source_hash": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "cloud_outage_degraded_and_recovered": true,
+  "status": "passed",
+  "mobile_no_overflow": true,
+  "reduced_motion": true,
+  "saved_480_trip_reread": true,
+  "cloud_history_reread": true,
+  "replay_run": "20261208-075620-reservation-774300",
+  "replay_time": 35.0,
+  "parallel_replay_junction": "J07",
+  "parallel_replay_tickets": [
+    "20261208-075620-reservation-774300:J07:1:v000004",
+    "20261208-075620-reservation-774300:J07:2:v001168"
+  ],
+  "browser_version": "158.0.8127.108",
+  "actual_comparison_and_three_figures": true,
+  "local_merge_instruction_reread": true,
+  "merge_replay_time": 100.0,
+  "merge_replay_vehicle": "v000319",
+  "merge_replay_origin": "J08"
+}

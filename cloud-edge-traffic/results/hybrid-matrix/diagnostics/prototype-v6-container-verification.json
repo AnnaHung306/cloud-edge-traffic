@@ -1,0 +1,58 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "source_hash": "4aa839cfa036ba21b7c3c7bf9f50293349d0fb1d8e5818ae612f5795634f98b8",
+  "page_errors": [],
+  "fixed_arterial_and_custom_od_explained": true,
+  "run_id": "20261208-234225-reservation-148400",
+  "worker": {
+    "run_id": "20261208-234225-reservation-148400",
+    "endpoint": "http://127.0.0.1:8300/compute/job",
+    "job_id": "city-plan:20261208-234225-reservation-148400",
+    "status": "completed",
+    "worker_id": "27fe05ce90cf:1",
+    "metrics": {
+      "compute_seconds": 0.005879398999240948,
+      "cpu_seconds": 0.005771855999995523,
+      "peak_rss_mb": 26.55078125,
+      "cpu_quota_vcpu": 1.0,
+      "platform": "linux-container",
+      "worker_id": "27fe05ce90cf:1"
+    },
+    "created": 1796744545.7646747,
+    "started": 1796744545.8440528,
+    "finished": 1796744545.924094,
+    "job_elapsed_seconds": 0.15941929817199707,
+    "input_digest": "ebff67bec02c88ef06d8584537f5e33d98293ed970ea483ae4a7bd9a09da2fdb",
+    "initial_plan_sha256": "a1c85af9c5521b604f48bfc7cf7ebfbdb569edfed66bc30a1ae17e366e38d7bc",
+    "native_route_map_sha256": "a95e5328e4e75e7f503378a77ac04f6287dbe3355b35680f58f55f1fce022848",
+    "native_routes_verified": 48,
+    "worker_output_equals_native_input": true,
+    "scope": "Initial route allocation only; continuing city updates and simulation-loop CPU are measured separately"
+  },
+  "control_location": "cloud",
+  "actual_control_requests": 4014,
+  "reloaded_native_appointment": {
+    "time": 15.0,
+    "vehicle_id": "v000012",
+    "distance": 239.75,
+    "speed_ceiling_mps": 10.904,
+    "appointment": {
+      "ticket_id": "advance:20261208-234225-reservation-148400:J07:1:v000012",
+      "vehicle_id": "v000012",
+      "movement_id": "W1_J07_0>J07_M07x08_0",
+      "state": "planned",
+      "slot_start_ms": 37500,
+      "entry_target_ms": 37500,
+      "slot_end_ms": 44500,
+      "first_booked_at_ms": 14000,
+      "first_booking_distance_m": 249.783,
+      "first_booking_speed_mps": 10.033441,
+      "reason": "rolling_appointment"
+    },
+    "action": "GUIDE"
+  },
+  "cloud_history_reloaded": true,
+  "mobile_width": 390,
+  "reduced_motion": true,
+  "status": "passed"
+}

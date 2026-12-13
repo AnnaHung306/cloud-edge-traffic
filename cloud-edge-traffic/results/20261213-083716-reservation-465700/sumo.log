@@ -1,0 +1,7 @@
+***Starting server on port 62690 ***
+Loading net-file from 'C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\results\20261213-083716-reservation-465700\network.net.xml' ... done (20ms).
+Loading route-files incrementally from 'C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\results\20261213-083716-reservation-465700\demand.rou.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
+Simulation ended at time: 405.50.
+Reason: TraCI requested termination.

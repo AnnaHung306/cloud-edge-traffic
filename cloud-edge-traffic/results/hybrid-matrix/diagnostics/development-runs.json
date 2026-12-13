@@ -1,0 +1,16 @@
+{
+  "status": "development-only",
+  "reason": "Common approach alignment and adaptive selection changed; all formal modes rerun on frozen v2 source",
+  "runs": [
+    {
+      "case_id": "surge-reservation",
+      "run_id": "20261208-204341-reservation-777700",
+      "status": "complete"
+    },
+    {
+      "case_id": "surge-local",
+      "run_id": "20261208-212221-local-864200",
+      "status": "complete"
+    }
+  ]
+}

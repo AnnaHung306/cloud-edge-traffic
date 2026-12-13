@@ -1,0 +1,11 @@
+.venv
+__pycache__
+**/__pycache__
+work
+data
+results
+.git
+.ruff_cache
+*.db
+*.pyc
+.env*

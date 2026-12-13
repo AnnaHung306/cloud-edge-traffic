@@ -1,0 +1,25 @@
+======================================================================
+ERROR: test_delayed_first_change_reserves_space_for_the_second_change (tests.test_native_alignment.NativeAlignmentTests.test_delayed_first_change_reserves_space_for_the_second_change)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\����\���\ChatGPT\�O�J��\cloud-edge-traffic\tests\test_native_alignment.py", line 101, in test_delayed_first_change_reserves_space_for_the_second_change
+    self.run_alignment(
+    ~~~~~~~~~~~~~~~~~~^
+        edge,
+        ^^^^^
+    ...<6 lines>...
+        delay_admission=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\HP\OneDrive\����\���\ChatGPT\�O�J��\cloud-edge-traffic\tests\test_native_alignment.py", line 231, in run_alignment
+    physical.merge_caps = align.update(now, obs, [])
+                          ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\����\���\ChatGPT\�O�J��\cloud-edge-traffic\simulation\city\approach_alignment.py", line 255, in update
+    raise RuntimeError("Unaligned vehicle lacks its upstream holding stop: " + vid)
+RuntimeError: Unaligned vehicle lacks its upstream holding stop: a_left
+
+----------------------------------------------------------------------
+Ran 1 test in 1.028s
+
+FAILED (errors=1)

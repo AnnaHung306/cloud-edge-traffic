@@ -1,0 +1,510 @@
+[
+  {
+    "mode": "reservation",
+    "vehicles": 6,
+    "seed": 42,
+    "demand_seconds": 60,
+    "max_seconds": 1200,
+    "pace": 0.0,
+    "outage": false,
+    "incident_mode": "off",
+    "breakdown_rate": 1e-06,
+    "flow_case": "parallel_right",
+    "run_id": "20261206-181940-reservation-845900",
+    "engine": "Eclipse SUMO 1.29.0",
+    "scenario_schema": "signal-free-reservation-v1",
+    "implementation_hash": "ae9e8862b0f85464d9a997e522db3649c260e46dabe84294a44c98282e3dfe91",
+    "junctions": 4,
+    "signal_lights": 0,
+    "demand_total": 6,
+    "departed": 6,
+    "completed": 6,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 6,
+    "simulation_seconds": 184.0,
+    "wall_seconds": 13.225,
+    "simulation_speed_ratio": 13.913,
+    "mean_wait_seconds": 0.0,
+    "p95_wait_seconds": 0.0,
+    "mean_depart_delay_seconds": 0.0,
+    "api_requests": 478,
+    "api_p50_ms": 15.845,
+    "api_p95_ms": 47.55,
+    "api_p99_ms": 71.834,
+    "decision_sources": {
+      "city-cloud-reservation": 478,
+      "idle-no-request": 994
+    },
+    "guidance_counts": {
+      "HOLD": 808,
+      "ENTER": 108
+    },
+    "colliding_vehicle_events": 0,
+    "body_overlap_events": 0,
+    "teleports": 0,
+    "acceleration_violations": 0,
+    "illegal_lane_entries": 0,
+    "unauthorized_entries": 0,
+    "junction_entries": {
+      "J1": 6,
+      "J2": 3
+    },
+    "turn_counts": {
+      "r": 6,
+      "s": 3
+    },
+    "restart_samples": [
+      {
+        "vehicle_id": "v000000",
+        "time": 1.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000001",
+        "time": 1.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000002",
+        "time": 21.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000003",
+        "time": 21.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000004",
+        "time": 41.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000005",
+        "time": 41.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      }
+    ],
+    "lateral_samples": [],
+    "incident_summary": {
+      "incidents": [],
+      "breakdowns": 0,
+      "cleared": 0,
+      "detoured_vehicles": 0,
+      "merge_requests": 0,
+      "merged_vehicles": 0,
+      "probability_unit": "eligible vehicle per simulated second",
+      "max_incidents": 1,
+      "regional_notice_receivers": 0
+    },
+    "reservation_metrics": {
+      "J1": {
+        "granted": 6,
+        "committed": 6,
+        "cleared": 6
+      },
+      "J2": {
+        "granted": 3,
+        "committed": 3,
+        "cleared": 3
+      },
+      "J3": {},
+      "J4": {}
+    },
+    "resources_start": {
+      "cloud": {
+        "pid": 27460,
+        "cpu_seconds": 0.2969,
+        "rss_mb": 33.28
+      },
+      "J1": {
+        "pid": 12432,
+        "cpu_seconds": 0.1406,
+        "rss_mb": 36.33
+      },
+      "J2": {
+        "pid": 19012,
+        "cpu_seconds": 0.1875,
+        "rss_mb": 36.13
+      },
+      "J3": {
+        "pid": 19420,
+        "cpu_seconds": 0.1719,
+        "rss_mb": 36.01
+      },
+      "J4": {
+        "pid": 17612,
+        "cpu_seconds": 0.2344,
+        "rss_mb": 36.28
+      },
+      "runner": {
+        "cpu_seconds": 0.6562,
+        "rss_mb": 39.74
+      },
+      "sumo": {
+        "cpu_seconds": 0.125,
+        "rss_mb": 27.41
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27460,
+        "cpu_seconds": 0.875,
+        "rss_mb": 33.62
+      },
+      "J1": {
+        "pid": 12432,
+        "cpu_seconds": 0.5781,
+        "rss_mb": 36.54
+      },
+      "J2": {
+        "pid": 19012,
+        "cpu_seconds": 0.5,
+        "rss_mb": 36.32
+      },
+      "J3": {
+        "pid": 19420,
+        "cpu_seconds": 0.2656,
+        "rss_mb": 36.16
+      },
+      "J4": {
+        "pid": 17612,
+        "cpu_seconds": 0.4062,
+        "rss_mb": 36.44
+      },
+      "runner": {
+        "cpu_seconds": 4.4531,
+        "rss_mb": 39.48
+      },
+      "sumo": {
+        "cpu_seconds": 0.4688,
+        "rss_mb": 27.95
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.62,
+      "J1": 36.54,
+      "J2": 36.32,
+      "J3": 36.16,
+      "J4": 36.44,
+      "runner": 39.76,
+      "sumo": 27.95
+    },
+    "scope": "signal-free per-vehicle reservations; physical gates, occupancy acknowledgements and safe acceleration retained"
+  },
+  {
+    "mode": "reservation",
+    "vehicles": 6,
+    "seed": 42,
+    "demand_seconds": 60,
+    "max_seconds": 1200,
+    "pace": 0.0,
+    "outage": false,
+    "incident_mode": "off",
+    "breakdown_rate": 1e-06,
+    "flow_case": "crossing",
+    "run_id": "20261206-181955-reservation-292600",
+    "engine": "Eclipse SUMO 1.29.0",
+    "scenario_schema": "signal-free-reservation-v1",
+    "implementation_hash": "ae9e8862b0f85464d9a997e522db3649c260e46dabe84294a44c98282e3dfe91",
+    "junctions": 4,
+    "signal_lights": 0,
+    "demand_total": 6,
+    "departed": 6,
+    "completed": 6,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 6,
+    "simulation_seconds": 253.0,
+    "wall_seconds": 21.474,
+    "simulation_speed_ratio": 11.782,
+    "mean_wait_seconds": 2.75,
+    "p95_wait_seconds": 16.5,
+    "mean_depart_delay_seconds": 0.0,
+    "api_requests": 928,
+    "api_p50_ms": 15.134,
+    "api_p95_ms": 41.448,
+    "api_p99_ms": 53.071,
+    "decision_sources": {
+      "city-cloud-reservation": 928,
+      "idle-no-request": 1096
+    },
+    "guidance_counts": {
+      "HOLD": 1377,
+      "ENTER": 114
+    },
+    "colliding_vehicle_events": 0,
+    "body_overlap_events": 0,
+    "teleports": 0,
+    "acceleration_violations": 0,
+    "illegal_lane_entries": 0,
+    "unauthorized_entries": 0,
+    "junction_entries": {
+      "J1": 6,
+      "J2": 3,
+      "J3": 3
+    },
+    "turn_counts": {
+      "s": 12
+    },
+    "restart_samples": [
+      {
+        "vehicle_id": "v000000",
+        "time": 1.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000001",
+        "time": 1.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000002",
+        "time": 21.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000003",
+        "time": 21.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000004",
+        "time": 41.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000005",
+        "time": 41.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000001",
+        "time": 77.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000002",
+        "time": 96.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000003",
+        "time": 115.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000005",
+        "time": 115.5,
+        "before": 0.0,
+        "after": 0.375,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000004",
+        "time": 134.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000005",
+        "time": 153.0,
+        "before": 0.0,
+        "after": 0.9,
+        "dt_seconds": 0.5,
+        "accel_limit": 1.8
+      }
+    ],
+    "lateral_samples": [
+      {
+        "vehicle_id": "v000002",
+        "time": 106.5,
+        "lateral_position": -0.533,
+        "lateral_speed": -1.067
+      },
+      {
+        "vehicle_id": "v000002",
+        "time": 107.0,
+        "lateral_position": -1.067,
+        "lateral_speed": -1.067
+      },
+      {
+        "vehicle_id": "v000002",
+        "time": 107.5,
+        "lateral_position": 1.6,
+        "lateral_speed": -1.067
+      },
+      {
+        "vehicle_id": "v000002",
+        "time": 108.0,
+        "lateral_position": 1.067,
+        "lateral_speed": -1.067
+      },
+      {
+        "vehicle_id": "v000002",
+        "time": 108.5,
+        "lateral_position": 0.533,
+        "lateral_speed": -1.067
+      }
+    ],
+    "incident_summary": {
+      "incidents": [],
+      "breakdowns": 0,
+      "cleared": 0,
+      "detoured_vehicles": 0,
+      "merge_requests": 0,
+      "merged_vehicles": 0,
+      "probability_unit": "eligible vehicle per simulated second",
+      "max_incidents": 1,
+      "regional_notice_receivers": 0
+    },
+    "reservation_metrics": {
+      "J1": {
+        "granted": 6,
+        "no_safe_slot": 179,
+        "committed": 6,
+        "cleared": 6
+      },
+      "J2": {
+        "granted": 3,
+        "committed": 3,
+        "cleared": 3
+      },
+      "J3": {
+        "granted": 3,
+        "committed": 3,
+        "cleared": 3
+      },
+      "J4": {}
+    },
+    "resources_start": {
+      "cloud": {
+        "pid": 27460,
+        "cpu_seconds": 0.875,
+        "rss_mb": 33.6
+      },
+      "J1": {
+        "pid": 12432,
+        "cpu_seconds": 0.5781,
+        "rss_mb": 36.54
+      },
+      "J2": {
+        "pid": 19012,
+        "cpu_seconds": 0.5156,
+        "rss_mb": 36.32
+      },
+      "J3": {
+        "pid": 19420,
+        "cpu_seconds": 0.2656,
+        "rss_mb": 36.16
+      },
+      "J4": {
+        "pid": 17612,
+        "cpu_seconds": 0.4062,
+        "rss_mb": 36.44
+      },
+      "runner": {
+        "cpu_seconds": 4.7031,
+        "rss_mb": 41.07
+      },
+      "sumo": {
+        "cpu_seconds": 0.125,
+        "rss_mb": 27.41
+      }
+    },
+    "resources_end": {
+      "cloud": {
+        "pid": 27460,
+        "cpu_seconds": 1.7344,
+        "rss_mb": 33.58
+      },
+      "J1": {
+        "pid": 12432,
+        "cpu_seconds": 1.0625,
+        "rss_mb": 36.63
+      },
+      "J2": {
+        "pid": 19012,
+        "cpu_seconds": 0.9219,
+        "rss_mb": 36.36
+      },
+      "J3": {
+        "pid": 19420,
+        "cpu_seconds": 0.7188,
+        "rss_mb": 36.21
+      },
+      "J4": {
+        "pid": 17612,
+        "cpu_seconds": 0.5156,
+        "rss_mb": 36.47
+      },
+      "runner": {
+        "cpu_seconds": 9.8438,
+        "rss_mb": 40.81
+      },
+      "sumo": {
+        "cpu_seconds": 0.4062,
+        "rss_mb": 27.96
+      }
+    },
+    "peak_rss_mb": {
+      "cloud": 33.67,
+      "J1": 36.63,
+      "J2": 36.36,
+      "J3": 36.21,
+      "J4": 36.47,
+      "runner": 41.22,
+      "sumo": 27.96
+    },
+    "scope": "signal-free per-vehicle reservations; physical gates, occupancy acknowledgements and safe acceleration retained"
+  }
+]

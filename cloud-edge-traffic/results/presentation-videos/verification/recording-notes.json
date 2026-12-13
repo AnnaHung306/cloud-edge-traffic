@@ -1,0 +1,12 @@
+{
+  "status": "resolved",
+  "issue": "Recording assertion expected 1000; normal zh-TW UI correctly displayed 1,000.",
+  "fix": "Recorder now verifies the actual locale-formatted simulation time. All four final videos include every saved native frame.",
+  "cleaned_own_test_files": [
+    "02-offpeak.mp4",
+    "02-offpeak.ass",
+    "02-offpeak-poster.jpg",
+    "02-offpeak-encoding.log",
+    "preview.jpg"
+  ]
+}

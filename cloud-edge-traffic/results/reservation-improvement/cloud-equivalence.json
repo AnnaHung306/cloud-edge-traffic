@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "before_source": "63bd6ee5689ef28a5f33e8a07d1cb07748cb7c9981ad7beebe3aacf9a3665e76",
+  "after_source": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "changed_files": [
+    "services/cloud/city.py"
+  ],
+  "vehicle_control_and_safety_files_identical": true,
+  "full_trace_runs": [
+    {
+      "case_id": "random-incidents",
+      "run_id": "20261208-001055-reservation-400100",
+      "requests_verified": {
+        "plan": 1,
+        "report": 248
+      },
+      "response_sequence_sha256": "30bb74331e4a13a5083f4974feedb3d78e29f0bc69ae6e0ab4e17899c83a4d21"
+    },
+    {
+      "case_id": "commute-72-improved",
+      "run_id": "20261208-001332-reservation-862300",
+      "requests_verified": {
+        "plan": 1,
+        "report": 114
+      },
+      "response_sequence_sha256": "49e7e3078d2f4f514c6588743d8587c135a78b8bbe42ed7467bf13039f0d4481"
+    },
+    {
+      "case_id": "commute-71-improved",
+      "run_id": "20261208-001503-reservation-667800",
+      "requests_verified": {
+        "plan": 1,
+        "report": 120
+      },
+      "response_sequence_sha256": "59427bdbcc0f9474cbd583d10030f6cc38cd6cda260685c44622cc0f0a12d933"
+    },
+    {
+      "case_id": "commute-73-improved",
+      "run_id": "20261208-001636-reservation-548200",
+      "requests_verified": {
+        "plan": 1,
+        "report": 118
+      },
+      "response_sequence_sha256": "259751813a3a904c7d53c41aadb734ff6f47e2776e286e262e15e326d4f77dfd"
+    },
+    {
+      "case_id": "commute-71-fixed",
+      "run_id": "20261208-001810-fixed-179000",
+      "requests_verified": {
+        "plan": 1,
+        "report": 531
+      },
+      "response_sequence_sha256": "bf6fbd05207254bf4988d3f87e0533a8eecfb794ca5688f4f98f8902bcd4e362"
+    },
+    {
+      "case_id": "commute-73-fixed",
+      "run_id": "20261208-002113-fixed-127000",
+      "requests_verified": {
+        "plan": 1,
+        "report": 542
+      },
+      "response_sequence_sha256": "6806f454b4230d58556102ca1b7c3d887321015b2c0c7d4ff09142410bb2f1f0"
+    },
+    {
+      "case_id": "commute-71-local",
+      "run_id": "20261208-074730-local-487300",
+      "requests_verified": {
+        "plan": 1,
+        "report": 122
+      },
+      "response_sequence_sha256": "6592e14fa51936d0892c718303cb54dff23144144f2f5b59ac1414292eb15530"
+    },
+    {
+      "case_id": "commute-72-local",
+      "run_id": "20261208-075452-local-471700",
+      "requests_verified": {
+        "plan": 1,
+        "report": 116
+      },
+      "response_sequence_sha256": "18e0c7d8baa02e979cab1429f00ca4aa8abaa8c8040c8ec3bb37dbdd07065162"
+    },
+    {
+      "case_id": "heavy-reservation",
+      "run_id": "20261208-075620-reservation-774300",
+      "requests_verified": {
+        "plan": 1,
+        "report": 1665
+      },
+      "response_sequence_sha256": "ad51116a1915cf8eb1b842d9696442885371d04f333aee946e9f9095ceb85865"
+    },
+    {
+      "case_id": "commute-72-fixed",
+      "run_id": "20261208-083429-fixed-876700",
+      "requests_verified": {
+        "plan": 1,
+        "report": 507
+      },
+      "response_sequence_sha256": "d83c24a62978dd3950a5867c42ad850293af7000ac9500b997e79b6a82d141fb"
+    },
+    {
+      "case_id": "commute-73-local",
+      "run_id": "20261208-083707-local-105900",
+      "requests_verified": {
+        "plan": 1,
+        "report": 117
+      },
+      "response_sequence_sha256": "099616fb5d42da04e197f09303f5f86ca853268168b59ce5a4c62a242bb6ae19"
+    },
+    {
+      "case_id": "ablation-legacy",
+      "run_id": "20261208-091754-reservation-886400",
+      "requests_verified": {
+        "plan": 1,
+        "report": 731
+      },
+      "response_sequence_sha256": "2f912f7e3faeae971d0b6f77778715fe55b38e8842127837e4e71fd4ded41e33"
+    },
+    {
+      "case_id": "ablation-cruise",
+      "run_id": "20261208-092211-reservation-932900",
+      "requests_verified": {
+        "plan": 1,
+        "report": 818
+      },
+      "response_sequence_sha256": "b8f017eeae94df28e684408d1d452e32f2ded5f034c51515ef665a99a6cd0689"
+    },
+    {
+      "case_id": "ablation-following-quota",
+      "run_id": "20261208-092717-reservation-677600",
+      "requests_verified": {
+        "plan": 1,
+        "report": 120
+      },
+      "response_sequence_sha256": "9d93acfab4af4dc94646823303a229f881dd65a50fe4e7c11218340c570548c9"
+    },
+    {
+      "case_id": "offpeak",
+      "run_id": "20261208-092847-reservation-414600",
+      "requests_verified": {
+        "plan": 1,
+        "report": 114
+      },
+      "response_sequence_sha256": "523d7d33fcf2d2c1f26eddf8079c404d5f88c964c201a57667a1cde743d40a12"
+    },
+    {
+      "case_id": "heavy-no-coordination",
+      "run_id": "20261208-092941-reservation-406700",
+      "requests_verified": {
+        "plan": 1,
+        "report": 752
+      },
+      "response_sequence_sha256": "57a331e16a068cc3a4266442cbabb855e3df2637b4c2d5dc1d9e7ca69811bea0"
+    },
+    {
+      "case_id": "heavy-fixed",
+      "run_id": "20261208-093943-fixed-417200",
+      "requests_verified": {
+        "plan": 1,
+        "report": 1777
+      },
+      "response_sequence_sha256": "6d5231c5fd7763eb094f7203b2e1073d4a8c83d12e1891151c6c24624090c664"
+    }
+  ],
+  "full_trace_run_count": 17,
+  "deadline_seconds_unchanged": 1,
+  "benchmark": {
+    "vehicles": 766,
+    "simulation_time": 3599.5,
+    "output_equal": true,
+    "timings": {
+      "before": {
+        "seconds": [
+          0.4123253999860026,
+          0.3792367000132799,
+          0.39056490000803024,
+          0.3814002000144683,
+          0.3867245999863371
+        ],
+        "median_seconds": 0.3867245999863371,
+        "shortest_path_calls": [
+          1195,
+          1195,
+          1195,
+          1195,
+          1195
+        ]
+      },
+      "after": {
+        "seconds": [
+          0.20972649997565895,
+          0.25577579997479916,
+          0.20239590003620833,
+          0.20106859999941662,
+          0.20142800000030547
+        ],
+        "median_seconds": 0.20239590003620833,
+        "shortest_path_calls": [
+          618,
+          618,
+          618,
+          618,
+          618
+        ]
+      }
+    }
+  },
+  "scope": "Canonical complete response payload equality for all successful archived requests, in original order. Only unused shortest-path calls were removed; CPU/runtime across old/new sources is diagnostic rather than a controlled hardware comparison."
+}

@@ -1,0 +1,89 @@
+{
+  "baseline_run": "20261207-173314-reservation-964500",
+  "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+  "counts": {
+    "saved_command_updates": 56823,
+    "far_non_enter_updates": 8594
+  },
+  "far_speed_caps": {
+    "5.0": 8594
+  },
+  "reason_updates": {
+    "await_safe_slot": 35952,
+    "wait_assigned_time": 5618,
+    "exclusive_spacetime_lease": 14620,
+    "align_with_reserved_movement": 633
+  },
+  "far_examples": [
+    {
+      "command_id": "J07:29000:v000262",
+      "vehicle_id": "v000262",
+      "intersection_id": "J07",
+      "issued_at": 29.0,
+      "valid_until": 31.0,
+      "action": "HOLD",
+      "reason": "await_safe_slot",
+      "permission": "hold_before_conflict_zone",
+      "target_lane": 0,
+      "allowed_lanes": [
+        0,
+        1
+      ],
+      "next_edge": "J07_M07x08",
+      "turn": "s",
+      "distance": 284.5,
+      "speed_ceiling_mps": 5.0,
+      "accel_limit_mps2": 1.8,
+      "crossing_speed_mps": 5.0,
+      "reservation": null
+    },
+    {
+      "command_id": "J07:30000:v000262",
+      "vehicle_id": "v000262",
+      "intersection_id": "J07",
+      "issued_at": 30.0,
+      "valid_until": 32.0,
+      "action": "HOLD",
+      "reason": "await_safe_slot",
+      "permission": "hold_before_conflict_zone",
+      "target_lane": 0,
+      "allowed_lanes": [
+        0,
+        1
+      ],
+      "next_edge": "J07_M07x08",
+      "turn": "s",
+      "distance": 283.15,
+      "speed_ceiling_mps": 5.0,
+      "accel_limit_mps2": 1.8,
+      "crossing_speed_mps": 5.0,
+      "reservation": null
+    },
+    {
+      "command_id": "J07:35000:v000262",
+      "vehicle_id": "v000262",
+      "intersection_id": "J07",
+      "issued_at": 35.0,
+      "valid_until": 37.0,
+      "action": "HOLD",
+      "reason": "await_safe_slot",
+      "permission": "hold_before_conflict_zone",
+      "target_lane": 0,
+      "allowed_lanes": [
+        0,
+        1
+      ],
+      "next_edge": "J07_M07x08",
+      "turn": "s",
+      "distance": 260.25,
+      "speed_ceiling_mps": 5.0,
+      "accel_limit_mps2": 1.8,
+      "crossing_speed_mps": 5.0,
+      "reservation": null
+    }
+  ],
+  "granted_estimate_median_seconds": 16.5,
+  "observed_lease_count": 1868,
+  "physical_lease_median_seconds": 9.5,
+  "scope": "Saved command updates are change/refresh samples, not time integrals. Lease lifetime is commit to physical tail clear."
+}

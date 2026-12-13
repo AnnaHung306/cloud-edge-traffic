@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "incident_id": "breakdown-001",
+      "vehicle_id": "v000240",
+      "edge": "J1_M12",
+      "lane": "J1_M12_0",
+      "position": 109.92,
+      "intersection_id": "J1",
+      "lane_index": 0,
+      "road_lanes": 3,
+      "status": "cleared",
+      "created_at": 160.0,
+      "tow_id": "tow-breakdown-001",
+      "reported_at": 165.0,
+      "x": 423.5115188450052,
+      "y": 292.0,
+      "dispatched_at": 165.0,
+      "on_scene_at": 290.0,
+      "cleared_at": 310.0
+    }
+  ]
+}

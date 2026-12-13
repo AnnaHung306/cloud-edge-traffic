@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "source_hash": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+  "formal_runs": 12,
+  "cells": 36,
+  "paired_vehicle_comparisons": 5376,
+  "tests": 132,
+  "formal_summary_hashes_rechecked": true,
+  "report_links_resolved": true,
+  "normal_api_cells": 36,
+  "local_only": true,
+  "user_acceptance": "pending user review"
+}

@@ -1,0 +1,680 @@
+{
+  "status": "passed",
+  "source_hash": "ad4e7b6d87bd735991ebae4b82964efdb28186a9ae53f8dcdd70658001c1c922",
+  "normal_surge_community_identical": true,
+  "runs": [
+    {
+      "run_id": "20261209-145754-reservation-803800",
+      "arterial_vehicles": 39,
+      "community_vehicles": 9,
+      "checked_reroutes": 0,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {},
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": null,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 0
+      }
+    },
+    {
+      "run_id": "20261209-145853-local-886600",
+      "arterial_vehicles": 39,
+      "community_vehicles": 9,
+      "checked_reroutes": 2,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {},
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": null,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 72,
+        "cooperative_yield_steps": 4
+      }
+    },
+    {
+      "run_id": "20261209-145955-fixed-285800",
+      "arterial_vehicles": 39,
+      "community_vehicles": 9,
+      "checked_reroutes": 2,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {},
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": null,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 66,
+        "cooperative_yield_steps": 24
+      }
+    },
+    {
+      "run_id": "20261209-150134-reservation-49700",
+      "arterial_vehicles": 384,
+      "community_vehicles": 96,
+      "checked_reroutes": 22,
+      "small_road_violations": 0,
+      "adaptive_transitions": {
+        "platoon": 2,
+        "advance": 2
+      },
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {
+        "J11": [
+          {
+            "time": 741.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1038.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J17": [
+          {
+            "time": 748.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 997.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ]
+      },
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 4,
+        "approach_alignment_lane_requested": 4,
+        "approach_alignment_native_deferred": 1,
+        "approach_alignment_lane_completed": 3
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 70.0,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 102,
+        "cooperative_yield_steps": 290,
+        "requested_lane_changes": 4,
+        "native_unstarted_retries": 1,
+        "retry_forward_stages": 1,
+        "completed_lane_changes": 3
+      }
+    },
+    {
+      "run_id": "20261209-150352-local-667700",
+      "arterial_vehicles": 384,
+      "community_vehicles": 96,
+      "checked_reroutes": 152,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 16,
+        "approach_alignment_lane_requested": 14,
+        "approach_alignment_lane_completed": 14,
+        "approach_alignment_gap_stage": 2
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 83.8,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 832,
+        "cooperative_yield_steps": 490,
+        "requested_lane_changes": 14,
+        "completed_lane_changes": 14,
+        "gap_opening_stages": 2
+      }
+    },
+    {
+      "run_id": "20261209-150611-fixed-321400",
+      "arterial_vehicles": 384,
+      "community_vehicles": 96,
+      "checked_reroutes": 103,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 4,
+        "approach_alignment_gap_stage": 1,
+        "approach_alignment_lane_requested": 3,
+        "approach_alignment_lane_completed": 3
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 70.0,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 271,
+        "cooperative_yield_steps": 301,
+        "gap_opening_stages": 1,
+        "requested_lane_changes": 3,
+        "completed_lane_changes": 3
+      }
+    },
+    {
+      "run_id": "20261209-151103-reservation-218800",
+      "arterial_vehicles": 624,
+      "community_vehicles": 96,
+      "checked_reroutes": 509,
+      "small_road_violations": 0,
+      "adaptive_transitions": {
+        "platoon": 14,
+        "advance": 14
+      },
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {
+        "J17": [
+          {
+            "time": 247.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1179.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J10": [
+          {
+            "time": 309.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1514.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J16": [
+          {
+            "time": 341.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1523.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J09": [
+          {
+            "time": 368.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1415.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J11": [
+          {
+            "time": 435.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1092.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          },
+          {
+            "time": 1558.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1584.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J07": [
+          {
+            "time": 572.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1062.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J18": [
+          {
+            "time": 580.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1045.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J12": [
+          {
+            "time": 623.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1082.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          },
+          {
+            "time": 1531.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1670.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J13": [
+          {
+            "time": 740.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 920.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J14": [
+          {
+            "time": 742.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1408.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J08": [
+          {
+            "time": 854.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1162.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J15": [
+          {
+            "time": 891.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1073.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ]
+      },
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 51,
+        "approach_alignment_gap_stage": 6,
+        "approach_alignment_lane_requested": 26,
+        "approach_alignment_lane_completed": 25,
+        "approach_alignment_native_deferred": 1
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 69.99999999999999,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 815,
+        "gap_opening_stages": 6,
+        "requested_lane_changes": 26,
+        "cooperative_yield_steps": 1460,
+        "completed_lane_changes": 25,
+        "native_unstarted_retries": 1
+      }
+    },
+    {
+      "run_id": "20261209-151821-local-734200",
+      "arterial_vehicles": 624,
+      "community_vehicles": 96,
+      "checked_reroutes": 421,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 33,
+        "approach_alignment_lane_requested": 23,
+        "approach_alignment_lane_completed": 22,
+        "approach_alignment_gap_stage": 5,
+        "approach_alignment_native_deferred": 1
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 69.99999999999999,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 992,
+        "cooperative_yield_steps": 1450,
+        "requested_lane_changes": 23,
+        "completed_lane_changes": 22,
+        "gap_opening_stages": 5,
+        "native_unstarted_retries": 1,
+        "retry_forward_stages": 1
+      }
+    },
+    {
+      "run_id": "20261209-152258-fixed-101100",
+      "arterial_vehicles": 624,
+      "community_vehicles": 96,
+      "checked_reroutes": 359,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 33,
+        "approach_alignment_lane_requested": 18,
+        "approach_alignment_lane_completed": 17,
+        "approach_alignment_gap_stage": 7,
+        "approach_alignment_native_deferred": 1
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 69.99999999999999,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 1018,
+        "cooperative_yield_steps": 5168,
+        "requested_lane_changes": 18,
+        "completed_lane_changes": 17,
+        "gap_opening_stages": 7,
+        "native_unstarted_retries": 1
+      }
+    },
+    {
+      "run_id": "20261209-144513-reservation-72200",
+      "arterial_vehicles": 1344,
+      "community_vehicles": 96,
+      "checked_reroutes": 1061,
+      "small_road_violations": 0,
+      "adaptive_transitions": {
+        "platoon": 15,
+        "advance": 15
+      },
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {
+        "J07": [
+          {
+            "time": 90.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1320.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J13": [
+          {
+            "time": 110.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1182.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J11": [
+          {
+            "time": 117.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1535.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J02": [
+          {
+            "time": 118.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 915.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J18": [
+          {
+            "time": 121.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1213.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J08": [
+          {
+            "time": 125.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1644.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J12": [
+          {
+            "time": 132.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1371.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          },
+          {
+            "time": 1583.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1917.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J05": [
+          {
+            "time": 148.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 977.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J17": [
+          {
+            "time": 151.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1680.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J14": [
+          {
+            "time": 193.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1705.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J16": [
+          {
+            "time": 205.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1776.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J15": [
+          {
+            "time": 233.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1776.0,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J10": [
+          {
+            "time": 651.5,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1797.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ],
+        "J09": [
+          {
+            "time": 992.0,
+            "strategy": "platoon",
+            "reason": "queue_or_wait_pressure"
+          },
+          {
+            "time": 1700.5,
+            "strategy": "advance",
+            "reason": "sustained_light_demand"
+          }
+        ]
+      },
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 61,
+        "approach_alignment_lane_requested": 29,
+        "approach_alignment_lane_completed": 29,
+        "approach_alignment_gap_stage": 8
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 69.99999999999999,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 1053,
+        "cooperative_yield_steps": 2227,
+        "requested_lane_changes": 29,
+        "completed_lane_changes": 29,
+        "gap_opening_stages": 8
+      }
+    },
+    {
+      "run_id": "20261209-143244-local-400600",
+      "arterial_vehicles": 1344,
+      "community_vehicles": 96,
+      "checked_reroutes": 841,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 121,
+        "approach_alignment_lane_requested": 44,
+        "approach_alignment_lane_completed": 44,
+        "approach_alignment_gap_stage": 15
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 69.99999999999999,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 1954,
+        "cooperative_yield_steps": 9386,
+        "requested_lane_changes": 44,
+        "completed_lane_changes": 44,
+        "gap_opening_stages": 15
+      }
+    },
+    {
+      "run_id": "20261209-153143-fixed-455700",
+      "arterial_vehicles": 1344,
+      "community_vehicles": 96,
+      "checked_reroutes": 368,
+      "small_road_violations": 0,
+      "adaptive_transitions": {},
+      "stationary_outside_withdrawals": 0,
+      "withdrawal_examples": [],
+      "junction_strategy_events": {},
+      "upstream_lane_preparation_events": {
+        "approach_alignment_gate": 19,
+        "approach_alignment_gap_stage": 5,
+        "approach_alignment_lane_requested": 8,
+        "approach_alignment_lane_completed": 8
+      },
+      "rounding_boundary_examples": [],
+      "minimum_lane_change_request_distance_m": 69.99999999999999,
+      "approach_alignment_metrics": {
+        "speed_cap_steps": 924,
+        "cooperative_yield_steps": 2047,
+        "gap_opening_stages": 5,
+        "requested_lane_changes": 8,
+        "completed_lane_changes": 8
+      }
+    }
+  ]
+}

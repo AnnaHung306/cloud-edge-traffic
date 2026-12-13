@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "entry": "http://127.0.0.1:8080",
+  "run_id": "20261207-231126-reservation-465300",
+  "source_hash": "4e7c91d3e448d66f15189aef498ac9fe67e9c4943557c896a4dc6f65172ccb55",
+  "replay_time": 150.0,
+  "vehicle": "v000366",
+  "origin": "J14",
+  "mobile_no_overflow": true,
+  "page_errors": []
+}

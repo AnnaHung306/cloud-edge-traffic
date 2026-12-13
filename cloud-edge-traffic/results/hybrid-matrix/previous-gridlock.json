@@ -1,0 +1,277 @@
+{
+  "run_id": "20261208-131208-reservation-804500",
+  "time": 3600.0,
+  "stopped_approaches_by_profile": {
+    "1": 25,
+    "2": 222,
+    "3": 136
+  },
+  "junctions": [
+    {
+      "junction": "J18",
+      "profile": 2,
+      "stopped": 115,
+      "approaching": 115,
+      "heads": 5,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 1
+    },
+    {
+      "junction": "J17",
+      "profile": 3,
+      "stopped": 84,
+      "approaching": 85,
+      "heads": 5,
+      "exit_blocked_heads": 3,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J12",
+      "profile": 2,
+      "stopped": 49,
+      "approaching": 49,
+      "heads": 2,
+      "exit_blocked_heads": 1,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J16",
+      "profile": 2,
+      "stopped": 45,
+      "approaching": 46,
+      "heads": 3,
+      "exit_blocked_heads": 1,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J08",
+      "profile": 3,
+      "stopped": 28,
+      "approaching": 45,
+      "heads": 3,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J24",
+      "profile": 1,
+      "stopped": 25,
+      "approaching": 25,
+      "heads": 1,
+      "exit_blocked_heads": 1,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J11",
+      "profile": 3,
+      "stopped": 24,
+      "approaching": 25,
+      "heads": 1,
+      "exit_blocked_heads": 1,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J07",
+      "profile": 2,
+      "stopped": 12,
+      "approaching": 70,
+      "heads": 2,
+      "exit_blocked_heads": 1,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J10",
+      "profile": 2,
+      "stopped": 1,
+      "approaching": 2,
+      "heads": 1,
+      "exit_blocked_heads": 1,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J01",
+      "profile": 1,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J02",
+      "profile": 2,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J03",
+      "profile": 1,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J04",
+      "profile": 1,
+      "stopped": 0,
+      "approaching": 1,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J05",
+      "profile": 2,
+      "stopped": 0,
+      "approaching": 1,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J06",
+      "profile": 1,
+      "stopped": 0,
+      "approaching": 1,
+      "heads": 1,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J09",
+      "profile": 2,
+      "stopped": 0,
+      "approaching": 2,
+      "heads": 2,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J13",
+      "profile": 2,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J14",
+      "profile": 3,
+      "stopped": 0,
+      "approaching": 1,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J15",
+      "profile": 2,
+      "stopped": 0,
+      "approaching": 1,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J19",
+      "profile": 1,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J20",
+      "profile": 2,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J21",
+      "profile": 1,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J22",
+      "profile": 1,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    },
+    {
+      "junction": "J23",
+      "profile": 2,
+      "stopped": 0,
+      "approaching": 0,
+      "heads": 0,
+      "exit_blocked_heads": 0,
+      "unaligned_heads": 0
+    }
+  ],
+  "head_reasons": [
+    {
+      "profile": "1",
+      "action": "ENTER",
+      "reason": "same_path_safe_following_lease",
+      "count": 1
+    },
+    {
+      "profile": "2",
+      "action": "GUIDE",
+      "reason": "pace_to_advance_appointment; physical_gate_retained",
+      "count": 12
+    },
+    {
+      "profile": "3",
+      "action": "GUIDE",
+      "reason": "pace_to_advance_appointment; physical_gate_retained",
+      "count": 7
+    },
+    {
+      "profile": "3",
+      "action": "ENTER",
+      "reason": "same_path_safe_following_lease",
+      "count": 1
+    },
+    {
+      "profile": "2",
+      "action": "ENTER",
+      "reason": "same_path_safe_following_lease",
+      "count": 2
+    },
+    {
+      "profile": "3",
+      "action": "HOLD",
+      "reason": "lateral_clearance",
+      "count": 1
+    },
+    {
+      "profile": "2",
+      "action": "CHANGE_LANE",
+      "reason": "align_with_reserved_movement",
+      "count": 1
+    },
+    {
+      "profile": "1",
+      "action": "GUIDE",
+      "reason": "pace_to_advance_appointment; physical_gate_retained",
+      "count": 1
+    }
+  ]
+}

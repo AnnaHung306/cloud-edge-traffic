@@ -1,0 +1,37 @@
+services:
+  control:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.control
+    ports:
+      - "127.0.0.1:8300:8000"
+    environment:
+      PORT: "8000"
+      DATABASE_PATH: /data/cloud.db
+      CLOUD_API_KEY: ${CLOUD_API_KEY:?Set CLOUD_API_KEY}
+      WORKER_API_KEY: ${WORKER_API_KEY:?Set WORKER_API_KEY}
+      EMERGENCY_SECRET: ${EMERGENCY_SECRET:?Set EMERGENCY_SECRET}
+      PLANNING_BACKEND: worker
+    volumes:
+      - research-control:/data
+    cpus: 1
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
+  worker:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.worker
+    environment:
+      CONTROL_URL: http://control:8000
+      WORKER_API_KEY: ${WORKER_API_KEY:?Set WORKER_API_KEY}
+    cpus: ${WORKER_CPUS:-1}
+    mem_limit: 256m
+    depends_on:
+      control:
+        condition: service_healthy
+volumes:
+  research-control:

@@ -1,0 +1,7 @@
+{
+  "run_id": "20261208-222711-reservation-219000",
+  "vehicle_id": "v000245",
+  "cause": "Taper-style forward staging removed the intermediate 65m stop before lateral admission; unaligned vehicle crept toward junction",
+  "fix": "Retain approach merge_stage stop until actual safe lane change; assert every unaligned nonmoving car owns a holding stop",
+  "native_regression": "test_second_lane_change_keeps_65m_stop_until_real_gap_opens"
+}

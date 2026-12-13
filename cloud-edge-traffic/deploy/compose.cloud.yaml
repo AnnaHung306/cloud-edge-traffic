@@ -1,0 +1,52 @@
+services:
+  gateway:
+    image: caddy:2@sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      TRAFFIC_CLOUD_HOST: ${TRAFFIC_CLOUD_HOST:?Set public DNS hostname}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - gateway-data:/data
+      - gateway-config:/config
+    cpus: 0.5
+    mem_limit: 256m
+    depends_on:
+      - control
+  control:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.control
+    environment:
+      PORT: "8000"
+      DATABASE_PATH: /data/cloud.db
+      CLOUD_API_KEY: ${CLOUD_API_KEY:?Set CLOUD_API_KEY}
+      WORKER_API_KEY: ${WORKER_API_KEY:?Set WORKER_API_KEY}
+      EMERGENCY_SECRET: ${EMERGENCY_SECRET:?Set EMERGENCY_SECRET}
+      PLANNING_BACKEND: worker
+    volumes:
+      - cloud-state:/data
+    cpus: ${CONTROL_CPUS:-1}
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 2s
+      retries: 12
+  worker:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.worker
+    environment:
+      CONTROL_URL: http://control:8000
+      WORKER_API_KEY: ${WORKER_API_KEY:?Set WORKER_API_KEY}
+    cpus: ${WORKER_CPUS:-1}
+    mem_limit: 256m
+    depends_on:
+      control:
+        condition: service_healthy
+volumes:
+  cloud-state:
+  gateway-data:
+  gateway-config:

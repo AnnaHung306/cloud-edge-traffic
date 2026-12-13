@@ -1,0 +1,1229 @@
+{
+  "status": "passed",
+  "source_hash": "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c",
+  "source_hashes": [
+    "c6d291d8e751806b016272d1b922cd6666bf36fefd9b979a45ff6f333b44a12c"
+  ],
+  "calculation_fingerprint": "b986dce399c9aac699d8b08bb0a514bf28cc5fbeb598fb04c7170a7eeb87d247",
+  "transport_amendment": "v1 payload failure preserved; all v5 formal runs use the corrected16MB ingress, entry buffer, body-sweep admission and current/target-corridor braking",
+  "runs": [
+    {
+      "run_id": "20261207-172724-fixed-850500",
+      "native_version": "1.29.0",
+      "mode": "fixed",
+      "completed": 469,
+      "unfinished": 11,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 22229,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 27.173700014827773,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 22229,
+        "raw_payload_sequence_sha256": "0db9428f793d69c5d25dab520e8513b5c63850b92fb00dc0cdd5ccc73569b3ab",
+        "normalized_decision_states_sha256": "c74995e42b007f511c198d8f09b22ff7176d16e9d474c50aff5955f815f670c9",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "39806b9ac104cb36f301aca7c5fea7722da756be746db59fb9fadf71a9cc6920",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-173147-local-263100",
+      "native_version": "1.29.0",
+      "mode": "local",
+      "completed": 480,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 8528,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 38.05839997949079,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 8528,
+        "raw_payload_sequence_sha256": "90568e19bf87f2326707bd88f7eb0397b91718685e855798cf63bcb88fa6c829",
+        "normalized_decision_states_sha256": "4a674a470086aee5f803987829837b4d6cdcd97844ce58e797cce79f61508322",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "d97444a2ccd85ff3a1a1320103bf362fb6cb23c32b11ca924bf4b308ee9bf410",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 247,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-173314-reservation-964500",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 475,
+      "unfinished": 5,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 21668,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 28.919799980940297,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 21668,
+        "raw_payload_sequence_sha256": "15a3d504184d1a81f55dee71148c40c66ea7345992c49535e2c2f1f92801a2ac",
+        "normalized_decision_states_sha256": "818a1beba80044bd18294936881fd3913b8ee37d9ea896895c7187b3538ae487",
+        "normalized_vehicle_commands_sha256": "e6def48e9c9042d8b106af265f87103eba2ad31d764267c666cdc8d0d305b489",
+        "normalized_full_snapshots_sha256": "140abeebc1fba01a1d8454b7d40641175c22210e4607dd543664831b15d7dcfe",
+        "saved_vehicle_commands": 56823,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-173807-local-969800",
+      "native_version": "1.29.0",
+      "mode": "local",
+      "completed": 480,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 8278,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 22.01070002047345,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 8278,
+        "raw_payload_sequence_sha256": "54145f34beb0ecec456b04f22e5dda31a0334dc8816cae5d2797b778fdb63045",
+        "normalized_decision_states_sha256": "f62fee0d7df2e3073ff28d7feb84205e32dfbf810788495f698df9b3f6ae05ca",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "515b78f8b94ed7efdd741df47561b81f5b1bf8369b8b903701b8bbeea40c7f59",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 238,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-173933-reservation-800",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 476,
+      "unfinished": 4,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 21735,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 27.639900014037266,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 21735,
+        "raw_payload_sequence_sha256": "5e5371c68116a2e71f1fa0bc7b930fd0e49a55e09438062ef20ea484795752e1",
+        "normalized_decision_states_sha256": "ed6332972e03efc40f554c0e90ead7e02a24bf4bacef9cc6be9a49def1e79bfc",
+        "normalized_vehicle_commands_sha256": "e8e66139b31ce28d0046d76c5ef3476e69375661cee9a31a907e1371c78badb6",
+        "normalized_full_snapshots_sha256": "89e9a377cf3b7682d3e82a9823eed9d86f1473e6f570ce43ab679a7538e5eba8",
+        "saved_vehicle_commands": 55424,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-174405-fixed-211200",
+      "native_version": "1.29.0",
+      "mode": "fixed",
+      "completed": 454,
+      "unfinished": 26,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 22459,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 38.75539998989552,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 22459,
+        "raw_payload_sequence_sha256": "2b761c7d8a866b23c8d2d1bacf519bc3b3e68448fa9826376705f3b38532cb96",
+        "normalized_decision_states_sha256": "743ac4d00fd99aaec007cc21c497f9b0b9b5dab9b512aae27f7c442ac66c0ffd",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "86ce6fc82d125a6dea78d7c6936d571192fa41117796ae06d4be7db50aae2fb0",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-174826-reservation-23200",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 473,
+      "unfinished": 7,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 22186,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 64.98329999158159,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 22186,
+        "raw_payload_sequence_sha256": "dd0cd13b2449c463982071c28bd096ae113b36266887dee804ffb90b93a589f2",
+        "normalized_decision_states_sha256": "40c9c444faedc5f91aaf5e4d00d11239ff9e60f812acd635a2b955debe1375e7",
+        "normalized_vehicle_commands_sha256": "58c6ad90cf95593fe42ebd8c9d24565cd17c646f332f3ad33b350792093c488b",
+        "normalized_full_snapshots_sha256": "811f41887ce023a8ec37b795575e9a4c3244aaa76b367f5110a88044d5e7635d",
+        "saved_vehicle_commands": 57218,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-175255-fixed-503700",
+      "native_version": "1.29.0",
+      "mode": "fixed",
+      "completed": 446,
+      "unfinished": 34,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 25584,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 23.380099999485537,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 25584,
+        "raw_payload_sequence_sha256": "bec4b63be2b26c445e147700a3e3a9900adb07d6389820eba4dee22a13059e04",
+        "normalized_decision_states_sha256": "bcd8d4a78365dd2ba4cfaba4e9cfaec9250dfb91153d00a9fa8bef30ff5a6f88",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "d08cddf80d2d4e47f8c338ecfa132387a7fdad757e957921a8e6cc7a4174f5f3",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-175739-local-847500",
+      "native_version": "1.29.0",
+      "mode": "local",
+      "completed": 480,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 8213,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 46.094900026218966,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 8213,
+        "raw_payload_sequence_sha256": "dd122bfc064a24171e91e8ad0df33bd6b2bf4524979f501eedc573d33eac75b8",
+        "normalized_decision_states_sha256": "0ebf547c569089c1d1d7d3f80d6736f7ac20a6ecc7fadd74c31f17cab10bdefb",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "0d6df1bb43fec502a679f1d778ed72eb8405bc0f23103b20701e232c8e02fc06",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 238,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-175906-reservation-44800",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 8493,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 23.157800023909658,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 8493,
+        "raw_payload_sequence_sha256": "cfe1782d02285357ace0ec93b7c8eebd15ca1766f0ee063ac6cbd177401a5ae7",
+        "normalized_decision_states_sha256": "bdce6ba60d5f1182ea15237e0b552c2d9f24e1311bcb5a0c2974068e4f35da73",
+        "normalized_vehicle_commands_sha256": "c72a2e9852ff5adab8e7002734e51ee5098125045e747fd2d0b4db015bd9a5c3",
+        "normalized_full_snapshots_sha256": "e0cbbfc9006829ea3bc6d5ba00cb2e697d2dffdc1516b92d5a05e48e9b57b1bd",
+        "saved_vehicle_commands": 5869,
+        "full_snapshots": 260,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180006-reservation-112800",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 10332,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 27.487099985592067,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 10332,
+        "raw_payload_sequence_sha256": "2b87a9734b649397b4583c15422cbb196a53b9bacedb15fae144542ed7b19ba2",
+        "normalized_decision_states_sha256": "e237108fd3f565da44a00f8a10d5a7e7a2b94ab61519f4f566f1a204607fb34a",
+        "normalized_vehicle_commands_sha256": "875c41951045447b914134b74768d0b70192eea33f8789ebad5ad7163199fb0f",
+        "normalized_full_snapshots_sha256": "dede34f6e662b756fdb90acd9a5c6f32c9a612604ba13de134b6b57231a78bd5",
+        "saved_vehicle_commands": 5870,
+        "full_snapshots": 260,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180112-reservation-940500",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 10744,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 24.174699996365234,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 10744,
+        "raw_payload_sequence_sha256": "80e140066ce7802e6f67ac6311e0adbe1daa27255e3c34ee8e2b93466c12dd57",
+        "normalized_decision_states_sha256": "b827214459645158ed9e58198cf0ff0d7a25625006841f9ca438670cd8d99dcb",
+        "normalized_vehicle_commands_sha256": "1646cc960a920b226555ee8c9d4b5c36f62ea4d9ca39e415c83505e9012eba6d",
+        "normalized_full_snapshots_sha256": "1fc6749ae38ace0bfa69ab3c38b16089e70cb39417db7777e8d032e8d9d16095",
+        "saved_vehicle_commands": 5238,
+        "full_snapshots": 270,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180215-reservation-39200",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 9393,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 19.436500006122515,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 9393,
+        "raw_payload_sequence_sha256": "e38671be8124fbd7196a3156c132fda104733b887578340b56b29b265c6c06c6",
+        "normalized_decision_states_sha256": "0ee1df410d64dd65088358eb4e07d6f96d0be8b2f13d41b0995fae90f438cfa1",
+        "normalized_vehicle_commands_sha256": "44883d9e9a727a541b6c14fe478f279baaa26aede3ba021e062bd498387173f4",
+        "normalized_full_snapshots_sha256": "0d5d7d11eaade9cc922732be1586eb36a639c966e98388cacb01744df3cf3149",
+        "saved_vehicle_commands": 5245,
+        "full_snapshots": 271,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180322-reservation-46300",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 9468,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 25.164499995298684,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 9468,
+        "raw_payload_sequence_sha256": "0e7b7187b231a1d4964877ea866fa8241b94c49e07c35cb9c23a7ed06577d76c",
+        "normalized_decision_states_sha256": "664df49dd1adc2e922b0a0c46824ed97da04ec5da30708048ee7ff9b90d60241",
+        "normalized_vehicle_commands_sha256": "05aa6120a6939e1dcdf75397f421d43324aadedfc64251cf46c65c48b60b9769",
+        "normalized_full_snapshots_sha256": "7451af016e50f112410601b47ed5a7d7c1c7f69405c4c0feb7f58d30d37c2f76",
+        "saved_vehicle_commands": 5803,
+        "full_snapshots": 272,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180427-reservation-192800",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 10540,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 24.600100005045533,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 10540,
+        "raw_payload_sequence_sha256": "5b4210156b920c42a8b884ba342f18d194991ab959b087922b5597a7a6e0d85b",
+        "normalized_decision_states_sha256": "13df1f5f5ecae2b9addea9b776fefd0f5425e920259f1ad1ad452424815c016b",
+        "normalized_vehicle_commands_sha256": "2d4845fc3a41858c005b6503d9bd481f80acd12cfe4078b6aac6eba73500f99d",
+        "normalized_full_snapshots_sha256": "ae202cf079f52b685a62fdfc13ae21d9e30c95f172d55be77ce46cd0de609552",
+        "saved_vehicle_commands": 5796,
+        "full_snapshots": 265,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180652-fixed-678700",
+      "native_version": "1.29.0",
+      "mode": "fixed",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 10879,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 33.521900011692196,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 10879,
+        "raw_payload_sequence_sha256": "1b4a55da3d61869fa82e2d71bd6d88d8444616b71fc295b110ba57f1ec3683c0",
+        "normalized_decision_states_sha256": "7d00881da6bfc71198e0a5b248e4ee10ab2729db37df89adb70ad34de6e1bf7d",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "66562f3debe8ca6ac75c537c0340f6e7f4636fb55fedd87fb845c4a74c8b2a5c",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 335,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180818-local-118600",
+      "native_version": "1.29.0",
+      "mode": "local",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 6623,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 30.277699988801032,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 6623,
+        "raw_payload_sequence_sha256": "54ab0c4bd69e6fc9dc60aacc28a07170ff7e13e70e2bfd255133a61b7bea1f03",
+        "normalized_decision_states_sha256": "dbf999fa9edfe3ad856a6d67907173fa7b143a9090f29109d0da75d2bbe809e3",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "79061bf8f4ff7bb7256573ff7d0b30a7fc3d150aeb141783d2060de29531e136",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 233,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-180914-reservation-503200",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 200,
+      "unfinished": 40,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 27207,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 30.081400007475168,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 27207,
+        "raw_payload_sequence_sha256": "9556f1a3ec52db793dc38449bbf5774720431569e3698ecdb02fea9c4c93cca4",
+        "normalized_decision_states_sha256": "05c77f31e517d94e5a0b8f3bf436fcb6fb53e11fe069afe826a1653d51e2d257",
+        "normalized_vehicle_commands_sha256": "3477551495c89d1818e404c86493187755634eeda7cb4cad13bec4d9eb45e88b",
+        "normalized_full_snapshots_sha256": "1cff464449e38dcc6000330101663fc15fde3bdd4e490e09abbeee21595416f5",
+        "saved_vehicle_commands": 90711,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-181633-reservation-939200",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 205,
+      "unfinished": 259,
+      "not_inserted": 256,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 28138,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 72.99960000091232,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 28138,
+        "raw_payload_sequence_sha256": "475dc1578cd9db9848f2d8218b87055dcb7a3a105677778bf1199b95c34e56f3",
+        "normalized_decision_states_sha256": "081e57fbedce04b65b4d7728ee899ba99adfe739eb2022166eb762f37aedff7e",
+        "normalized_vehicle_commands_sha256": "b480f273683cbd3f9d02b57c78d8f68fc06ad546b462a986f7ede72397e1d14a",
+        "normalized_full_snapshots_sha256": "366e4b58b2509d640bcc14ed02f76c2bc215ca221bdbf37e8203bd91f693f42f",
+        "saved_vehicle_commands": 195507,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-183206-reservation-986500",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 208,
+      "unfinished": 343,
+      "not_inserted": 889,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 28154,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 53.7684999871999,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 28154,
+        "raw_payload_sequence_sha256": "11d536a58bf21362b9077fd1aff4cb53b691cb81b2c07ed4b64aef1227f1bfff",
+        "normalized_decision_states_sha256": "f74cb09790205a98bea5b38992e3a1f884bfa62fc69e1db7d05381d8a875f4bd",
+        "normalized_vehicle_commands_sha256": "50b9e940d158ce808ea3480dbbc4a92048d74f1b67215fb416dd0ad73431f34e",
+        "normalized_full_snapshots_sha256": "1f9b1348e4b880d5b75928454e37d678ce14310b7d7e85c8fad413502796971a",
+        "saved_vehicle_commands": 278039,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-165659-fixed-870400",
+      "native_version": "1.29.0",
+      "mode": "fixed",
+      "completed": 310,
+      "unfinished": 269,
+      "not_inserted": 861,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 26920,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 62.865299987606704,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 26920,
+        "raw_payload_sequence_sha256": "5611db809a079706f01b1170e43fb8e82573e891a563ed27066134a417d274ab",
+        "normalized_decision_states_sha256": "b08c41aa43a96ab2a873c1e7847e5fa13dd9471bdbf8b5d2921cc51372c8cae2",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "c61ff60b6e9e5508de40713a63a5af58607a98f3245fe3ede669ef300f915436",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-164027-local-147600",
+      "native_version": "1.29.0",
+      "mode": "local",
+      "completed": 314,
+      "unfinished": 228,
+      "not_inserted": 898,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 22658,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 76.55960001284257,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 22658,
+        "raw_payload_sequence_sha256": "df049e138bad3096abaa374b4c3c1cccc35c5681904ecc2061f92a30c69edf70",
+        "normalized_decision_states_sha256": "470b70114e9a1a2b6abbc7cbabe187330da8ca528b64f9c4b9b514a2a8f75c99",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "2bbe804b995c17b0e3a2297de2d863c8dbc2b1cc1039d1df5490223236e4d646",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-185402-fixed-983900",
+      "native_version": "1.29.0",
+      "mode": "fixed",
+      "completed": 469,
+      "unfinished": 11,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 22229,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8000/control/batch"
+        ],
+        "max_response_ms": 67.39720000769012,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 22229,
+        "raw_payload_sequence_sha256": "0db9428f793d69c5d25dab520e8513b5c63850b92fb00dc0cdd5ccc73569b3ab",
+        "normalized_decision_states_sha256": "c74995e42b007f511c198d8f09b22ff7176d16e9d474c50aff5955f815f670c9",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "39806b9ac104cb36f301aca7c5fea7722da756be746db59fb9fadf71a9cc6920",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-190229-local-300900",
+      "native_version": "1.29.0",
+      "mode": "local",
+      "completed": 480,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 8528,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8000/control/batch"
+        ],
+        "max_response_ms": 76.87580000492744,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 8528,
+        "raw_payload_sequence_sha256": "90568e19bf87f2326707bd88f7eb0397b91718685e855798cf63bcb88fa6c829",
+        "normalized_decision_states_sha256": "4a674a470086aee5f803987829837b4d6cdcd97844ce58e797cce79f61508322",
+        "normalized_vehicle_commands_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "normalized_full_snapshots_sha256": "d97444a2ccd85ff3a1a1320103bf362fb6cb23c32b11ca924bf4b308ee9bf410",
+        "saved_vehicle_commands": 0,
+        "full_snapshots": 247,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-190416-reservation-993500",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 475,
+      "unfinished": 5,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 21668,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8000/control/batch"
+        ],
+        "max_response_ms": 36.29809999256395,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 21668,
+        "raw_payload_sequence_sha256": "a977d8bbb3a6cf5315b57b1ac093f1cfd251a4b976239ba80bc434dbc811de66",
+        "normalized_decision_states_sha256": "818a1beba80044bd18294936881fd3913b8ee37d9ea896895c7187b3538ae487",
+        "normalized_vehicle_commands_sha256": "e6def48e9c9042d8b106af265f87103eba2ad31d764267c666cdc8d0d305b489",
+        "normalized_full_snapshots_sha256": "140abeebc1fba01a1d8454b7d40641175c22210e4607dd543664831b15d7dcfe",
+        "saved_vehicle_commands": 56823,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-191001-reservation-519900",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 475,
+      "unfinished": 5,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 21668,
+      "actual_cloud_cpu_platform": "posix",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8300/control/batch"
+        ],
+        "max_response_ms": 157.84120000898838,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 21668,
+        "raw_payload_sequence_sha256": "4277654f22eb558ad5a617d0c0aea003c3e3038a995e4193d6c837e4f6793cea",
+        "normalized_decision_states_sha256": "818a1beba80044bd18294936881fd3913b8ee37d9ea896895c7187b3538ae487",
+        "normalized_vehicle_commands_sha256": "e6def48e9c9042d8b106af265f87103eba2ad31d764267c666cdc8d0d305b489",
+        "normalized_full_snapshots_sha256": "140abeebc1fba01a1d8454b7d40641175c22210e4607dd543664831b15d7dcfe",
+        "saved_vehicle_commands": 56823,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true,
+      "worker_plan": {
+        "run_id": "20261207-191001-reservation-519900",
+        "endpoint": "http://127.0.0.1:8300/compute/job",
+        "job_id": "city-plan:20261207-191001-reservation-519900",
+        "status": "completed",
+        "worker_id": "07f6c038af64:1",
+        "metrics": {
+          "compute_seconds": 0.010530120998737402,
+          "cpu_seconds": 0.010423237000011909,
+          "peak_rss_mb": 28.1015625,
+          "cpu_quota_vcpu": 1.0,
+          "platform": "linux-container",
+          "worker_id": "07f6c038af64:1"
+        },
+        "created": 1796641802.0426564,
+        "started": 1796641802.0962343,
+        "finished": 1796641802.161268,
+        "job_elapsed_seconds": 0.11861157417297363,
+        "input_digest": "2a1fa9dca4314a63611202b3f444e700ea9c0059513a33a160cf0cff066f7807",
+        "initial_plan_sha256": "c9e9944f455d2ebbfcf538aae3bde5d1d0370515a73b58a5729ffaa70ed3338d",
+        "native_route_map_sha256": "84dcb339b48400ddd86fd18daab3904db27b58f42902901fabb4ce96b9221e9d",
+        "native_routes_verified": 480,
+        "worker_output_equals_native_input": true,
+        "scope": "Initial route allocation only; continuing city updates and simulation-loop CPU are measured separately"
+      }
+    },
+    {
+      "run_id": "20261207-191609-reservation-195500",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 8493,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8000/control/batch"
+        ],
+        "max_response_ms": 13.258699997095391,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 8493,
+        "raw_payload_sequence_sha256": "2648f970a60289e26936b5d37671f9071ac48c41cc16688538a036aebef16201",
+        "normalized_decision_states_sha256": "bdce6ba60d5f1182ea15237e0b552c2d9f24e1311bcb5a0c2974068e4f35da73",
+        "normalized_vehicle_commands_sha256": "c72a2e9852ff5adab8e7002734e51ee5098125045e747fd2d0b4db015bd9a5c3",
+        "normalized_full_snapshots_sha256": "e0cbbfc9006829ea3bc6d5ba00cb2e697d2dffdc1516b92d5a05e48e9b57b1bd",
+        "saved_vehicle_commands": 5869,
+        "full_snapshots": 260,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-191716-reservation-337100",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 48,
+      "unfinished": 0,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 10332,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8000/control/batch"
+        ],
+        "max_response_ms": 16.570799984037876,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 10332,
+        "raw_payload_sequence_sha256": "8eef98f47b3027d74ec5492aba5c5735594a45d49deb573aeb2db1d18fae3c11",
+        "normalized_decision_states_sha256": "e237108fd3f565da44a00f8a10d5a7e7a2b94ab61519f4f566f1a204607fb34a",
+        "normalized_vehicle_commands_sha256": "875c41951045447b914134b74768d0b70192eea33f8789ebad5ad7163199fb0f",
+        "normalized_full_snapshots_sha256": "dede34f6e662b756fdb90acd9a5c6f32c9a612604ba13de134b6b57231a78bd5",
+        "saved_vehicle_commands": 5870,
+        "full_snapshots": 260,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-160424-reservation-415300",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 170,
+      "unfinished": 327,
+      "not_inserted": 943,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 21961,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 47.46199998771772,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 21961,
+        "raw_payload_sequence_sha256": "350fcb2616a45274f89462a345712f3e829cb651ecea63fdd2b0a35546534d16",
+        "normalized_decision_states_sha256": "2d0015ef02d18d239097680069a0cd651cf99ca9ac5edac7e574bbfee7e7e304",
+        "normalized_vehicle_commands_sha256": "f7a23ae89c15f61b389a012d94409a4d92c49d544ddd91974a958cf9b83043cd",
+        "normalized_full_snapshots_sha256": "45758576e2790951e67d958c2d5825d11cb1335a6c69f2394249d0c0eea92310",
+        "saved_vehicle_commands": 190807,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-162228-reservation-59900",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 170,
+      "unfinished": 288,
+      "not_inserted": 982,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 21961,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 46.50209998362698,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 21961,
+        "raw_payload_sequence_sha256": "5c2600c05fbb3a74333d4cde7d79812839a8c0eb190554b8b499c50698e83c66",
+        "normalized_decision_states_sha256": "cc8dbdb72647aca0aa0eba965eab970d674a1c97b4af8b7f00e1a458d42b149a",
+        "normalized_vehicle_commands_sha256": "54b1a88e37eaf459c17c9852e5e02caed298603b798b629af5d61a29889dfc0d",
+        "normalized_full_snapshots_sha256": "f5224b49dc27ab5bb5b750c6bf78164861a4333ed8363f5ebacad11570332e2b",
+        "saved_vehicle_commands": 198322,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-171830-reservation-310800",
+      "native_version": "1.29.0",
+      "mode": "reservation",
+      "completed": 701,
+      "unfinished": 19,
+      "not_inserted": 0,
+      "native_emissions_verified": true,
+      "full_step_stop_integral_verified": true,
+      "spillback_integral_verified": true,
+      "control_http_records": 25607,
+      "actual_cloud_cpu_platform": "nt",
+      "geometry_sha256": "dd0ffab0ffc0ebfd83bdfc1c5d24b303b2a30de2c604c0620d03ba9d902ab0a7",
+      "control_response_profile": {
+        "endpoints": [
+          "http://127.0.0.1:8201/batch",
+          "http://127.0.0.1:8202/batch",
+          "http://127.0.0.1:8203/batch",
+          "http://127.0.0.1:8204/batch"
+        ],
+        "max_response_ms": 52.892699983203784,
+        "responses_over_500ms": 0,
+        "nominal_control_period_ms": 500,
+        "response_count": 25607,
+        "raw_payload_sequence_sha256": "036fef30054f8a7b419ff7e4f50532564fce4601c6b22b1ae9f5787e59c4daa9",
+        "normalized_decision_states_sha256": "bef872a6eebd1535c5d611af8519315aa462eeb3a8e2cf1df84cc653ac79cb52",
+        "normalized_vehicle_commands_sha256": "97f450dbbff5ba36ab23be23b2e929e3bc3eca46cf18a1e2ad171f5fa9ceb03f",
+        "normalized_full_snapshots_sha256": "98cc491de012f25bd32c8df52b93ea85885e3c5a8e62a4849d6e299cb4d51087",
+        "saved_vehicle_commands": 120788,
+        "full_snapshots": 721,
+        "comparison_scope": "Only run_id is canonicalized. Per-step persisted decision states retain ENTER commands; commands.ndjson records all instruction changes and periodic refreshes; frames retain full decisions at5-second snapshots. Raw HTTP payload hashes are preserved separately."
+      },
+      "all_checks_passed": true,
+      "incident_actions": {
+        "timelines": {
+          "breakdown-001": [
+            {
+              "event": "breakdown_braking",
+              "time": 178.5
+            },
+            {
+              "event": "rescue_requested",
+              "time": 182.5
+            },
+            {
+              "event": "tow_dispatched",
+              "time": 185.5
+            },
+            {
+              "event": "tow_on_scene",
+              "time": 401.0
+            },
+            {
+              "event": "incident_cleared",
+              "time": 421.0
+            }
+          ],
+          "breakdown-002": [
+            {
+              "event": "breakdown_braking",
+              "time": 252.5
+            },
+            {
+              "event": "rescue_requested",
+              "time": 256.5
+            },
+            {
+              "event": "tow_dispatched",
+              "time": 256.5
+            },
+            {
+              "event": "tow_on_scene",
+              "time": 373.0
+            },
+            {
+              "event": "incident_cleared",
+              "time": 393.0
+            }
+          ],
+          "breakdown-003": [
+            {
+              "event": "breakdown_braking",
+              "time": 282.5
+            },
+            {
+              "event": "rescue_requested",
+              "time": 286.5
+            },
+            {
+              "event": "tow_dispatched",
+              "time": 286.5
+            },
+            {
+              "event": "tow_on_scene",
+              "time": 927.0
+            },
+            {
+              "event": "incident_cleared",
+              "time": 947.0
+            }
+          ]
+        },
+        "completed_merges": {
+          "breakdown-002": 3,
+          "breakdown-003": 2
+        },
+        "incident_reroutes": {
+          "breakdown-002": 1,
+          "breakdown-003": 1,
+          "breakdown-001": 1
+        },
+        "regional_holds": {},
+        "remaining": 0,
+        "access_modes": {
+          "park_and_walk": 1,
+          "direct_stop": 2
+        },
+        "crew_walk_is_timing_model": true
+      }
+    }
+  ],
+  "placement": [
+    {
+      "run_id": "20261207-185402-fixed-983900",
+      "reference": "20261207-172724-fixed-850500",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": true,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-190229-local-300900",
+      "reference": "20261207-173147-local-263100",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": true,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-190416-reservation-993500",
+      "reference": "20261207-173314-reservation-964500",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-191001-reservation-519900",
+      "reference": "20261207-173314-reservation-964500",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-191609-reservation-195500",
+      "reference": "20261207-175906-reservation-44800",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    },
+    {
+      "run_id": "20261207-191716-reservation-337100",
+      "reference": "20261207-180006-reservation-112800",
+      "same_arrivals": true,
+      "same_decisions": true,
+      "same_decision_states": true,
+      "same_vehicle_command_stream": true,
+      "same_full_decision_snapshots": true,
+      "raw_payload_hashes_equal": false,
+      "cloud_failures": 0
+    }
+  ],
+  "remote_cloud_verified": false,
+  "total_requested_trips": 15600,
+  "total_completed_trips": 8890
+}

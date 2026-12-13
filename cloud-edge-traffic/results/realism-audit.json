@@ -1,0 +1,348 @@
+[
+  {
+    "run_id": "20261206-172302-cloud-136800",
+    "profiles": {
+      "J1": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 3
+      },
+      "J2": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 2
+      },
+      "J3": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 1
+      },
+      "J4": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 3
+      }
+    },
+    "movement_rules": 48,
+    "green_foes": 0,
+    "turns": {
+      "s": 513,
+      "r": 522,
+      "l": 362
+    },
+    "peak_queue_by_junction": {
+      "J1": 95,
+      "J2": 60,
+      "J3": 57,
+      "J4": 46
+    },
+    "merge_seconds": [
+      3.0,
+      3.0,
+      3.0,
+      4.0,
+      7.0
+    ],
+    "clearance_hold_steps": {
+      "J1": 21,
+      "J4": 25,
+      "J2": 17,
+      "J3": 6
+    },
+    "verified_clear_transitions": {
+      "J1": 72,
+      "J2": 80,
+      "J3": 74,
+      "J4": 88
+    },
+    "command_actions": {
+      "CROSS": 38059,
+      "HOLD": 109416,
+      "CHANGE_LANE": 7860
+    },
+    "events": {
+      "movement_entered": 1397,
+      "breakdown_braking": 1,
+      "merge_requested": 5,
+      "regional_notice_received": 4,
+      "detour_applied": 75,
+      "merge_completed": 5,
+      "rescue_requested": 1,
+      "tow_dispatched": 1,
+      "tow_on_scene": 1,
+      "incident_cleared": 1
+    },
+    "rescue_timeline": [
+      {
+        "time": 165.0,
+        "event": "rescue_requested"
+      },
+      {
+        "time": 165.0,
+        "event": "tow_dispatched"
+      },
+      {
+        "time": 290.0,
+        "event": "tow_on_scene"
+      },
+      {
+        "time": 310.0,
+        "event": "incident_cleared"
+      }
+    ],
+    "completed": 500,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 381,
+    "restart_examples": [
+      {
+        "vehicle_id": "v000342",
+        "time": 36.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000050",
+        "time": 40.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000162",
+        "time": 41.0,
+        "before": 0.01,
+        "after": 1.502,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000478",
+        "time": 45.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000259",
+        "time": 46.0,
+        "before": 0.0,
+        "after": 1.5,
+        "accel_limit": 1.8
+      }
+    ],
+    "acceleration_violations": 0,
+    "illegal_lane_entries": 0,
+    "collisions": 0,
+    "teleports": 0
+  },
+  {
+    "run_id": "20261206-172616-cloud-698800",
+    "profiles": {
+      "J1": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 3
+      },
+      "J2": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 2
+      },
+      "J3": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 1
+      },
+      "J4": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 3
+      }
+    },
+    "movement_rules": 48,
+    "green_foes": 0,
+    "turns": {
+      "r": 1126,
+      "s": 1035,
+      "l": 919
+    },
+    "peak_queue_by_junction": {
+      "J1": 170,
+      "J2": 123,
+      "J3": 99,
+      "J4": 101
+    },
+    "merge_seconds": [],
+    "clearance_hold_steps": {
+      "J1": 90,
+      "J4": 68,
+      "J2": 61,
+      "J3": 8
+    },
+    "verified_clear_transitions": {
+      "J2": 145,
+      "J4": 141,
+      "J1": 143,
+      "J3": 152
+    },
+    "command_actions": {
+      "CROSS": 139647,
+      "HOLD": 482681,
+      "CHANGE_LANE": 25715
+    },
+    "events": {
+      "movement_entered": 3080
+    },
+    "rescue_timeline": [],
+    "completed": 997,
+    "unfinished": 303,
+    "not_inserted": 200,
+    "peak_active": 653,
+    "restart_examples": [
+      {
+        "vehicle_id": "v000677",
+        "time": 35.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000463",
+        "time": 36.0,
+        "before": 0.002,
+        "after": 1.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000037",
+        "time": 40.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v001396",
+        "time": 41.0,
+        "before": 0.0,
+        "after": 1.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000794",
+        "time": 43.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      }
+    ],
+    "acceleration_violations": 0,
+    "illegal_lane_entries": 0,
+    "collisions": 0,
+    "teleports": 0
+  },
+  {
+    "run_id": "20261206-173228-cloud-495100",
+    "profiles": {
+      "J1": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 3
+      },
+      "J2": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 2
+      },
+      "J3": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 1
+      },
+      "J4": {
+        "incoming_arms": 4,
+        "outgoing_arms": 4,
+        "lanes_each_direction": 3
+      }
+    },
+    "movement_rules": 48,
+    "green_foes": 0,
+    "turns": {
+      "r": 216,
+      "s": 203,
+      "l": 176
+    },
+    "peak_queue_by_junction": {
+      "J1": 43,
+      "J2": 33,
+      "J3": 29,
+      "J4": 20
+    },
+    "merge_seconds": [],
+    "clearance_hold_steps": {
+      "J4": 16,
+      "J1": 10,
+      "J2": 7,
+      "J3": 2
+    },
+    "verified_clear_transitions": {
+      "J2": 38,
+      "J3": 42,
+      "J4": 41,
+      "J1": 36
+    },
+    "command_actions": {
+      "CROSS": 9925,
+      "HOLD": 28739
+    },
+    "events": {
+      "movement_entered": 595
+    },
+    "rescue_timeline": [],
+    "completed": 200,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 189,
+    "restart_examples": [
+      {
+        "vehicle_id": "v000176",
+        "time": 38.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000127",
+        "time": 45.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000054",
+        "time": 48.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000171",
+        "time": 49.0,
+        "before": 0.0,
+        "after": 1.5,
+        "accel_limit": 1.8
+      },
+      {
+        "vehicle_id": "v000028",
+        "time": 50.0,
+        "before": 0.0,
+        "after": 1.8,
+        "accel_limit": 1.8
+      }
+    ],
+    "acceleration_violations": 0,
+    "illegal_lane_entries": 0,
+    "collisions": 0,
+    "teleports": 0
+  }
+]

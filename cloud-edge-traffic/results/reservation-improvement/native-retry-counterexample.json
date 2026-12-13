@@ -1,0 +1,11 @@
+{
+  "source_hash": "4e7c91d3e448d66f15189aef498ac9fe67e9c4943557c896a4dc6f65172ccb55",
+  "test": "tests.test_native_tapers.NativeTaperTests.test_native_unstarted_command_waits_for_next_gap_before_edge_end",
+  "fault_injection": "Drop one actual changeLane command and add a native moving vehicle to close the initial gap; no position teleport or fake simulator.",
+  "observed": "7 of8 arrived; remaining vehicle reached disappearing lane end at0.001m, no active retry gate.",
+  "request_time_seconds": 67.5,
+  "request_distance_metres": 30.0,
+  "scope": "Isolated regression only, excluded from formal means.",
+  "corrected_source_hash": "63bd6ee5689ef28a5f33e8a07d1cb07748cb7c9981ad7beebe3aacf9a3665e76",
+  "corrected_test_result": "All8 arrived; retry and minimum3-second completion explicitly asserted; full107 tests passed."
+}

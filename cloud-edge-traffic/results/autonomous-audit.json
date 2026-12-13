@@ -1,0 +1,259 @@
+[
+  {
+    "run_id": "20261206-181940-reservation-845900",
+    "flow_case": "parallel_right",
+    "implementation_hash": "ae9e8862b0f85464d9a997e522db3649c260e46dabe84294a44c98282e3dfe91",
+    "zero_traffic_lights": true,
+    "profiles": {
+      "J1": 3,
+      "J2": 2,
+      "J3": 1,
+      "J4": 3
+    },
+    "completed": 6,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 6,
+    "max_concurrent_committed": {
+      "J1": 2,
+      "J2": 1
+    },
+    "max_concurrent_inside": {
+      "J1": 2,
+      "J2": 1
+    },
+    "physical_entry_count": 9,
+    "entry_target_absolute_error_p95_seconds": 0.0,
+    "entry_target_absolute_error_max_seconds": 0.0,
+    "motion_checks": 1374,
+    "physical_events": {
+      "physical_release": 9,
+      "reserved_entry": 9,
+      "physical_tail_cleared": 9
+    },
+    "fault_timeline": [],
+    "cloud_peers_max": 4,
+    "downstream_penalty_observed": false,
+    "decision_sources": {
+      "city-cloud-reservation": 478,
+      "idle-no-request": 994
+    },
+    "all_safety_checks_passed": true
+  },
+  {
+    "run_id": "20261206-181955-reservation-292600",
+    "flow_case": "crossing",
+    "implementation_hash": "ae9e8862b0f85464d9a997e522db3649c260e46dabe84294a44c98282e3dfe91",
+    "zero_traffic_lights": true,
+    "profiles": {
+      "J1": 3,
+      "J2": 2,
+      "J3": 1,
+      "J4": 3
+    },
+    "completed": 6,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 6,
+    "max_concurrent_committed": {
+      "J1": 1,
+      "J2": 1,
+      "J3": 1
+    },
+    "max_concurrent_inside": {
+      "J1": 1,
+      "J2": 1,
+      "J3": 1
+    },
+    "physical_entry_count": 12,
+    "entry_target_absolute_error_p95_seconds": 0.0,
+    "entry_target_absolute_error_max_seconds": 0.0,
+    "motion_checks": 2192,
+    "physical_events": {
+      "physical_release": 12,
+      "reserved_entry": 12,
+      "physical_tail_cleared": 12
+    },
+    "fault_timeline": [],
+    "cloud_peers_max": 4,
+    "downstream_penalty_observed": false,
+    "decision_sources": {
+      "city-cloud-reservation": 928,
+      "idle-no-request": 1096
+    },
+    "all_safety_checks_passed": true
+  },
+  {
+    "run_id": "20261206-182019-reservation-331400",
+    "flow_case": "mixed",
+    "implementation_hash": "ae9e8862b0f85464d9a997e522db3649c260e46dabe84294a44c98282e3dfe91",
+    "zero_traffic_lights": true,
+    "profiles": {
+      "J1": 3,
+      "J2": 2,
+      "J3": 1,
+      "J4": 3
+    },
+    "completed": 180,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 165,
+    "max_concurrent_committed": {
+      "J2": 2,
+      "J3": 2,
+      "J4": 3,
+      "J1": 3
+    },
+    "max_concurrent_inside": {
+      "J2": 2,
+      "J3": 2,
+      "J4": 3,
+      "J1": 3
+    },
+    "physical_entry_count": 537,
+    "entry_target_absolute_error_p95_seconds": 0.0,
+    "entry_target_absolute_error_max_seconds": 0.0,
+    "motion_checks": 16147,
+    "physical_events": {
+      "physical_release": 537,
+      "reserved_entry": 537,
+      "physical_tail_cleared": 537,
+      "breakdown_braking": 1,
+      "merge_requested": 7,
+      "regional_notice_received": 4,
+      "detour_applied": 17,
+      "merge_completed": 5,
+      "rescue_requested": 1,
+      "tow_dispatched": 1,
+      "tow_on_scene": 1,
+      "incident_cleared": 1
+    },
+    "fault_timeline": [
+      {
+        "time": 339.5,
+        "event": "rescue_requested"
+      },
+      {
+        "time": 339.5,
+        "event": "tow_dispatched"
+      },
+      {
+        "time": 440.5,
+        "event": "tow_on_scene"
+      },
+      {
+        "time": 460.5,
+        "event": "incident_cleared"
+      }
+    ],
+    "cloud_peers_max": 4,
+    "downstream_penalty_observed": true,
+    "decision_sources": {
+      "idle-no-request": 1817,
+      "city-cloud-reservation": 14119
+    },
+    "all_safety_checks_passed": true
+  },
+  {
+    "run_id": "20261206-182531-reservation-977000",
+    "flow_case": "mixed",
+    "implementation_hash": "ae9e8862b0f85464d9a997e522db3649c260e46dabe84294a44c98282e3dfe91",
+    "zero_traffic_lights": true,
+    "profiles": {
+      "J1": 3,
+      "J2": 2,
+      "J3": 1,
+      "J4": 3
+    },
+    "completed": 264,
+    "unfinished": 450,
+    "not_inserted": 286,
+    "peak_active": 473,
+    "max_concurrent_committed": {
+      "J1": 4,
+      "J2": 3,
+      "J4": 4,
+      "J3": 2
+    },
+    "max_concurrent_inside": {
+      "J1": 3,
+      "J4": 4,
+      "J2": 3,
+      "J3": 2
+    },
+    "physical_entry_count": 906,
+    "entry_target_absolute_error_p95_seconds": 0.0,
+    "entry_target_absolute_error_max_seconds": 0.0,
+    "motion_checks": 18105,
+    "physical_events": {
+      "physical_release": 908,
+      "reserved_entry": 906,
+      "physical_tail_cleared": 904
+    },
+    "fault_timeline": [],
+    "cloud_peers_max": 4,
+    "downstream_penalty_observed": true,
+    "decision_sources": {
+      "idle-no-request": 27,
+      "city-cloud-reservation": 19173
+    },
+    "all_safety_checks_passed": true
+  },
+  {
+    "run_id": "20261206-183543-reservation-373500",
+    "flow_case": "mixed",
+    "implementation_hash": "ae9e8862b0f85464d9a997e522db3649c260e46dabe84294a44c98282e3dfe91",
+    "zero_traffic_lights": true,
+    "profiles": {
+      "J1": 3,
+      "J2": 2,
+      "J3": 1,
+      "J4": 3
+    },
+    "completed": 80,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "peak_active": 79,
+    "max_concurrent_committed": {
+      "J3": 1,
+      "J2": 2,
+      "J1": 4,
+      "J4": 3
+    },
+    "max_concurrent_inside": {
+      "J3": 1,
+      "J2": 2,
+      "J1": 3,
+      "J4": 3
+    },
+    "physical_entry_count": 248,
+    "entry_target_absolute_error_p95_seconds": 0.0,
+    "entry_target_absolute_error_max_seconds": 0.0,
+    "motion_checks": 10628,
+    "physical_events": {
+      "physical_release": 248,
+      "reserved_entry": 248,
+      "physical_tail_cleared": 248,
+      "cloud_stopped": 1,
+      "cloud_restarted": 1
+    },
+    "fault_timeline": [
+      {
+        "time": 120.0,
+        "event": "cloud_stopped"
+      },
+      {
+        "time": 180.0,
+        "event": "cloud_restarted"
+      }
+    ],
+    "cloud_peers_max": 4,
+    "downstream_penalty_observed": true,
+    "decision_sources": {
+      "idle-no-request": 1101,
+      "city-cloud-reservation": 6507,
+      "edge-safe-degraded": 480
+    },
+    "all_safety_checks_passed": true
+  }
+]

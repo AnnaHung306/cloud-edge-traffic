@@ -1,0 +1,24 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "desktop": {
+    "replay": "20261206-162148-cloud-19600",
+    "selected_vehicle": "v000001 · 0 m/s",
+    "zoom_changed_canvas": true,
+    "saved_frames": 187,
+    "reduced_motion": true
+  },
+  "mobile": {
+    "width": 390,
+    "no_page_overflow": true,
+    "replay_visible": true,
+    "touch": true
+  },
+  "errors": [],
+  "form_experiment": {
+    "run_id": "20261206-162932-cloud-727000",
+    "request_status": 202,
+    "invalid_range_rejected": true,
+    "completed": true,
+    "refresh_and_readback": true
+  }
+}

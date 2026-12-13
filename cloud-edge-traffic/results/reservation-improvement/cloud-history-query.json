@@ -1,0 +1,63 @@
+{
+  "run_id": "20261208-075620-reservation-774300",
+  "before_seconds": 4.3208539000479504,
+  "stored_updates": 1665,
+  "history_sha256": "fe862847b6b7df6e0fddb7c6f7f8e556bc627a99e6aab95e9b74b09bee8fcc96",
+  "latest_junctions": 24,
+  "query_plan_before": [
+    [
+      3,
+      0,
+      216,
+      "SCAN events"
+    ]
+  ],
+  "database_bytes": 1800867840,
+  "status": "passed",
+  "after_seconds": 0.00387439999030903,
+  "query_plan_after": [
+    [
+      4,
+      0,
+      54,
+      "SEARCH events USING COVERING INDEX events_type_run_id (event_type=? AND <expr>=?)"
+    ]
+  ],
+  "history_after_sha256": "fe862847b6b7df6e0fddb7c6f7f8e556bc627a99e6aab95e9b74b09bee8fcc96",
+  "history_unchanged": true,
+  "migration": {
+    "migration": "001_city_history_index",
+    "events_preserved": 473786,
+    "seconds": 5.167232299980242,
+    "index": "events_type_run_id"
+  },
+  "traffic_source_hash_unchanged": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "proxy_timeout_seconds_unchanged": 2,
+  "post_migration_native_pairs": [
+    {
+      "before_run": "20261208-110826-reservation-501200",
+      "after_run": "20261208-111943-reservation-544000",
+      "matched_vehicles": 48,
+      "arrivals_sha256": "5953633938c2c736f95115a7ba091f7a9dc18dd4d56044f80bb3fe60da468203"
+    },
+    {
+      "before_run": "20261208-110857-reservation-174700",
+      "after_run": "20261208-112017-reservation-794600",
+      "matched_vehicles": 48,
+      "arrivals_sha256": "81ce128601b8e2368c504c3e94eec4d5f29091ed1b57a0aa365fd081d278e4b9"
+    },
+    {
+      "before_run": "20261208-110929-reservation-716300",
+      "after_run": "20261208-112054-reservation-160100",
+      "matched_vehicles": 48,
+      "arrivals_sha256": "c64d763b364b532f9bacbf0e4e0daee7b0ad2b1cee8777af21abe7b7da2d003f"
+    },
+    {
+      "before_run": "20261208-110959-local-543900",
+      "after_run": "20261208-112124-local-680400",
+      "matched_vehicles": 48,
+      "arrivals_sha256": "cf411052dc6edf882b9a7d8b968bafddffabb6a2d4269bc8bff3f7b198db6275"
+    }
+  ],
+  "native_demands_routes_and_arrivals_equal": true
+}

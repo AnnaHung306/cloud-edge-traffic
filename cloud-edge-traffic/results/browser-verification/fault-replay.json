@@ -1,0 +1,17 @@
+[
+  {
+    "simulation_time": 100,
+    "source": "city-cloud-pressure",
+    "run_id": "20261206-162148-cloud-19600"
+  },
+  {
+    "simulation_time": 150,
+    "source": "edge-safe-degraded",
+    "run_id": "20261206-162148-cloud-19600"
+  },
+  {
+    "simulation_time": 185,
+    "source": "city-cloud-pressure",
+    "run_id": "20261206-162148-cloud-19600"
+  }
+]

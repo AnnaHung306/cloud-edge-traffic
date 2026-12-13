@@ -1,0 +1,67 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "errors": [],
+  "screens": [
+    "large-junction.png",
+    "medium-junction.png",
+    "small-junction.png"
+  ],
+  "run_id": "20261206-172302-cloud-136800",
+  "refresh_readback": true,
+  "vehicle_selection": true,
+  "profiles": true,
+  "incident_stages": [
+    "cleared",
+    "dispatched",
+    "on_scene"
+  ],
+  "reduced_motion": true,
+  "mobile": {
+    "width": 390,
+    "touch": true,
+    "no_overflow": true
+  },
+  "label_readability_check": {
+    "zoom": 6,
+    "profiles": [
+      "J1",
+      "J2",
+      "J3"
+    ],
+    "errors": [],
+    "frontend_sha256": {
+      "web\\app.js": "bdc60b52199a0dc241f1caa5b576fb1cd7ba10fa5c7e0a7741b63c54c7fceb70",
+      "web\\index.html": "0984b97b7c1eea88ba81a6cf8dd124b142ce24e1f8e64c1ff291e5e31aef41e2",
+      "web\\map.js": "5a122e9cb60963d63d5444f00f3eb6aca1e440c60103bbd0d73883b932dac74c",
+      "web\\style.css": "aaeae4c336365007e39c8cf18dbe183865f06e80a11c1d349f8f320b753d6b64",
+      "web\\vendor\\glass-refraction.css": "751e19dba8496ac924d78cb8b2aabcb4416f23e45d4171378f973f9ca40b961f",
+      "web\\vendor\\glass-refraction.mjs": "0e7db25a1b14468b21cfa854bc276e94aa45656e76f0f032923e5afc6c34803b",
+      "web\\vendor\\LICENSE": "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4"
+    }
+  },
+  "final_readback": {
+    "selected_command": {
+      "command_id": "J1:300.0:v000218",
+      "vehicle_id": "v000218",
+      "next_edge": "J1_M12",
+      "intersection_id": "J1",
+      "issued_at": 300.0,
+      "valid_until": 302.0,
+      "action": "HOLD",
+      "reason": "red_or_clearance",
+      "target_lane": 2,
+      "allowed_lanes": [
+        2
+      ],
+      "turn": "l",
+      "speed_ceiling_mps": 9.798,
+      "accel_limit_mps2": 1.8,
+      "distance": 16.0,
+      "permission": "yield_stop"
+    },
+    "rescue_persisted": true,
+    "desktop_no_overflow": true,
+    "mobile_no_overflow": true,
+    "errors": []
+  }
+}

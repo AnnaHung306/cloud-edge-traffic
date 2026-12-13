@@ -1,0 +1,22 @@
+         2919412 function calls in 1.131 seconds
+
+   Ordered by: cumulative time
+   List reduced from 28 to 14 due to restriction <14>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.011    0.011    1.131    1.131 C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\services\cloud\city.py:72(update)
+     1195    0.366    0.000    1.091    0.001 C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\shared\city_routing.py:7(shortest)
+   294669    0.419    0.000    0.587    0.000 C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\services\cloud\city.py:86(travel)
+  1338034    0.164    0.000    0.164    0.000 {method 'get' of 'dict' objects}
+   166657    0.037    0.000    0.037    0.000 {built-in method _heapq.heappop}
+   165463    0.031    0.000    0.031    0.000 {built-in method builtins.sorted}
+   294669    0.029    0.000    0.029    0.000 {built-in method builtins.min}
+   294765    0.028    0.000    0.028    0.000 {built-in method builtins.max}
+   169720    0.026    0.000    0.026    0.000 {built-in method _heapq.heappush}
+     1532    0.003    0.000    0.025    0.000 {built-in method builtins.sum}
+   176719    0.012    0.000    0.012    0.000 C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\collections\__init__.py:613(__missing__)
+     5649    0.002    0.000    0.012    0.000 C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\services\cloud\city.py:107(<genexpr>)
+     5649    0.002    0.000    0.011    0.000 C:\Users\HP\OneDrive\附件\文件\ChatGPT\嵌入式\cloud-edge-traffic\services\cloud\city.py:134(<genexpr>)
+      766    0.001    0.000    0.001    0.000 {built-in method builtins.round}
+
+

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "source_hash": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "command": ".venv/Scripts/python.exe -B -m unittest discover -s tests -q",
+  "tests": 110,
+  "observed_elapsed_seconds": 18.169,
+  "observed_result": "OK",
+  "recorded_at_utc": "2026-12-08T02:41:50.533668+00:00",
+  "evidence_origin": "Full native/HTTP suite plus committed/local/regional/cooldown search-elimination regressions; v8 native retry safety tests retained."
+}

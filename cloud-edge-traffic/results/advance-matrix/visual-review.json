@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "source_hash": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+  "method": "Direct visual inspection of generated figures and normal Chrome screenshots",
+  "reviewed_sha256": {
+    "matrix-36.png": "e03cfa04f3752fc28327a1e06f31dddf7f3b5ede9839ea5bc3c42fe89ec7d7fb",
+    "all-demand.png": "8a579fae4a9bf4c601184d6fc98883bf1833edd1c12b39d3bc61684f0b0a81f8",
+    "browser/normal-form.png": "bb75268df1decc730b33b48f200fb16334a12195d47d096ee7a1e6c96370e350",
+    "browser/native-city.png": "96f6dd8c499dbb9084be1f7c32e6f63bac7e725b38a6dc9e4308eefc64d6aa88",
+    "browser/advance-command.png": "0c8742419a1669e67c6c72b07191445249c57585a519ad4d38eb72f8af0fc800",
+    "browser/advance-calendar.png": "5773ea4a8189a2719df783d3b148e4c84a138ab49927d789b963171042ed4828",
+    "browser/container-advance-command.png": "4c9cde0cd39669980a38cbacb913dd1fdc39cb77e7e4d52f418890e54eea8e63",
+    "browser/matrix-36.png": "7b94875afa100d5c342568fa6db70e6c80fe8486ad1bfd59dec8ca7e7f37084e",
+    "browser/matrix-surge.png": "ec2c418490208c641c9949db19412cb94dd42ab8ea18675a5024a08b954922e9",
+    "browser/native-commute-city.png": "da0458ed6ecb75696a9b54c22deafeb0cc39ade72fb1490773fc4fc61a2065f0",
+    "browser/native-commute-junction.png": "9edc7446f79542355f130a94979aecfde07d7c8c5278dcb3406a2e84d6e48645",
+    "browser/native-rescue.png": "49951472f559f01268de65a6b04f0610aba54bfb8658716facad70404aa13147"
+  },
+  "observations": [
+    "36 figure cells and all-demand counts are legible; unfinished demand is visible.",
+    "Small offpeak waiting values keep six decimal places; chart label bounds were corrected and inspected again.",
+    "Normal form fields, moving advance GUIDE command, 36-cell UI, native city, three-lane focus and rescue records were inspected."
+  ],
+  "user_acceptance": "pending user review"
+}

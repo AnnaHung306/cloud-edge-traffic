@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "runs": 18,
+  "methods": [
+    {
+      "method": "固定號誌",
+      "completed": 1440,
+      "requested": 1440,
+      "mean_seed_stop_seconds": 183.624,
+      "mean_seed_all_demand_elapsed_seconds": 395.42900000000003
+    },
+    {
+      "method": "需求感應",
+      "completed": 1440,
+      "requested": 1440,
+      "mean_seed_stop_seconds": 22.031666666666666,
+      "mean_seed_all_demand_elapsed_seconds": 215.69966666666667
+    },
+    {
+      "method": "舊逐車預約",
+      "completed": 1424,
+      "requested": 1440,
+      "mean_seed_stop_seconds": 179.50166666666667,
+      "mean_seed_all_demand_elapsed_seconds": 512.7226666666667
+    },
+    {
+      "method": "改善逐車預約",
+      "completed": 1440,
+      "requested": 1440,
+      "mean_seed_stop_seconds": 15.038,
+      "mean_seed_all_demand_elapsed_seconds": 209.31900000000002
+    }
+  ],
+  "source_hash": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+  "traffic_source_hashes": [
+    "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+    "63bd6ee5689ef28a5f33e8a07d1cb07748cb7c9981ad7beebe3aacf9a3665e76"
+  ],
+  "paired_arrivals_vs_actuated": {
+    "requested_pairs": 1440,
+    "earlier": 832,
+    "same": 35,
+    "later": 573,
+    "mean_seconds_saved": 6.3805555555555555,
+    "median_seconds_saved": 4.5,
+    "scope": "Same vehicle ID, OD and requested departure; all 1440 pairs completed in both methods. Positive means reservation arrived earlier. These are development-validation seeds."
+  },
+  "findings": [
+    "改善版平均物理停等較舊版下降91.6%；完成量與全部需求時間一起呈現。",
+    "改善版按實際下游空間放行；城市外等待以每0.5秒未插入需求積分，額外配額已取消。",
+    "錯車道隊首持續停等時採合法繞行，目的地保持相同，繞行時間完整計入。"
+  ],
+  "stop_reduction_percent": 91.62236190936017,
+  "stop_reduction_vs_actuated_percent": 31.743702246766013
+}

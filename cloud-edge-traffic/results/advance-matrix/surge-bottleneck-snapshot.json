@@ -1,0 +1,156 @@
+{
+  "scope": "Read-only classification of the real native frame; not a traffic replay or altered controller",
+  "run_id": "20261208-131208-reservation-804500",
+  "time": 2440.0,
+  "arrived": 555,
+  "active": 564,
+  "pending": 321,
+  "classification": {
+    "released": 7,
+    "upstream_approach": 223,
+    "behind_lane_head": 69,
+    "future_appointment": 8,
+    "lane_not_ready": 42,
+    "exit_no_space": 6
+  },
+  "near_heads": [
+    {
+      "junction": "J03",
+      "vehicle_id": "v000178",
+      "reason": "released",
+      "distance": 31.408
+    },
+    {
+      "junction": "J07",
+      "vehicle_id": "v000944",
+      "reason": "future_appointment",
+      "distance": 5.096
+    },
+    {
+      "junction": "J07",
+      "vehicle_id": "v000721",
+      "reason": "future_appointment",
+      "distance": 9.092
+    },
+    {
+      "junction": "J08",
+      "vehicle_id": "v001422",
+      "reason": "lane_not_ready",
+      "distance": 5.0
+    },
+    {
+      "junction": "J08",
+      "vehicle_id": "v000231",
+      "reason": "released",
+      "distance": 10.769
+    },
+    {
+      "junction": "J08",
+      "vehicle_id": "v001143",
+      "reason": "released",
+      "distance": 3.685
+    },
+    {
+      "junction": "J10",
+      "vehicle_id": "v000154",
+      "reason": "released",
+      "distance": 0.53
+    },
+    {
+      "junction": "J11",
+      "vehicle_id": "v000889",
+      "reason": "released",
+      "distance": 2.555
+    },
+    {
+      "junction": "J12",
+      "vehicle_id": "v000673",
+      "reason": "future_appointment",
+      "distance": 5.0
+    },
+    {
+      "junction": "J12",
+      "vehicle_id": "v001383",
+      "reason": "exit_no_space",
+      "distance": 5.0
+    },
+    {
+      "junction": "J13",
+      "vehicle_id": "v001432",
+      "reason": "released",
+      "distance": 6.981
+    },
+    {
+      "junction": "J15",
+      "vehicle_id": "v001114",
+      "reason": "released",
+      "distance": 17.357
+    },
+    {
+      "junction": "J16",
+      "vehicle_id": "v001354",
+      "reason": "exit_no_space",
+      "distance": 5.0
+    },
+    {
+      "junction": "J17",
+      "vehicle_id": "v000856",
+      "reason": "exit_no_space",
+      "distance": 5.0
+    },
+    {
+      "junction": "J17",
+      "vehicle_id": "v001144",
+      "reason": "future_appointment",
+      "distance": 5.0
+    },
+    {
+      "junction": "J17",
+      "vehicle_id": "v001116",
+      "reason": "exit_no_space",
+      "distance": 5.0
+    },
+    {
+      "junction": "J17",
+      "vehicle_id": "v000149",
+      "reason": "exit_no_space",
+      "distance": 5.0
+    },
+    {
+      "junction": "J18",
+      "vehicle_id": "v001193",
+      "reason": "future_appointment",
+      "distance": 5.0
+    },
+    {
+      "junction": "J18",
+      "vehicle_id": "v001069",
+      "reason": "future_appointment",
+      "distance": 5.0
+    },
+    {
+      "junction": "J18",
+      "vehicle_id": "v001237",
+      "reason": "future_appointment",
+      "distance": 5.0
+    },
+    {
+      "junction": "J18",
+      "vehicle_id": "v001109",
+      "reason": "lane_not_ready",
+      "distance": 5.0
+    },
+    {
+      "junction": "J18",
+      "vehicle_id": "v000023",
+      "reason": "future_appointment",
+      "distance": 5.0
+    },
+    {
+      "junction": "J24",
+      "vehicle_id": "v001357",
+      "reason": "exit_no_space",
+      "distance": 5.0
+    }
+  ]
+}

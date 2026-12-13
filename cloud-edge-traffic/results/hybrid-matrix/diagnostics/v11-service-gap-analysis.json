@@ -1,0 +1,175 @@
+{
+  "run_id": "20261209-130643-reservation-320700",
+  "source_hash": "ebb38a52ba95f3b3b40d75f0843c77a652a5fc6d6b0f415a5c7d006d09e82e71",
+  "sampling_seconds": 5,
+  "totals": {
+    "serving_sampled_junction_seconds": 5035,
+    "no_near_current_head_with_ready_competitor_seconds": 165
+  },
+  "examples": [
+    {
+      "time": 380.0,
+      "junction": "J16",
+      "adaptive": {
+        "strategy": "platoon",
+        "group": 1,
+        "pending_group": null,
+        "stage": "serving",
+        "selector": "demand-actuated",
+        "entry_radius_m": 10,
+        "queued": 10,
+        "oldest_wait_seconds": 51.0,
+        "switches": 1,
+        "minimum_service_seconds": 8.416,
+        "measured_clearance_seconds": 4.208
+      },
+      "competing_heads": [
+        {
+          "vehicle_id": "v000257",
+          "distance": 5.0,
+          "speed": 0.0
+        },
+        {
+          "vehicle_id": "v000284",
+          "distance": 5.0,
+          "speed": 0.0
+        }
+      ]
+    },
+    {
+      "time": 385.0,
+      "junction": "J16",
+      "adaptive": {
+        "strategy": "platoon",
+        "group": 1,
+        "pending_group": null,
+        "stage": "serving",
+        "selector": "demand-actuated",
+        "entry_radius_m": 10,
+        "queued": 10,
+        "oldest_wait_seconds": 56.0,
+        "switches": 1,
+        "minimum_service_seconds": 8.416,
+        "measured_clearance_seconds": 4.208
+      },
+      "competing_heads": [
+        {
+          "vehicle_id": "v000257",
+          "distance": 5.0,
+          "speed": 0.0
+        },
+        {
+          "vehicle_id": "v000284",
+          "distance": 5.0,
+          "speed": 0.0
+        }
+      ]
+    },
+    {
+      "time": 485.0,
+      "junction": "J16",
+      "adaptive": {
+        "strategy": "platoon",
+        "group": 0,
+        "pending_group": null,
+        "stage": "serving",
+        "selector": "demand-actuated",
+        "entry_radius_m": 10,
+        "queued": 18,
+        "oldest_wait_seconds": 12.5,
+        "switches": 1,
+        "minimum_service_seconds": 8.982,
+        "measured_clearance_seconds": 4.491
+      },
+      "competing_heads": [
+        {
+          "vehicle_id": "v000313",
+          "distance": 5.0,
+          "speed": 0.0
+        },
+        {
+          "vehicle_id": "v000480",
+          "distance": 14.919,
+          "speed": 5.0
+        }
+      ]
+    },
+    {
+      "time": 485.0,
+      "junction": "J17",
+      "adaptive": {
+        "strategy": "platoon",
+        "group": 0,
+        "pending_group": null,
+        "stage": "serving",
+        "selector": "demand-actuated",
+        "entry_radius_m": 10,
+        "queued": 9,
+        "oldest_wait_seconds": 0.0,
+        "switches": 1,
+        "minimum_service_seconds": 10.0,
+        "measured_clearance_seconds": 5.0
+      },
+      "competing_heads": [
+        {
+          "vehicle_id": "v000141",
+          "distance": 5.0,
+          "speed": 0.8266339873188553
+        }
+      ]
+    },
+    {
+      "time": 560.0,
+      "junction": "J11",
+      "adaptive": {
+        "strategy": "platoon",
+        "group": 0,
+        "pending_group": null,
+        "stage": "serving",
+        "selector": "demand-actuated",
+        "entry_radius_m": 10,
+        "queued": 7,
+        "oldest_wait_seconds": 24.5,
+        "switches": 1,
+        "minimum_service_seconds": 12.147,
+        "measured_clearance_seconds": 6.074
+      },
+      "competing_heads": [
+        {
+          "vehicle_id": "v000258",
+          "distance": 5.0,
+          "speed": 0.0
+        },
+        {
+          "vehicle_id": "v000109",
+          "distance": 5.0,
+          "speed": 0.0
+        }
+      ]
+    },
+    {
+      "time": 570.0,
+      "junction": "J17",
+      "adaptive": {
+        "strategy": "platoon",
+        "group": 0,
+        "pending_group": null,
+        "stage": "serving",
+        "selector": "demand-actuated",
+        "entry_radius_m": 10,
+        "queued": 7,
+        "oldest_wait_seconds": 41.5,
+        "switches": 1,
+        "minimum_service_seconds": 9.01,
+        "measured_clearance_seconds": 4.505
+      },
+      "competing_heads": [
+        {
+          "vehicle_id": "v000393",
+          "distance": 5.0,
+          "speed": 0.0
+        }
+      ]
+    }
+  ]
+}

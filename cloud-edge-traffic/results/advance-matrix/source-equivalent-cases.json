@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case_id": "offpeak-reservation",
+      "run_id": "20261208-133444-reservation-585300",
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "case_id": "offpeak-local",
+      "run_id": "20261208-133531-local-819900",
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "case_id": "offpeak-fixed",
+      "run_id": "20261208-133618-fixed-286100",
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "case_id": "commute-reservation",
+      "run_id": "20261208-133732-reservation-757100",
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "case_id": "commute-local",
+      "run_id": "20261208-133908-local-392900",
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "case_id": "commute-fixed",
+      "run_id": "20261208-134030-fixed-675600",
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "case_id": "surge-reservation",
+      "run_id": "20261208-131208-reservation-804500",
+      "recorded_source": "b089884ec868a68bc59f1cb024ab77a113f7b52e066cec4201f354cb94c96dd5",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    },
+    {
+      "case_id": "surge-local",
+      "run_id": "20261208-164748-local-131500",
+      "recorded_source": "9818a08d8f73e2a734ddd7ac1c8c365f751abdb4888ea4cb3068dcafb7189dbc",
+      "equivalent_to": "3b7c1ced9902bb6e5a4e62afd5c45662f54caaf69d18f0bc31b013511d8def78",
+      "reason": "No incident items: changed rescue/diversion branches unreachable; blocked-edge inputs both empty."
+    }
+  ]
+}

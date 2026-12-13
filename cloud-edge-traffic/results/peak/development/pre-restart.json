@@ -1,0 +1,49 @@
+{
+  "study_status": "ready",
+  "completed": 19,
+  "running_cases": [],
+  "product_ports": [
+    {
+      "port": 8080,
+      "listening": false
+    },
+    {
+      "port": 8000,
+      "listening": false
+    },
+    {
+      "port": 8201,
+      "listening": false
+    },
+    {
+      "port": 8202,
+      "listening": false
+    },
+    {
+      "port": 8203,
+      "listening": false
+    },
+    {
+      "port": 8204,
+      "listening": false
+    }
+  ],
+  "failed_attempt": "20261207-125121-reservation-19800",
+  "container_jobs": {
+    "counts": {
+      "completed": 210
+    },
+    "workers": [
+      {
+        "worker_id": "5433c8e3c379:1",
+        "seen": 1796619436.8949943,
+        "metadata": {
+          "cpu_quota_vcpu": 1.0,
+          "platform": "linux-container",
+          "worker_id": "5433c8e3c379:1"
+        }
+      }
+    ],
+    "broker": "single-writer-sqlite-leases"
+  }
+}

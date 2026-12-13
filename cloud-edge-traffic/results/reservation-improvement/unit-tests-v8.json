@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "source_hash": "63bd6ee5689ef28a5f33e8a07d1cb07748cb7c9981ad7beebe3aacf9a3665e76",
+  "command": ".venv/Scripts/python.exe -B -m unittest discover -s tests -q",
+  "tests": 107,
+  "observed_elapsed_seconds": 17.26,
+  "observed_result": "OK",
+  "recorded_at_utc": "2026-12-07T16:10:13.657317+00:00",
+  "evidence_origin": "Full successful suite including a native initial queue, one deliberately unstarted command at30m and a real moving car closing the first gap; all8 then arrived after the fix."
+}

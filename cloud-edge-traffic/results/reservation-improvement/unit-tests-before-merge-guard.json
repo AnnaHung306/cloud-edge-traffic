@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "source_hash": "771318d27a1ed85cdb47246ea38aa5ca328c81b96cbd789edb6add0d0c4d8669",
+  "command": ".venv/Scripts/python.exe -B -m unittest discover -s tests -q",
+  "tests": 101,
+  "observed_elapsed_seconds": 12.602,
+  "observed_result": "OK",
+  "recorded_at_utc": "2026-12-07T13:59:20.731759+00:00",
+  "evidence_origin": "Recorded from successful tool execution, including two head-clock regressions reproduced before the fix, native parallel cars, geometry bounds, and native common-driver signals."
+}

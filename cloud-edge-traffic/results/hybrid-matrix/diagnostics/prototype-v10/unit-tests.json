@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "source_hash": "522669b48aee52698bb95931a6b31301a8be7ae6c75aaed16e4f6550f7cd23f2",
+  "tests": 159,
+  "command": "python -B -m unittest discover -s tests -q",
+  "log": "unit-tests.log"
+}

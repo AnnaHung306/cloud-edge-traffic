@@ -1,0 +1,140 @@
+{
+  "matrix_runs": 11,
+  "paired_seeds": [
+    42,
+    43,
+    44
+  ],
+  "identical_demand_verified": true,
+  "real_four_tls_verified": true,
+  "sumo_tripinfo_verified": true,
+  "fault_process_pid_change_verified": true,
+  "cloud_changed_physical_signals": {
+    "42": 1875,
+    "43": 1816,
+    "44": 2521
+  },
+  "rows": [
+    {
+      "run_id": "20261206-160322-fixed-582200",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 314,
+      "mode": "fixed",
+      "seed": 42,
+      "fault": false,
+      "mean_wait_seconds": 67.631,
+      "api_p95_ms": null
+    },
+    {
+      "run_id": "20261206-160402-local-891600",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 262,
+      "mode": "local",
+      "seed": 42,
+      "fault": false,
+      "mean_wait_seconds": 34.727,
+      "api_p95_ms": 26.252
+    },
+    {
+      "run_id": "20261206-160528-cloud-151400",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 260,
+      "mode": "cloud",
+      "seed": 42,
+      "fault": false,
+      "mean_wait_seconds": 36.72,
+      "api_p95_ms": 42.229
+    },
+    {
+      "run_id": "20261206-160728-fixed-980200",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 320,
+      "mode": "fixed",
+      "seed": 43,
+      "fault": false,
+      "mean_wait_seconds": 69.193,
+      "api_p95_ms": null
+    },
+    {
+      "run_id": "20261206-160807-local-178500",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 256,
+      "mode": "local",
+      "seed": 43,
+      "fault": false,
+      "mean_wait_seconds": 33.324,
+      "api_p95_ms": 26.478
+    },
+    {
+      "run_id": "20261206-160928-cloud-895800",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 271,
+      "mode": "cloud",
+      "seed": 43,
+      "fault": false,
+      "mean_wait_seconds": 38.774,
+      "api_p95_ms": 42.301
+    },
+    {
+      "run_id": "20261206-161133-fixed-49300",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 292,
+      "mode": "fixed",
+      "seed": 44,
+      "fault": false,
+      "mean_wait_seconds": 66.906,
+      "api_p95_ms": null
+    },
+    {
+      "run_id": "20261206-161211-local-60100",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 277,
+      "mode": "local",
+      "seed": 44,
+      "fault": false,
+      "mean_wait_seconds": 44.651,
+      "api_p95_ms": 26.221
+    },
+    {
+      "run_id": "20261206-161336-cloud-392300",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 287,
+      "mode": "cloud",
+      "seed": 44,
+      "fault": false,
+      "mean_wait_seconds": 48.326,
+      "api_p95_ms": 41.833
+    },
+    {
+      "run_id": "20261206-161554-cloud-648600",
+      "physical_vehicles": 3000,
+      "completed": 2875,
+      "peak_active": 364,
+      "mode": "cloud",
+      "seed": 42,
+      "fault": false,
+      "mean_wait_seconds": 76.734,
+      "api_p95_ms": 41.232
+    },
+    {
+      "run_id": "20261206-162148-cloud-19600",
+      "physical_vehicles": 1000,
+      "completed": 1000,
+      "peak_active": 265,
+      "mode": "cloud",
+      "seed": 42,
+      "fault": true,
+      "mean_wait_seconds": 35.667,
+      "api_p95_ms": 809.162
+    }
+  ]
+}

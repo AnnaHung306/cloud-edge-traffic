@@ -1,0 +1,481 @@
+[
+  {
+    "run_id": "20261206-201455-reservation-51500",
+    "implementation_hash": "88d91cebac460e8ed9bf3011901a771e6820d15d35a48dc4153196133aa575fa",
+    "coordination": "global",
+    "pattern": "mixed",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 80,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "physical_events": {
+      "global_reroute_applied": 57,
+      "taper_passage": 222,
+      "physical_release": 318,
+      "reserved_entry": 318,
+      "physical_tail_cleared": 318,
+      "lateral_clearance_protection": 1
+    },
+    "max_simultaneous_inside": {
+      "J17": 2,
+      "J08": 2,
+      "J07": 1,
+      "J23": 1,
+      "J10": 2,
+      "J09": 3,
+      "J11": 2,
+      "J05": 1,
+      "J20": 1,
+      "J14": 2,
+      "J18": 1,
+      "J16": 1,
+      "J21": 1,
+      "J04": 1,
+      "J02": 1,
+      "J15": 2,
+      "J22": 1,
+      "J13": 1,
+      "J03": 1,
+      "J12": 1,
+      "J06": 1,
+      "J24": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "city-global-region": 41784
+    },
+    "fault_timeline": [],
+    "arrival_metrics": {
+      "requested_trips": 80,
+      "completed_trips": 80,
+      "comparable_cohorts": 5,
+      "incomplete_multi_vehicle_cohorts": 0,
+      "within_60_cohorts": 0,
+      "within_60_rate": 0.0,
+      "arrival_spread_p95_seconds": 223.0,
+      "original_eta_absolute_error_p95_seconds": 325.213
+    },
+    "all_checks_passed": true
+  },
+  {
+    "run_id": "20261206-201622-reservation-207700",
+    "implementation_hash": "88d91cebac460e8ed9bf3011901a771e6820d15d35a48dc4153196133aa575fa",
+    "coordination": "local",
+    "pattern": "mixed",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 80,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "physical_events": {
+      "lateral_clearance_protection": 4,
+      "taper_passage": 220,
+      "physical_release": 316,
+      "reserved_entry": 316,
+      "physical_tail_cleared": 316
+    },
+    "max_simultaneous_inside": {
+      "J17": 2,
+      "J08": 2,
+      "J07": 1,
+      "J23": 1,
+      "J10": 2,
+      "J09": 2,
+      "J11": 3,
+      "J05": 1,
+      "J20": 1,
+      "J14": 1,
+      "J18": 1,
+      "J16": 2,
+      "J21": 1,
+      "J04": 1,
+      "J02": 1,
+      "J13": 1,
+      "J15": 2,
+      "J22": 1,
+      "J03": 1,
+      "J12": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "city-region-local": 43464
+    },
+    "fault_timeline": [],
+    "arrival_metrics": {
+      "requested_trips": 80,
+      "completed_trips": 80,
+      "comparable_cohorts": 5,
+      "incomplete_multi_vehicle_cohorts": 0,
+      "within_60_cohorts": 1,
+      "within_60_rate": 0.2,
+      "arrival_spread_p95_seconds": 125.5,
+      "original_eta_absolute_error_p95_seconds": 366.546
+    },
+    "all_checks_passed": true
+  },
+  {
+    "run_id": "20261206-201754-reservation-178100",
+    "implementation_hash": "88d91cebac460e8ed9bf3011901a771e6820d15d35a48dc4153196133aa575fa",
+    "coordination": "regional",
+    "pattern": "mixed",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 80,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "physical_events": {
+      "lateral_clearance_protection": 4,
+      "taper_passage": 220,
+      "physical_release": 316,
+      "reserved_entry": 316,
+      "physical_tail_cleared": 316
+    },
+    "max_simultaneous_inside": {
+      "J17": 2,
+      "J08": 2,
+      "J07": 1,
+      "J23": 1,
+      "J10": 2,
+      "J09": 2,
+      "J11": 3,
+      "J05": 1,
+      "J20": 1,
+      "J14": 1,
+      "J18": 1,
+      "J16": 2,
+      "J21": 1,
+      "J04": 1,
+      "J02": 1,
+      "J13": 1,
+      "J15": 2,
+      "J22": 1,
+      "J03": 1,
+      "J12": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "region-coordination": 43464
+    },
+    "fault_timeline": [],
+    "arrival_metrics": {
+      "requested_trips": 80,
+      "completed_trips": 80,
+      "comparable_cohorts": 5,
+      "incomplete_multi_vehicle_cohorts": 0,
+      "within_60_cohorts": 1,
+      "within_60_rate": 0.2,
+      "arrival_spread_p95_seconds": 125.5,
+      "original_eta_absolute_error_p95_seconds": 366.546
+    },
+    "all_checks_passed": true
+  },
+  {
+    "run_id": "20261206-201929-reservation-562100",
+    "implementation_hash": "88d91cebac460e8ed9bf3011901a771e6820d15d35a48dc4153196133aa575fa",
+    "coordination": "local",
+    "pattern": "cohort",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 12,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "physical_events": {
+      "lateral_clearance_protection": 5,
+      "physical_release": 84,
+      "reserved_entry": 84,
+      "physical_tail_cleared": 84,
+      "taper_passage": 48
+    },
+    "max_simultaneous_inside": {
+      "J07": 1,
+      "J08": 1,
+      "J14": 1,
+      "J15": 1,
+      "J16": 1,
+      "J17": 1,
+      "J18": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "city-region-local": 30360
+    },
+    "fault_timeline": [],
+    "arrival_metrics": {
+      "requested_trips": 12,
+      "completed_trips": 12,
+      "comparable_cohorts": 1,
+      "incomplete_multi_vehicle_cohorts": 0,
+      "within_60_cohorts": 0,
+      "within_60_rate": 0.0,
+      "arrival_spread_p95_seconds": 185.0,
+      "original_eta_absolute_error_p95_seconds": 278.046
+    },
+    "all_checks_passed": true
+  },
+  {
+    "run_id": "20261206-202032-reservation-360900",
+    "implementation_hash": "88d91cebac460e8ed9bf3011901a771e6820d15d35a48dc4153196133aa575fa",
+    "coordination": "global",
+    "pattern": "cohort",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 12,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "physical_events": {
+      "lateral_clearance_protection": 1,
+      "global_reroute_applied": 5,
+      "physical_release": 84,
+      "reserved_entry": 84,
+      "physical_tail_cleared": 84,
+      "taper_passage": 48
+    },
+    "max_simultaneous_inside": {
+      "J07": 1,
+      "J08": 1,
+      "J14": 1,
+      "J13": 1,
+      "J09": 1,
+      "J15": 1,
+      "J10": 1,
+      "J16": 1,
+      "J11": 1,
+      "J17": 2,
+      "J18": 1,
+      "J12": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "city-global-region": 30840
+    },
+    "fault_timeline": [],
+    "arrival_metrics": {
+      "requested_trips": 12,
+      "completed_trips": 12,
+      "comparable_cohorts": 1,
+      "incomplete_multi_vehicle_cohorts": 0,
+      "within_60_cohorts": 0,
+      "within_60_rate": 0.0,
+      "arrival_spread_p95_seconds": 195.0,
+      "original_eta_absolute_error_p95_seconds": 258.046
+    },
+    "all_checks_passed": true
+  },
+  {
+    "run_id": "20261206-202135-reservation-26000",
+    "implementation_hash": "88d91cebac460e8ed9bf3011901a771e6820d15d35a48dc4153196133aa575fa",
+    "coordination": "global",
+    "pattern": "mixed",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 993,
+    "unfinished": 7,
+    "not_inserted": 0,
+    "physical_events": {
+      "global_reroute_applied": 3821,
+      "taper_passage": 2887,
+      "lateral_clearance_protection": 67,
+      "physical_release": 4030,
+      "reserved_entry": 4029,
+      "physical_tail_cleared": 4029
+    },
+    "max_simultaneous_inside": {
+      "J07": 2,
+      "J11": 3,
+      "J10": 2,
+      "J18": 2,
+      "J23": 2,
+      "J08": 4,
+      "J02": 3,
+      "J15": 2,
+      "J05": 2,
+      "J17": 3,
+      "J16": 3,
+      "J09": 2,
+      "J14": 3,
+      "J13": 3,
+      "J20": 2,
+      "J12": 2,
+      "J21": 1,
+      "J22": 1,
+      "J01": 1,
+      "J03": 1,
+      "J04": 1,
+      "J24": 1,
+      "J19": 1,
+      "J06": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "city-global-region": 259200
+    },
+    "fault_timeline": [],
+    "arrival_metrics": {
+      "requested_trips": 1000,
+      "completed_trips": 993,
+      "comparable_cohorts": 37,
+      "incomplete_multi_vehicle_cohorts": 2,
+      "within_60_cohorts": 5,
+      "within_60_rate": 0.1351,
+      "arrival_spread_p95_seconds": 1203.0,
+      "original_eta_absolute_error_p95_seconds": 3540.713
+    },
+    "all_checks_passed": true
+  },
+  {
+    "run_id": "20261206-203424-reservation-888400",
+    "implementation_hash": "88d91cebac460e8ed9bf3011901a771e6820d15d35a48dc4153196133aa575fa",
+    "coordination": "global",
+    "pattern": "mixed",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 64,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "physical_events": {
+      "global_reroute_applied": 23,
+      "taper_passage": 168,
+      "physical_release": 239,
+      "reserved_entry": 239,
+      "physical_tail_cleared": 239,
+      "cloud_stopped": 1,
+      "lateral_clearance_protection": 4,
+      "cloud_restarted": 1
+    },
+    "max_simultaneous_inside": {
+      "J07": 1,
+      "J22": 1,
+      "J11": 2,
+      "J23": 1,
+      "J17": 1,
+      "J09": 2,
+      "J15": 2,
+      "J13": 1,
+      "J08": 2,
+      "J16": 2,
+      "J05": 1,
+      "J20": 1,
+      "J18": 1,
+      "J12": 1,
+      "J14": 2,
+      "J02": 1,
+      "J21": 1,
+      "J04": 1,
+      "J10": 2,
+      "J03": 1,
+      "J24": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "city-global-region": 34680,
+      "region-cloud-degraded": 2880
+    },
+    "fault_timeline": [
+      {
+        "time": 120.0,
+        "event": "cloud_stopped"
+      },
+      {
+        "time": 180.0,
+        "event": "cloud_restarted"
+      }
+    ],
+    "arrival_metrics": {
+      "requested_trips": 64,
+      "completed_trips": 64,
+      "comparable_cohorts": 6,
+      "incomplete_multi_vehicle_cohorts": 0,
+      "within_60_cohorts": 5,
+      "within_60_rate": 0.8333,
+      "arrival_spread_p95_seconds": 185.0,
+      "original_eta_absolute_error_p95_seconds": 255.38
+    },
+    "all_checks_passed": true
+  },
+  {
+    "run_id": "20261206-204051-reservation-98000",
+    "implementation_hash": "106a4e572a21f137f40fd45b557aca1ae30a28746a52eb445e6754f3baa8db02",
+    "coordination": "global",
+    "pattern": "mixed",
+    "junctions": 24,
+    "tapers": 56,
+    "completed": 80,
+    "unfinished": 0,
+    "not_inserted": 0,
+    "physical_events": {
+      "lateral_clearance_protection": 3,
+      "taper_passage": 236,
+      "global_reroute_applied": 65,
+      "physical_release": 332,
+      "reserved_entry": 332,
+      "physical_tail_cleared": 332,
+      "breakdown_braking": 1,
+      "regional_notice_received": 24,
+      "merge_requested": 3,
+      "merge_completed": 1,
+      "rescue_requested": 1,
+      "tow_dispatched": 1,
+      "tow_on_scene": 1,
+      "incident_cleared": 1
+    },
+    "max_simultaneous_inside": {
+      "J16": 2,
+      "J07": 1,
+      "J13": 1,
+      "J09": 2,
+      "J02": 1,
+      "J15": 2,
+      "J18": 1,
+      "J12": 1,
+      "J08": 2,
+      "J20": 1,
+      "J05": 1,
+      "J10": 2,
+      "J11": 1,
+      "J23": 2,
+      "J14": 3,
+      "J17": 1,
+      "J03": 1,
+      "J22": 1,
+      "J06": 1,
+      "J04": 1,
+      "J21": 1,
+      "J19": 1,
+      "J24": 1
+    },
+    "entry_target_absolute_error_p95": 0.0,
+    "decision_sources": {
+      "city-global-region": 44352
+    },
+    "fault_timeline": [
+      {
+        "time": 117.5,
+        "event": "rescue_requested"
+      },
+      {
+        "time": 117.5,
+        "event": "tow_dispatched"
+      },
+      {
+        "time": 352.5,
+        "event": "tow_on_scene"
+      },
+      {
+        "time": 372.5,
+        "event": "incident_cleared"
+      }
+    ],
+    "arrival_metrics": {
+      "requested_trips": 80,
+      "completed_trips": 80,
+      "comparable_cohorts": 4,
+      "incomplete_multi_vehicle_cohorts": 0,
+      "within_60_cohorts": 0,
+      "within_60_rate": 0.0,
+      "arrival_spread_p95_seconds": 198.5,
+      "original_eta_absolute_error_p95_seconds": 336.38
+    },
+    "all_checks_passed": true
+  }
+]

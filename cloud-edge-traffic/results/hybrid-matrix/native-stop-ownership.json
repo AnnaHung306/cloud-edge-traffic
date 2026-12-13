@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "before": [
+    {
+      "lane": "M17x18_J18_0",
+      "position": 90.0,
+      "arrival": 11.5,
+      "depart": -1073741824.0
+    },
+    {
+      "lane": "M17x18_J18_0",
+      "position": 175.0,
+      "arrival": -1073741824.0,
+      "depart": -1073741824.0
+    }
+  ],
+  "after_positions": [
+    175.0
+  ],
+  "active_stop_removed_with_replaceStop": true
+}

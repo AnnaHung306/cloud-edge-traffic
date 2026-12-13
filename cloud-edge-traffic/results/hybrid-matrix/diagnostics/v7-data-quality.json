@@ -1,0 +1,11 @@
+{
+  "status": "excluded_from_formal_comparison",
+  "run_id": "20261209-000637-reservation-931300",
+  "source_hash": "8eea28cfb5b9e64eaf3f82cbbd99c7ab90d82c4c37ee78b55396ae975c71905c",
+  "completed": 1145,
+  "unfinished": 295,
+  "not_inserted": 0,
+  "cloud_failures": 4,
+  "wall_seconds": 33902.319,
+  "note": "Long wall-clock interruption and four connection failures; OS power-log access unavailable, so the cause is not asserted. Five prepared heads stopped at the computed 65m boundary without nearby blockers."
+}

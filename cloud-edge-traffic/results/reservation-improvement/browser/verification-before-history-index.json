@@ -1,0 +1,54 @@
+{
+  "partial_verification": {
+    "entry": "http://127.0.0.1:8080",
+    "page_errors": [],
+    "runs": [
+      {
+        "run_id": "20261208-110826-reservation-501200",
+        "mode": "reservation",
+        "policy": "convoy",
+        "receiving": "physical",
+        "completed": 48,
+        "unfinished": 0,
+        "not_inserted": 0,
+        "outage": true
+      },
+      {
+        "run_id": "20261208-110857-reservation-174700",
+        "mode": "reservation",
+        "policy": "legacy",
+        "receiving": "quota",
+        "completed": 48,
+        "unfinished": 0,
+        "not_inserted": 0,
+        "outage": false
+      },
+      {
+        "run_id": "20261208-110929-reservation-716300",
+        "mode": "reservation",
+        "policy": "cruise",
+        "receiving": "quota",
+        "completed": 48,
+        "unfinished": 0,
+        "not_inserted": 0,
+        "outage": false
+      },
+      {
+        "run_id": "20261208-110959-local-543900",
+        "mode": "local",
+        "policy": "convoy",
+        "receiving": "physical",
+        "completed": 48,
+        "unfinished": 0,
+        "not_inserted": 0,
+        "outage": false
+      }
+    ],
+    "source_hash": "164012f909257779264a3e7cc09b08f5dc005c43ae15d25685a0097c1fb0e4e4",
+    "cloud_outage_degraded_and_recovered": true
+  },
+  "failed_step": "normal Cloud History click",
+  "observed_error": "503: city cloud history exceeded normal two-second proxy timeout",
+  "query_before_seconds": 4.3208539000479504,
+  "query_plan": "SCAN events"
+}

@@ -1,0 +1,9 @@
+{
+  "recorded_source": "b3a5c54ff4bd7324deb96638bee8d867a8a06cc6a1ebdf02c05d10e3a367624d",
+  "current_source": "f4b62e5c0734482e545be53fc14774057839f46274f58243216205810b389d87",
+  "changed_files": [
+    "web/map.js"
+  ],
+  "native_files_byte_identical": true,
+  "reason": "Map label reads the recorded adaptive strategy; native simulation and services unchanged."
+}

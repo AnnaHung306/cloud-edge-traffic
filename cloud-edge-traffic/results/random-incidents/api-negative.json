@@ -1,0 +1,5 @@
+{
+  "fixed_incident_api_rejected": true,
+  "status": 400,
+  "response": "{\"error\":\"invalid experiment range\"}"
+}

@@ -1,0 +1,43 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+work/
+.ruff_cache/
+*.db
+.env*
+# Large reproducible simulation artifacts stay local; retain summaries and verified figures.
+results/development/
+results/*/frames.ndjson
+results/*/events.ndjson
+results/*/commands.ndjson
+results/*/reservations.ndjson
+results/*/motion.ndjson
+results/*/coordination.ndjson
+results/*/scenario.json
+results/*/tripinfo.xml
+results/*/lanechanges.xml
+results/*/sumo.log
+results/*/netconvert.log
+results/*/*.net.xml
+results/*/*.rou.xml
+results/*/*.nod.xml
+results/*/*.edg.xml
+results/*/*.con.xml
+
+# Historical native runs are reproducible local data. Publish one complete small run.
+results/20*/
+!results/20261213-083716-reservation-465700/
+!results/20261213-083716-reservation-465700/**
+results/diagnostic-owned-stops-v9/
+
+# Editor transactions and render inspection files are local authoring evidence.
+deliverables/**/qa/
+
+# Credentials and local authentication material.
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json

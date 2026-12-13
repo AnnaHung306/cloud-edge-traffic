@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "source_hash": "ebb38a52ba95f3b3b40d75f0843c77a652a5fc6d6b0f415a5c7d006d09e82e71",
+  "cases": [
+    {
+      "case_id": "surge-local",
+      "run_id": "20261209-113718-local-956200",
+      "recorded_source": "522669b48aee52698bb95931a6b31301a8be7ae6c75aaed16e4f6550f7cd23f2",
+      "current_source": "ebb38a52ba95f3b3b40d75f0843c77a652a5fc6d6b0f415a5c7d006d09e82e71",
+      "mode": "local",
+      "changed_files": [
+        "services/edge/reservation_hybrid.py",
+        "simulation/reservation_adapter.py"
+      ],
+      "all_common_and_signal_files_byte_identical": true,
+      "unused_class_import_ast_identical": true,
+      "reason": "Only method bodies of the unused signal-free classes differ. The unchanged signal runner selects NativeSignalAdapter and the recorded baseline has 24 native signals."
+    }
+  ]
+}

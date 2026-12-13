@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "native": [
+    {
+      "run_id": "20261207-003438-reservation-461200",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-003552-reservation-409400",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-003709-reservation-378000",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-003825-reservation-530000",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-003933-reservation-967600",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004044-reservation-46600",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004153-reservation-188000",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004300-reservation-994300",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004409-reservation-358000",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004520-reservation-256500",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004625-reservation-176900",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004727-reservation-715100",
+      "completed": 160,
+      "all_checks_passed": true
+    },
+    {
+      "run_id": "20261207-004838-reservation-268400",
+      "completed": 160,
+      "all_checks_passed": true
+    }
+  ],
+  "source_archive": "367055e2826ee9dd9ae1359f92a4d44fe86434dacf5b0e92d8c962c9e79a6255.zip",
+  "placement_same_assignments_and_arrivals": true,
+  "durable_compute_results_reread": 180,
+  "compute_retries": 0,
+  "component_samples": 60,
+  "update_samples": 45,
+  "release_sha256": "85b415343e829c32dc0360e08e4881ba75a9c80059deecb6f524c49522a4bc7c",
+  "remote_cloud_verified": false
+}

@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "packages": {
+    "eclipse-sumo": "1.29.0",
+    "traci": "1.29.0",
+    "sumolib": "1.29.0",
+    "psutil": "7.2.2",
+    "playwright": "1.65.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "scope": "Local frozen native and report/browser dependencies; no remote performance claim."
+}

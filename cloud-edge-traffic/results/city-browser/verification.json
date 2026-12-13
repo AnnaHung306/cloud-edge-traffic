@@ -1,0 +1,20 @@
+{
+  "entry": "http://127.0.0.1:8080",
+  "errors": [],
+  "run_id": "20261206-204051-reservation-98000",
+  "map_origin_selection": true,
+  "city_exit_destination": true,
+  "real_form_submission": true,
+  "regional_services": 4,
+  "persisted_journey_readback": true,
+  "persisted_cloud_congestion_readback": true,
+  "actual_rescue_stages": [
+    "cleared",
+    "dispatched",
+    "on_scene",
+    "regions",
+    "ticket"
+  ],
+  "desktop_mobile_no_overflow": true,
+  "reduced_motion": true
+}
